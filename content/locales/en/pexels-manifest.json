@@ -20,22 +20,22 @@
     },
     {
       "id": "treatment-card-4",
-      "query": "wellness clinic interior calm",
+      "query": "wellness clinic: a calm interior",
       "orientation": "landscape"
     },
     {
       "id": "treatment-card-5",
-      "query": "beauty clinic professional",
+      "query": "Beauty Clinic Professional",
       "orientation": "landscape"
     },
     {
       "id": "featured-treatment-1",
-      "query": "hydrafacial skin treatment",
+      "query": "HydraFacial skin treatment",
       "orientation": "landscape"
     },
     {
       "id": "featured-treatment-2",
-      "query": "dermal filler aesthetic",
+      "query": "dermal filler aesthetics",
       "orientation": "landscape"
     },
     {

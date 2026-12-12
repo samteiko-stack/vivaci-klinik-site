@@ -7,13 +7,26 @@
   window.__vivaciPageTransition = true;
 
   var root = document.documentElement;
+  function enterNavigation() {
+    if (!root.classList.contains("vivaci-nav-ready") ||
+        !root.classList.contains("vivaci-nav-content-ready")) return;
+    var fonts = document.fonts ? document.fonts.ready : Promise.resolve();
+    fonts.then(function () {
+      requestAnimationFrame(function () {
+        root.classList.remove("vivaci-nav-enter-pending");
+      });
+    });
+  }
+  document.addEventListener("vivaci:nav-ready", enterNavigation);
+  document.addEventListener("vivaci:nav-actions-ready", enterNavigation);
+  enterNavigation();
   var NAV_KEY = "vivaci-internal-nav";
   var SHELL_FALLBACK_MS = 2500;
 
   function revealFallbackMs() {
     var kind = pathKind();
     if (kind === "treatment") return 4500;
-    if (kind === "listing" || kind === "course") return 3500;
+    if (kind === "home" || kind === "listing" || kind === "course") return 3500;
     return SHELL_FALLBACK_MS;
   }
   var reduced =
@@ -28,7 +41,8 @@
   }
 
   function pathKind() {
-    var p = window.location.pathname || "";
+    var p = (window.location.pathname || "").replace(/^\/(?:en|de)(?=\/|$)/, "") || "/";
+    if (p === "/") return "home";
     if (/^\/(problem|behandlingar|plastikkirurgi)\/[^/]+\/?$/.test(p)) {
       return "treatment";
     }
@@ -52,6 +66,22 @@
         resolve();
       }
       window.setTimeout(finish, timeoutMs);
+      if (kind === "home") {
+        window.setTimeout(function () {
+          var tasks = [
+            window.__vivaciHomeFeaturedReady,
+            window.__vivaciHomeProblemsReady,
+            window.__vivaciHomeBrandsReady,
+            window.__vivaciHomeBlogReady,
+            window.__vivaciHomeFaqReady,
+            window.__vivaciFooterReady,
+          ].filter(function (task) {
+            return task && typeof task.then === "function";
+          });
+          Promise.all(tasks).then(finish, finish);
+        }, 0);
+        return;
+      }
       if (kind === "treatment") {
         document.addEventListener("vivaci:treatment-page-ready", finish, { once: true });
         return;
@@ -73,8 +103,11 @@
   }
 
   var revealed = false;
+  var leaving = false;
 
   function reveal() {
+    leaving = false;
+    root.classList.remove("vivaci-page-leaving");
     if (revealed) return;
     revealed = true;
     root.classList.remove("vivaci-page-loading");
@@ -137,20 +170,16 @@
     ]);
   }
 
-  if (reduced) {
-    reveal();
-  } else {
-    if (!root.classList.contains("vivaci-page-loading")) {
-      root.classList.add("vivaci-page-loading");
-    }
-    var ready = Promise.all([whenShellReady(), whenContentReady()])
-      .then(waitForPaint)
-      .then(reveal);
-    window.setTimeout(reveal, revealFallbackMs());
-    ready.catch(function () {
-      reveal();
-    });
+  if (!root.classList.contains("vivaci-page-loading")) {
+    root.classList.add("vivaci-page-loading");
   }
+  var ready = Promise.all([whenShellReady(), whenContentReady()])
+    .then(waitForPaint)
+    .then(reveal);
+  window.setTimeout(reveal, revealFallbackMs());
+  ready.catch(function () {
+    reveal();
+  });
 
   window.addEventListener("pageshow", function (e) {
     if (e.persisted) reveal();
@@ -158,8 +187,12 @@
 
   if (reduced) return;
 
+  var nativeDocumentTransition =
+    "onpageswap" in window && "onpagereveal" in window;
+
   function shouldMarkInternalNav(a, e) {
     if (!a || !a.href) return false;
+    if (e.defaultPrevented || e.button !== 0) return false;
     if (a.hasAttribute("download") || a.target === "_blank") return false;
     if (a.hasAttribute("data-vivaci-no-transition")) return false;
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return false;
@@ -202,6 +235,15 @@
       try {
         sessionStorage.setItem(NAV_KEY, "1");
       } catch (_) {}
+      return;
+      e.preventDefault();
+      if (leaving) return;
+      leaving = true;
+      var destination = a.href;
+      root.classList.add("vivaci-page-leaving");
+      window.setTimeout(function () {
+        window.location.assign(destination);
+      }, 120);
     },
     true
   );

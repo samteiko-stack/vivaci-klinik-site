@@ -2,24 +2,24 @@
   "version": 1,
   "slug": "kemisk-peeling",
   "path": "/utbildning/kemisk-peeling",
-  "title": "Kemisk peeling",
-  "metaDescription": "Kemisk peeling: syror, koncentrationer, hudtyper och behandlingsplaner — Vivaci Academy.",
+  "title": "Chemical peel",
+  "metaDescription": "Chemical peels: acids, concentrations, skin types and treatment plans — Vivaci Academy.",
   "hero": {
-    "title": "Kemisk peeling",
-    "intro": "Strukturerad utbildning i kemisk peeling — från ytlig AHA till medeldjupa protokoll. Bedöm hud, välj syra, planera serier och hantera eftervård och pigmentrisk.",
-    "audience": "Medicinsk estetisk personal och erfarna hudterapeuter under medicinskt ansvar.",
+    "title": "Chemical peel",
+    "intro": "Structured training in chemical peels — from superficial AHA treatments to medium-depth protocols. Assess the skin, select the acid, plan treatment courses and manage aftercare and the risk of hyperpigmentation.",
+    "audience": "Medical aesthetics staff and experienced skincare therapists working under medical supervision.",
     "image": "/images/2149930751_12149930751.webp",
     "ctaPrimary": {
-      "label": "Se tillgängliga datum"
+      "label": "View available dates"
     }
   },
   "summary": {
-    "intro": "Halvdag teori, demo och behandlingsplanering. Inkluderar Vivacis peel-protokoll per indikation.",
+    "intro": "Half-day session covering theory, demonstrations and treatment planning. Includes Vivacis’s peel protocols for each indication.",
     "fee": "SEK 34,900",
-    "feeNote": " / deltagare exkl. moms",
-    "level": "Grund–medel",
-    "duration": "Halvdag · 09:00–13:00",
-    "location": "Vivaci Klinik, Råsundavägen 4, Solna"
+    "feeNote": "/ participant excl. VAT",
+    "level": "Basic–intermediate",
+    "duration": "Half-day · 09:00–13:00",
+    "location": "Vivaci Clinic, Råsundavägen 4, Solna"
   },
   "dates": [
     {
@@ -34,48 +34,48 @@
     }
   ],
   "about": {
-    "html": "<p>Peeling är effektivt när indikation, koncentration och hudens tolerans matchar. Kursen ger beslutsstöd för acne, pigment, photoaging och känslig hud.</p>\n<h4>Innehåll</h4>\n<ul role=\"list\"><li>AHA, BHA, TCA, Jessner — egenskaper och indikationer</li><li>Hudtypning, Fitzpatrick och patch-test</li><li>Serieplan och kombination med hemmavård</li><li>Eftervård, solskydd och uppföljning</li></ul>\n<h4>Agenda</h4>\n<h5>09:00 – 10:30 · Syror &amp; säkerhet</h5>\n<h5>10:30 – 11:30 · Live-demo</h5>\n<h5>11:30 – 13:00 · Egna fall &amp; protokoll</h5>\n<p>Du tar med (eller får) exempelfall och skriver behandlingsplan enligt Vivacis mall.</p>"
+    "html": "<p>Exfoliation is effective when the indication, concentration and skin tolerance are all appropriate. The course provides guidance on treatment decisions for acne, pigmentation, photoageing and sensitive skin.</p>\n<h4>Contents</h4>\n<ul role=\"list\"><li>AHA, BHA, TCA, Jessner — properties and indications</li><li>Skin typing, Fitzpatrick scale and patch tests</li><li>Treatment plan and combination with home care</li><li>Aftercare, sun protection and follow-up</li></ul>\n<h4>Agenda</h4>\n<h5>09:00 – 10:30 · Acids &amp; safety</h5>\n<h5>10:30 – 11:30 · Live demonstration</h5>\n<h5>11:30 – 13:00 · Your own cases &amp; protocols</h5>\n<p>You will bring (or be given) example cases and draw up a treatment plan using the Vivacis template.</p>"
   },
   "instructors": {
     "enabled": true,
-    "heading": "Instruktörer",
+    "heading": "Instructors",
     "intro": "",
     "items": [
       {
-        "name": "Dr. Sofia Lindqvist",
-        "role": "Hudläkare",
+        "name": "Dr Sofia Lindqvist",
+        "role": "Dermatologist",
         "image": "/images/Fillers_0055.webp"
       },
       {
         "name": "Lisa Nyström",
-        "role": "Peeling-specialist",
+        "role": "Exfoliation specialist",
         "image": "/images/Morpheus8_0146.webp"
       }
     ]
   },
   "faq": {
     "enabled": true,
-    "intro": "Praktisk information om anmälan, behörighet och kursdagen.",
+    "intro": "Practical information about registration, entry requirements and the course day.",
     "items": [
       {
-        "question": "Vilken behörighet krävs?",
-        "answer": "Medicinsk estetisk personal eller erfaren hudterapeut under medicinskt ansvar på registrerad klinik."
+        "question": "What qualifications are required?",
+        "answer": "Medical aesthetics staff or an experienced skincare therapist working under medical supervision at a registered clinic."
       },
       {
-        "question": "Ingår TCA?",
-        "answer": "Ja, med fokus på säkerhetsgränser; djupare TCA kräver avancerad modul."
+        "question": "Is TCA included?",
+        "answer": "Yes, with a focus on safety limits; more in-depth TCA requires an advanced module."
       },
       {
-        "question": "Praktik på modell?",
-        "answer": "Demo alltid; praktik på kollega/modell under handledning när tid tillåter."
+        "question": "An internship as a model?",
+        "answer": "Always practise on a colleague or model under supervision, whenever time allows."
       },
       {
-        "question": "Hur anmäler jag mig?",
-        "answer": "Välj ett tillfälle och klicka Anmäl nu — ange önskat datum, titel och fakturauppgifter. Vi återkommer inom två arbetsdagar."
+        "question": "How do I register?",
+        "answer": "Select a session and click ‘Register now’ — enter your preferred date, title and billing details. We’ll get back to you within two working days."
       },
       {
         "question": "Cancellation Policy",
-        "answer": "Ombokning kostnadsfritt till 14 dagar före start. Senare avbokning debiteras 50 % av avgiften."
+        "answer": "Rescheduling is free of charge up to 14 days before the start date. For cancellations made after this date, 50 per cent of the fee will be charged."
       }
     ]
   }

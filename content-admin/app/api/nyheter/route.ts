@@ -1,9 +1,11 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { hasAdminSession } from "@/lib/admin-auth";
+import { contentWriteErrorStatus } from "@/lib/content-write-guard";
 import { scaffoldBlogPost } from "@/lib/content-scaffolds";
 import { appendToContentHub, listHubCategoryLabels } from "@/lib/hub-listing-sync";
 import { createSimpleContent, listSimpleContent } from "@/lib/simple-json-store";
 import { isValidContentSlug } from "@/lib/slugify";
+import { syncEnglishTranslation } from "@/lib/content-translation";
 
 export async function GET() {
   if (!(await hasAdminSession())) {
@@ -43,9 +45,10 @@ export async function POST(req: Request) {
     if (excerpt?.trim()) {
       data.excerpt = excerpt.trim();
     }
-    await createSimpleContent("nyheter", slug, data);
+    const revision = await createSimpleContent("nyheter", slug, data);
+    after(() => syncEnglishTranslation("nyheter", "", slug, data, revision));
     if (addToHub !== false) {
-      await appendToContentHub(
+      const hubUpdate = await appendToContentHub(
         "nyheter",
         {
           href: `/nyheter/${slug}`,
@@ -55,11 +58,22 @@ export async function POST(req: Request) {
         },
         category
       );
+      if (hubUpdate) {
+        after(() =>
+          syncEnglishTranslation(
+            "nyheter",
+            "",
+            hubUpdate.slug,
+            hubUpdate.data,
+            hubUpdate.revision
+          )
+        );
+      }
     }
     return NextResponse.json({ ok: true, slug, path: `/nyheter/${slug}` });
   } catch (e) {
     const message = e instanceof Error ? e.message : "Create failed";
-    const status = message.includes("exists") ? 409 : 400;
+    const status = message.includes("exists") ? 409 : contentWriteErrorStatus(e);
     return NextResponse.json({ error: message }, { status });
   }
 }

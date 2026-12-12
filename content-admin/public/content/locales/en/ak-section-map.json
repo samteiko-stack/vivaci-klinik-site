@@ -3,13 +3,13 @@
   "sections": {
     "section-plastikkirurgi": {
       "pageUrl": "https://ak.se/vart-utbud/fettsugning/",
-      "label": "Plastikkirurgi på Vivaci Klinik",
+      "label": "Plastic surgery at Vivaci Clinic",
       "imageUrl": "https://ak.se/wp-content/uploads/2026/02/anna-2061-final-hi-res-1200x800.jpeg",
       "path": "/images/ak/sections/section-plastikkirurgi.jpg"
     },
     "section-method": {
       "pageUrl": "https://ak.se/vart-utbud/ansiktsbehandlingar/",
-      "label": "Vår metod — konsultation på Vivaci",
+      "label": "Our approach — consultations at Vivaci",
       "imageUrl": "https://ak.se/wp-content/uploads/2024/12/corinna-0661-low-res-2.jpg",
       "path": "/images/ak/sections/section-method.jpg"
     }
@@ -18,18 +18,18 @@
     "team-1": {
       "pageUrl": "https://ak.se/var-personal/dr-angelica-hagelberg/",
       "imageUrl": "https://ak.se/wp-content/uploads/2019/05/angelicahagelberg-2-1200x800.png",
-      "label": "Dr. Angelica Hagelberg",
+      "label": "Dr Angelica Hagelberg",
       "path": "/images/ak/team/team-1.png"
     },
     "team-2": {
       "pageUrl": "https://ak.se/var-personal/dr-gabriella-sellman/",
       "imageUrl": "https://ak.se/wp-content/uploads/2019/05/gabriellasellman-1-1200x800.png",
-      "label": "Dr. Gabriella Sellman",
+      "label": "Dr Gabriella Sellman",
       "path": "/images/ak/team/team-2.png"
     },
     "team-3": {
       "pageUrl": "https://ak.se/var-personal/dr-ulf-garpered/",
-      "label": "Dr. Ulf Samuelson",
+      "label": "Dr Ulf Samuelson",
       "imageUrl": "https://ak.se/wp-content/uploads/2022/11/ulf-garpered-2022.png",
       "path": "/images/ak/team/team-3.png"
     },

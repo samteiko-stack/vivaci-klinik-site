@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -89,6 +90,9 @@ def seed_manual_translations(cache: dict[str, str]) -> int:
                 for key, s_val in s_obj.items():
                     if key in e_obj:
                         walk(s_val, e_obj[key])
+            elif isinstance(s_obj, list) and isinstance(e_obj, list):
+                for s_val, e_val in zip(s_obj, e_obj):
+                    walk(s_val, e_val)
             elif isinstance(s_obj, str) and isinstance(e_obj, str):
                 s = s_obj.strip()
                 e = e_obj.strip()
@@ -98,12 +102,13 @@ def seed_manual_translations(cache: dict[str, str]) -> int:
 
         walk(sv, en)
 
-    hp_sv = CONTENT / "homepage-copy.json"
-    hp_en = OUT / "homepage-copy.json"
-    if hp_sv.is_file() and hp_en.is_file():
+    for en_path in OUT.rglob("*.json"):
+        sv_path = CONTENT / en_path.relative_to(OUT)
+        if not sv_path.is_file():
+            continue
         walk(
-            json.loads(hp_sv.read_text(encoding="utf-8")),
-            json.loads(hp_en.read_text(encoding="utf-8")),
+            json.loads(sv_path.read_text(encoding="utf-8")),
+            json.loads(en_path.read_text(encoding="utf-8")),
         )
 
     return added
@@ -117,6 +122,8 @@ def should_translate(key: str, value: str) -> bool:
         return False
     if key in SKIP_KEYS:
         return False
+    if text.startswith("/ ") and any(ch.isalpha() for ch in text):
+        return True
     if SKIP_VALUE_RE.match(text):
         return False
     if "@" in text and "." in text and " " not in text:
@@ -169,12 +176,6 @@ def _translate_one(text: str, google, mymemory) -> str | None:
 
 
 def translate_batch(strings: list[str], cache: dict[str, str], *, retranslate_stale: bool = True) -> None:
-    try:
-        from deep_translator import GoogleTranslator, MyMemoryTranslator
-    except ImportError:
-        print("Install deep-translator: pip install deep-translator", file=sys.stderr)
-        sys.exit(1)
-
     todo = []
     for s in strings:
         if s not in cache:
@@ -183,6 +184,52 @@ def translate_batch(strings: list[str], cache: dict[str, str], *, retranslate_st
             todo.append(s)
     if not todo:
         return
+
+    deepl_key = os.environ.get("DEEPL_API_KEY", "").strip()
+    if deepl_key:
+        import requests
+
+        host = "api-free.deepl.com" if deepl_key.endswith(":fx") else "api.deepl.com"
+        chunks: list[list[str]] = []
+        for value in todo:
+            current = chunks[-1] if chunks else None
+            current_size = sum(len(item) for item in current) if current else 0
+            if current is None or len(current) >= 50 or current_size + len(value) > 90_000:
+                chunks.append([value])
+            else:
+                current.append(value)
+
+        completed = 0
+        for chunk in chunks:
+            response = requests.post(
+                f"https://{host}/v2/translate",
+                headers={"Authorization": f"DeepL-Auth-Key {deepl_key}"},
+                json={
+                    "text": chunk,
+                    "source_lang": "SV",
+                    "target_lang": "EN-GB",
+                    "preserve_formatting": True,
+                    "tag_handling": "html",
+                },
+                timeout=60,
+            )
+            response.raise_for_status()
+            translated = [item.get("text", "") for item in response.json().get("translations", [])]
+            if len(translated) != len(chunk):
+                raise RuntimeError("DeepL returned an incomplete translation")
+            for src, dst in zip(chunk, translated):
+                if dst.strip() and dst.strip() != src:
+                    cache[src] = dst.strip()
+            completed += len(chunk)
+            save_cache(cache)
+            print(f"DeepL translated {completed}/{len(todo)}…")
+        return
+
+    try:
+        from deep_translator import GoogleTranslator, MyMemoryTranslator
+    except ImportError:
+        print("Install deep-translator: pip install deep-translator", file=sys.stderr)
+        sys.exit(1)
 
     google = GoogleTranslator(source="sv", target="en")
     mymemory = MyMemoryTranslator(source="sv-SE", target="en-GB")

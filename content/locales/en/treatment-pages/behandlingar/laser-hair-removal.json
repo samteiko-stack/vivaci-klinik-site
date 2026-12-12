@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "category": "behandlingar",
+  "category": "treatments",
   "slug": "laser-hair-removal",
   "path": "/behandlingar/laser-hair-removal",
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/behandlingar/laser-hair-removal",
-  "title": "Laserhårborttagning",
+  "title": "Laser hair removal",
   "sections": {
     "hero": {
       "enabled": true,
-      "title": "Laserhårborttagning",
-      "intro": "Permanent reduktion av oönskat hår med Clarity II på Vivaci Klinik i Solna. Behandlingen utförs av utbildad personal i en lugn, medicinsk miljö — med individuell bedömning och tydlig vägledning före, under och efter varje session.",
+      "title": "Laser hair removal",
+      "intro": "Permanent hair reduction with Clarity II at Vivaci Klinik in Solna. The treatment is carried out by trained staff in a calm, clinical environment — with a personalised assessment and clear guidance before, during and after each session.",
       "primaryCta": {
         "label": "Free Consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -21,58 +21,58 @@
     },
     "facts": {
       "enabled": true,
-      "title": "Snabba fakta",
-      "summary": "Det första steget är att boka en kostnadsfri konsultation hos oss.",
+      "title": "Quick facts",
+      "summary": "The first step is to book a free consultation with us.",
       "items": [
         {
           "label": "Treatment time",
-          "value": "30–90 min",
+          "value": "30–90 mins",
           "icon": "timer"
         },
         {
-          "label": "Återhämtning",
-          "value": "Ofta samma dag",
+          "label": "Recovery",
+          "value": "Often on the same day",
           "icon": "heart-pulse"
         },
         {
-          "label": "Smärtnivå",
-          "value": "Låg till måttlig",
+          "label": "Pain level",
+          "value": "Low to moderate",
           "icon": "bandage"
         },
         {
-          "label": "Pris",
-          "value": "fr. 995 kr",
+          "label": "Price",
+          "value": "from 995 SEK",
           "icon": "wallet"
         }
       ]
     },
     "overview": {
       "enabled": true,
-      "tagline": "Om behandlingen",
-      "heading": "Laserhårborttagning",
+      "tagline": "About the treatment",
+      "heading": "Laser hair removal",
       "blocks": [
         {
           "id": "whatIsIt",
-          "heading": "Om behandlingen",
-          "body": "Laserhårborttagning är en medicinsk estetisk behandling som använder laserljus för att rikta in sig på pigment i hårsäcken och gradvis minska hårväxten.\n\nPå Vivaci Klinik arbetar vi med Clarity II — en avancerad dual-wavelength-plattform som kan anpassas efter din hud- och hårtyp för säkra, effektiva resultat.",
+          "heading": "About the treatment",
+          "body": "Laser hair removal is a medical aesthetic treatment that uses laser light to target pigment in the hair follicle and gradually reduce hair growth.\n\nAt Vivaci Clinic, we use Clarity II — an advanced dual-wavelength platform that can be tailored to your skin and hair type for safe, effective results.",
           "enabled": true
         },
         {
           "id": "symptoms",
-          "heading": "Tecken & symtom",
-          "body": "De flesta beskriver känslan som små, snabba värmestick eller ett lätt “snärt” — ungefär som ett gummiband mot huden.\n\nObehaget varierar med område och känslighet. Vi anpassar tempot efter din komfort under behandlingen.",
+          "heading": "Signs and symptoms",
+          "body": "Most people describe the sensation as small, quick flashes of heat or a slight ‘snap’ — a bit like a rubber band snapping against the skin.\n\nThe discomfort varies depending on the area and your sensitivity. We’ll adjust the pace to suit your comfort during the treatment.",
           "enabled": true
         },
         {
           "id": "causes",
-          "heading": "Orsaker",
-          "body": "Lasern avger ljus som absorberas av melanin i håret. Energin omvandlas till värme som påverkar hårsäcken och bromsar framtida tillväxt.\n\nHår växer i cykler, vilket är anledningen till att flera sessioner behövs. Vi kalibrerar inställningarna efter område, hårfärg, hudton och din individuella respons.",
+          "heading": "Causes",
+          "body": "The laser emits light that is absorbed by the melanin in the hair. The energy is converted into heat, which affects the hair follicle and slows down future growth.\n\nHair grows in cycles, which is why several sessions are required. We calibrate the settings according to the area, hair colour, skin tone and your individual response.",
           "enabled": true
         },
         {
           "id": "assessment",
-          "heading": "Hur vi bedömer det",
-          "body": "Laserhårborttagning passar bäst vid mörkt hår på ljusare till medelmörk hud, men med Clarity II kan fler hudtoner behandlas säkert när inställningarna anpassas korrekt.\n\nVid konsultationen bedömer vi om behandlingen är lämplig för dig utifrån medicinsk historik, mediciner, graviditet/amning och dina förväntningar.",
+          "heading": "Our assessment",
+          "body": "Laser hair removal works best on dark hair on lighter to medium-dark skin, but with Clarity II, a wider range of skin tones can be treated safely when the settings are adjusted correctly.\n\nDuring the consultation, we will assess whether the treatment is suitable for you, taking into account your medical history, any medication you are taking, whether you are pregnant or breastfeeding, and your expectations.",
           "enabled": true
         }
       ]
@@ -86,28 +86,28 @@
       "enabled": true,
       "items": [
         {
-          "title": "Märkbar reduktion av oönskat hår över en serie…",
-          "body": "Märkbar reduktion av oönskat hår över en serie behandlingar."
+          "title": "A noticeable reduction in unwanted hair over a course of treatments…",
+          "body": "A noticeable reduction in unwanted hair over a course of treatments."
         },
         {
-          "title": "Snabba sessioner med minimal återhämtningstid…",
-          "body": "Snabba sessioner med minimal återhämtningstid för de flesta områden."
+          "title": "Short sessions with minimal recovery time…",
+          "body": "Short sessions with minimal recovery time for most areas."
         },
         {
-          "title": "Personlig plan utifrån dina mål, hudtyp",
-          "body": "Personlig plan utifrån dina mål, hudtyp och behandlingsområde."
+          "title": "A personalised plan based on your goals and skin type",
+          "body": "A personalised plan based on your goals, skin type and treatment area."
         }
       ]
     },
     "howItWorks": {
       "enabled": true,
-      "heading": "Så fungerar det",
-      "body": "Lasern avger ljus som absorberas av melanin i håret. Energin omvandlas till värme som påverkar hårsäcken och bromsar framtida tillväxt.\n\nHår växer i cykler, vilket är anledningen till att flera sessioner behövs. Vi kalibrerar inställningarna efter område, hårfärg, hudton och din individuella respons.",
+      "heading": "How it works",
+      "body": "The laser emits light that is absorbed by the melanin in the hair. The energy is converted into heat, which affects the hair follicle and slows down future growth.\n\nHair grows in cycles, which is why several sessions are required. We calibrate the settings according to the area, hair colour, skin tone and your individual response.",
       "steps": []
     },
     "resultsTimeline": {
       "enabled": false,
-      "heading": "Resultat över tid",
+      "heading": "Results over time",
       "items": []
     },
     "treatmentAreas": {
@@ -116,95 +116,95 @@
     },
     "faq": {
       "enabled": true,
-      "intro": "Här hittar du svar på vanliga frågor om Laserhårborttagning. Boka gärna en kostnadsfri konsultation om du vill gå igenom dina förutsättningar.",
+      "intro": "Here you’ll find answers to frequently asked questions about laser hair removal. Please feel free to book a free consultation if you’d like to discuss your options.",
       "methodCta": {
         "label": "Book a free consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
       },
       "items": [
         {
-          "question": "Vad behöver jag göra för att förbereda mig inför laserhårborttagning?",
-          "answer": "Raka behandlingsområdet cirka 24 timmar före besöket. Undvik vaxning, plockning och trådning i minst 4–6 veckor innan — lasern behöver hårsäcken intakt. Undvik sol, solarium och självbrunare i minst 2–4 veckor före behandling. Kom utan kräm, deodorant eller parfym på området som ska behandlas. Vid konsultationen går vi igenom medicinsk historik och mediciner så att behandlingen är säker för dig."
+          "question": "What do I need to do to prepare for laser hair removal?",
+          "answer": "Shave the treatment area approximately 24 hours before your appointment. Avoid waxing, plucking and threading for at least 4–6 weeks beforehand — the laser requires the hair follicle to be intact. Avoid sun exposure, sunbeds and self-tanning products for at least 2–4 weeks before treatment. Please arrive with no cream, deodorant or perfume on the area to be treated. During the consultation, we will go through your medical history and any medication you are taking to ensure the treatment is safe for you."
         },
         {
-          "question": "Vilka biverkningar kan laserhårborttagning ge?",
-          "answer": "Lätt rodnad, svullnad eller en varm känsla direkt efter behandlingen är normalt och brukar lägga sig inom några timmar till ett dygn. Tillfällig rodnad runt hårsäckarna kan också förekomma. Allvarligare reaktioner är ovanliga när behandlingen utförs av utbildad personal med inställningar anpassade till din hud. Vi förklarar vad du kan förvänta dig och hur du sköter huden efteråt."
+          "question": "What side effects can laser hair removal cause?",
+          "answer": "Mild redness, swelling or a warm sensation immediately after the treatment is normal and usually subsides within a few hours to a day. Temporary redness around the hair follicles may also occur. More serious reactions are rare when the treatment is carried out by trained staff using settings tailored to your skin. We’ll explain what to expect and how to look after your skin afterwards."
         },
         {
-          "question": "Kan jag behandla hår över tatueringar med laser?",
-          "answer": "Nej — vi behandlar inte direkt över tatueringar. Laserljuset kan påverka tatueringspigment och huden ovanför, vilket ökar risken för missfärgning eller skada. Vi kan ofta behandla områden runt tatueringen och anpassar din behandlingsplan vid konsultation."
+          "question": "Can I have laser hair removal on areas covered by tattoos?",
+          "answer": "No — we do not treat directly over tattoos. The laser light can affect the tattoo pigment and the skin above it, which increases the risk of discolouration or damage. We can often treat areas around the tattoo and will tailor your treatment plan during your consultation."
         },
         {
-          "question": "Kan jag göra laserhårborttagning om jag använder p-piller eller annan hormonell preventivmedel?",
-          "answer": "I de flesta fall ja. Hormonell preventivmedel påverkar inte behandlingen i sig, men kan påverka hårväxt över tid. Berätta alltid vilka mediciner du tar vid konsultationen så att vi kan bedöma om behandlingen passar dig."
+          "question": "Can I have laser hair removal if I’m on the pill or using another form of hormonal contraception?",
+          "answer": "In most cases, yes. Hormonal contraceptives do not affect the treatment itself, but may affect hair growth over time. Please always tell us which medicines you are taking at your consultation so that we can assess whether the treatment is suitable for you."
         },
         {
-          "question": "Kan jag göra laserhårborttagning under graviditet?",
-          "answer": "Vi rekommenderar att vänta med laserhårborttagning under graviditet och amning, eftersom det finns begränsad forskning och huden kan reagera annorlunda. Vi hjälper dig gärna planera behandling efteråt."
+          "question": "Can I have laser hair removal whilst pregnant?",
+          "answer": "We recommend that you wait to have laser hair removal whilst you are pregnant or breastfeeding, as there is limited research available and your skin may react differently. We’d be happy to help you plan your treatment for afterwards."
         },
         {
-          "question": "Gör laserhårborttagning ont?",
-          "answer": "De flesta beskriver känslan som små, snabba värmestick eller ett lätt “snärt” — ungefär som ett gummiband mot huden. Obehaget varierar med område och känslighet. Behandlingen går snabbt och vi anpassar tempot efter din komfort."
+          "question": "Does laser hair removal hurt?",
+          "answer": "Most people describe the sensation as small, quick flashes of heat or a slight ‘snap’ — a bit like a rubber band snapping against the skin. The discomfort varies depending on the area and your sensitivity. The treatment is quick, and we adjust the pace to suit your comfort level."
         },
         {
-          "question": "Hur lång tid ska det gå mellan behandlingstillfällena?",
-          "answer": "Intervall beror på kroppsdel och hårcykel. Ungefärliga riktlinjer: ansikte 4–6 veckor, kropp 6–8 veckor, ben och rygg ofta 8–10 veckor. Vi bokar nästa tid utifrån hur ditt hår svarar — inte en fast mall."
+          "question": "How long should there be between treatment sessions?",
+          "answer": "The interval depends on the body part and the hair growth cycle. Approximate guidelines: face 4–6 weeks, body 6–8 weeks, legs and back often 8–10 weeks. We book your next appointment based on how your hair responds — not according to a fixed schedule."
         },
         {
-          "question": "Hur snart efter laserhårborttagning kan jag sola eller brunna?",
-          "answer": "Undvik sol, solarium och självbrunare i minst 2–4 veckor efter behandling, eller tills rodnad och irritation lagt sig helt. UV-exponering ökar risken för pigmentförändringar på behandlat hudområde."
+          "question": "How soon after laser hair removal can I sunbathe or go to a solarium?",
+          "answer": "Avoid the sun, sunbeds and self-tanning products for at least 2–4 weeks after treatment, or until any redness and irritation have completely subsided. UV exposure increases the risk of pigmentation changes in the treated area."
         },
         {
-          "question": "Passar laserhårborttagning mig?",
+          "question": "Is laser hair removal right for me?",
           "answer": "The best results are usually achieved with dark hair and lighter skin tone, but with the right settings, more skin types can be treated safely. At a free consultation in Solna, we assess hair and skin type, medical history and your goals — and only recommend treatment if it is suitable for you."
         },
         {
-          "question": "Vilken hårfärg kan behandlas med laser?",
-          "answer": "Laser riktar sig mot melanin (mörkt pigment) i håret. Mörkt brunt och svart hår ger oftast bäst resultat. Vitt, grått, rött och mycket ljust blond hår svarar sämre — vi bedömer detta vid konsultation och är ärliga om förväntade resultat."
+          "question": "Which hair colours can be treated with a laser?",
+          "answer": "Laser treatment targets melanin (dark pigment) in the hair. Dark brown and black hair usually yields the best results. White, grey, red and very light blonde hair responds less well — we assess this during the consultation and are honest about the expected results."
         },
         {
-          "question": "Vad ingår i en fullkroppsbehandling med laserhårborttagning?",
-          "answer": "Vår fullkroppsbehandling omfattar hela armar, hela ben, bikinilinje och armhålor. Vid konsultationen går vi igenom exakt vad som ingår i din plan och svarar på frågor om eventuella tilläggszoner."
+          "question": "What does a full-body laser hair removal treatment involve?",
+          "answer": "Our full-body treatment covers the whole arms, whole legs, bikini line and underarms. During the consultation, we’ll go through exactly what’s included in your plan and answer any questions you may have about additional areas."
         },
         {
-          "question": "Hur ska jag sköta huden efter laserhårborttagning?",
-          "answer": "Undvik sol och solarium, varm dusch/bastu och intensiv träning det första dygnet. Använd mild produkt och återfukta huden. Kladda inte, vaxa eller nyp hår i behandlat område mellan sessionerna — raka vid behov enligt våra instruktioner. Kontakta oss om du får ovanlig rodnad, blåsor eller smärta."
+          "question": "How should I look after my skin after laser hair removal?",
+          "answer": "Avoid the sun and sunbeds, hot showers/saunas and intense exercise for the first 24 hours. Use a gentle product and moisturise your skin. Do not pluck, wax or pinch hairs in the treated area between sessions — shave if necessary, following our instructions. Please contact us if you experience unusual redness, blisters or pain."
         },
         {
-          "question": "Vilken är lägsta ålder för laserhårborttagning?",
-          "answer": "Vi behandlar patienter från 15 år när menscykeln är stabil och behandlingen bedöms som medicinskt lämplig. För patienter under 18 år krävs skriftligt samtycke från vårdnadshavare. Beslutet fattas alltid individuellt vid konsultation."
+          "question": "What is the minimum age for laser hair removal?",
+          "answer": "We treat patients aged 15 and over, provided their menstrual cycle is regular and the treatment is deemed medically appropriate. For patients under the age of 18, written consent from a parent or guardian is required. The decision is always made on a case-by-case basis during a consultation."
         },
         {
-          "question": "Vilken laser använder ni för hårborttagning?",
-          "answer": "På Vivaci arbetar vi med Clarity II — en medicinsk laserplattform med dubbla våglängder som kan anpassas efter hud- och hårtyp. Vid konsultationen förklarar vi hur tekniken fungerar och vilka inställningar som passar just dig."
+          "question": "Which laser do you use for hair removal?",
+          "answer": "At Vivaci, we use Clarity II — a dual-wavelength medical laser platform that can be tailored to suit your skin and hair type. During your consultation, we’ll explain how the technology works and which settings are best suited to you."
         },
         {
-          "question": "Vilka hudtoner kan behandlas med laserhårborttagning?",
-          "answer": "Med Clarity II och rätt inställningar kan vi behandla ett brett spektrum av hudtoner, inklusive mörkare hud. Säkerheten beror på individuell bedömning och korrekt kalibrering. Vi gör alltid en testpuls och individuell bedömning innan en full serie startar."
+          "question": "Which skin tones can be treated with laser hair removal?",
+          "answer": "With Clarity II and the correct settings, we can treat a wide range of skin tones, including darker skin. Safety depends on an individual assessment and correct calibration. We always carry out a test pulse and an individual assessment before starting a full course of treatment."
         }
       ]
     },
     "related": {
       "enabled": true,
-      "heading": "Relaterat",
+      "heading": "Related",
       "items": [
         {
-          "title": "Oönskat hår Här förklarar vi vad oönskat hår är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får o",
+          "title": "Unwanted hair Here we explain what unwanted hair is, why it occurs and how we at Vivaci Klinik can help you. You’ll find o",
           "href": "/problem/unwanted-hair"
         }
       ]
     },
     "beforeAfterCare": {
       "enabled": true,
-      "introBefore": "Raka behandlingsområdet cirka 24 timmar före besöket.",
+      "introBefore": "Shave the treatment area approximately 24 hours before your appointment.",
       "before": [
-        "Undvik vaxning, plockning och trådning i minst 4–6 veckor innan.",
-        "Undvik sol, solarium och självbrunare i minst 2–4 veckor före behandling.",
-        "Kom utan kräm, deodorant eller parfym på området som ska behandlas."
+        "Avoid waxing, plucking and threading for at least 4–6 weeks beforehand.",
+        "Avoid the sun, sunbeds and self-tanning products for at least 2–4 weeks before treatment.",
+        "Please do not apply any cream, deodorant or perfume to the area to be treated."
       ],
-      "introAfter": "Undvik sol och solarium i minst 2–4 veckor, eller tills rodnad lagt sig.",
+      "introAfter": "Avoid the sun and sunbeds for at least 2–4 weeks, or until the redness has subsided.",
       "after": [
-        "Undvik varm dusch, bastu och intensiv träning det första dygnet.",
+        "Avoid hot showers, saunas and strenuous exercise for the first 24 hours.",
         "Use mild product and moisturize the skin. If necessary, shave as instructed — do not wax or pinch hair between sessions."
       ]
     },
@@ -219,7 +219,7 @@
     },
     "quizCta": {
       "enabled": true,
-      "heading": "Osäker på vilken behandling som passar dig?",
+      "heading": "Not sure which treatment is right for you?",
       "intro": "Book a free consultation with one of our experienced therapists. We listen to your goals, assess your prerequisites and develop a plan that is tailored to you — without any compulsion to buy.",
       "primaryCta": {
         "enabled": false
@@ -232,7 +232,7 @@
     "bottomCta": {
       "enabled": true,
       "heading": "Book your free consultation",
-      "intro": "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna.",
+      "intro": "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna.",
       "primaryCta": {
         "label": "Contact us",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -240,9 +240,9 @@
     },
     "beforeAfterGallery": {
       "enabled": false,
-      "heading": "Före & Efter",
-      "intro": "Se resultat från våra behandlingar.",
-      "disclaimer": "Varje resultat är unikt och baserat på individuella förutsättningar.",
+      "heading": "Before & After",
+      "intro": "See the results of our treatments.",
+      "disclaimer": "Every result is unique and based on individual circumstances.",
       "items": []
     }
   }

@@ -214,6 +214,16 @@ def _strip_webflow_ix_preroll_styles(raw: str) -> str:
     return _WEBFLOW_IX_PREROLL_STYLE.sub("", raw)
 
 
+def _strip_invalid_lottie_images(raw: str) -> str:
+    """Drop Webflow Lottie nodes whose source is actually an image, not JSON."""
+    return re.sub(
+        r'<div\b(?=[^>]*data-animation-type=["\']lottie["\'])(?=[^>]*data-src=["\'][^"\']+\.(?:webp|png|jpe?g)(?:\?[^"\']*)?["\'])[^>]*>\s*</div>',
+        "",
+        raw,
+        flags=re.IGNORECASE,
+    )
+
+
 def nyhet_slug_from_path(request_path: str) -> str | None:
     path = unquote(request_path.split("?", 1)[0])
     if path.endswith("/") and path != "/":
@@ -268,6 +278,12 @@ def _is_shop_html(raw: str) -> bool:
 
 def wrap_html(raw: str) -> bytes:
     if "<head>" in raw:
+        if "data-vivaci-nav-actions-slot" not in raw:
+            raw = raw.replace(
+                '<div class="navbar14_menu-button',
+                '<div class="vivaci-nav-actions-slot" data-vivaci-nav-actions-slot data-vivaci-nav-actions aria-hidden="true"></div>\n        <div class="navbar14_menu-button',
+                1,
+            )
         if "vivaci-fonts.css" not in raw:
             raw = _inject_after_head(
                 raw,
@@ -283,6 +299,7 @@ def wrap_html(raw: str) -> bytes:
         raw = _strip_async_webfont_loader(raw)
         raw = _strip_navbar_scroll_animation(raw)
         raw = _strip_webflow_ix_preroll_styles(raw)
+        raw = _strip_invalid_lottie_images(raw)
         raw = _inject_after_head(raw, '<base href="/">')
         _locale_tag = (
             '<script src="/js/vivaci-locale-routing.js" type="text/javascript"></script>'
@@ -503,12 +520,14 @@ def wrap_html(raw: str) -> bytes:
                 [
                     "<style>",
                     "html{background-color:var(--vivaci-surface-page,#fff)}",
-                    "html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}",
+                    "html.vivaci-page-loading body{opacity:1;visibility:visible}",
+                    "html.vivaci-page-ready body,html:not(.vivaci-page-loading) body{opacity:1;visibility:visible}",
                     "</style>",
                     "<script>(function(){var r=document.documentElement,n='vivaci-internal-nav';"
                     "try{if(sessionStorage.getItem(n)){r.classList.add('vivaci-page-nav');"
                     "sessionStorage.removeItem(n);}}catch(e){}"
-                    "r.classList.add('vivaci-page-loading');})();</script>",
+                    "r.classList.add('vivaci-page-loading','vivaci-nav-enter-pending');"
+                    "setTimeout(function(){r.classList.remove('vivaci-nav-enter-pending');},1500);})();</script>",
                 ]
             ),
         )

@@ -2,12 +2,12 @@
   "pages": [
     {
       "slug": "integritetspolicy",
-      "title": "Integritetspolicy",
+      "title": "Privacy policy",
       "path": "/integritetspolicy"
     },
     {
       "slug": "cookies",
-      "title": "Cookiepolicy",
+      "title": "Cookie Policy",
       "path": "/cookies"
     },
     {

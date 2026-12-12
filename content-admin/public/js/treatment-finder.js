@@ -108,7 +108,10 @@
       if (gridOrphanUseQuiz) {
         btn.setAttribute("href", "#");
         btn.setAttribute("data-vivaci-quiz-trigger", "");
-        btn.setAttribute("data-vivaci-quiz-locale", "sv");
+        btn.setAttribute(
+          "data-vivaci-quiz-locale",
+          document.documentElement.getAttribute("data-vivaci-locale") || "sv"
+        );
       } else {
         btn.setAttribute("href", gridOrphanHref);
       }
@@ -498,6 +501,27 @@
         );
         emptySearch = window.VivaciI18n.t("finder.emptySearch", null, emptySearch);
         emptyCategory = window.VivaciI18n.t("finder.emptyCategory", null, emptyCategory);
+        ctaLabel = window.VivaciI18n.t("finder.readMore", null, ctaLabel);
+        ctaPrimaryLabel = window.VivaciI18n.t(
+          "finder.registerInterest",
+          null,
+          ctaPrimaryLabel
+        );
+        ctaSecondaryLabel = window.VivaciI18n.t(
+          "finder.readMore",
+          null,
+          ctaSecondaryLabel
+        );
+        gridOrphanKicker = window.VivaciI18n.t(
+          "finder.guidance",
+          null,
+          gridOrphanKicker
+        );
+        gridOrphanLabel = window.VivaciI18n.t(
+          "finder.bookConsultation",
+          null,
+          gridOrphanLabel
+        );
       }
       if (searchInput) searchInput.placeholder = searchPlaceholder;
     }

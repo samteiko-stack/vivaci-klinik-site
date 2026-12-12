@@ -1,22 +1,22 @@
 {
-  "title": "Vårens hudvårdspaket — begränsat antal",
-  "metaDescription": "Kombinera konsultation och behandling till paketpris — en nystart för huden inför sommaren.",
-  "category": "Erbjudande",
-  "excerpt": "Kombinera konsultation och behandling till ett förmånligt paketpris inför sommaren.",
+  "title": "Spring skincare set — limited stock",
+  "metaDescription": "Combine a consultation and treatment at a package price — a fresh start for your skin ahead of summer.",
+  "category": "Offer",
+  "excerpt": "Combine a consultation and treatment into a great-value package deal ahead of the summer.",
   "date": "3 Apr 2026",
   "readTime": "3 min read",
   "author": {
     "name": "Sofia Bergman",
-    "role": "Hudterapeut, Vivaci Klinik",
+    "role": "Skin therapist, Vivaci Clinic",
     "image": "/images/pexels/team-3.jpg",
-    "bio": "Sofia fokuserar på hudhälsa, produktval och skonsamma rutiner som kompletterar medicinska behandlingar."
+    "bio": "Sofia focuses on skin health, product selection and gentle skincare routines that complement medical treatments."
   },
   "heroImage": "/images/pexels/blog-1.jpg",
   "tags": [
-    "Paket",
-    "Hudvård",
-    "Erbjudande"
+    "Package",
+    "Skin care",
+    "Offer"
   ],
-  "bodyHtml": "<p>Vårens hudvårdspaket är utformat för dig som vill ha en tydlig plan: konsultation, rekommenderad behandling och uppföljning — samlat till ett paketpris.</p><p>Efter konsultationen tar vi fram en individuell rekommendation baserad på din hudtyp, dina mål och eventuell tidigare behandlingshistorik.</p><p>Paketet kan till exempel inkludera medicinsk ansiktsbehandling eller en injektionsbehandling beroende på vad som passar dig. Antalet platser är begränsat under kampanjperioden.</p><p>Vill du veta om paketet passar dig? Boka en konsultation eller kontakta oss så går vi igenom innehåll, pris och tillgängliga tider.</p>",
+  "bodyHtml": "<p>Our spring skincare package is designed for those who want a clear plan: a consultation, a recommended treatment and a follow-up — all included in a single package price.</p><p>Following the consultation, we’ll draw up a personalised recommendation based on your skin type, your goals and any previous treatment history.</p><p>The package may, for example, include a medical facial or an injection treatment, depending on what suits you best. Places are limited during the promotional period.</p><p>Would you like to find out if this package is right for you? Book a consultation or contact us, and we’ll go through the details, price and available times.</p>",
   "slug": "varens-hudvardspaket"
 }

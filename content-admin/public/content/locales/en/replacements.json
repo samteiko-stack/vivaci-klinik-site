@@ -1,80 +1,1004 @@
 {
   "pairs": [
     [
+      "Canonical split media + content “Vår metod” block (Webflow header36).\n     Structure: header.is-section > header36_component (no padding-global stack — match homepage).\n     Add --pad-top / --pad-bottom when a neighbor lacks .padding-section-large OR uses a different\n     section background (e.g. bg-light) so the image does not sit flush on the colored band.\n     Om-oss: --pad-bottom before #vivaci-om-values (bg-light). Homepage: --pad-top after header37.\n     Homepage CTA → /om-oss. About copy + CTA → /#vivaci-home-method.",
+      "Canonical split media + content “Our Method” block (Webflow header36).\n     Structure: header.is-section &gt; header36_component (no padding-global stack — match homepage).\n     Add --pad-top / --pad-bottom when a neighbouring element lacks .padding-section-large OR uses a different\n     section background (e.g. bg-light) so that the image does not sit flush against the coloured band.\n     About us: --pad-bottom before #vivaci-om-values (bg-light). Homepage: --pad-top after header37.\n     Homepage CTA → /about-us. About copy + CTA → /#vivaci-home-method."
+    ],
+    [
+      "Varje resa börjar med en personlig konsultation. Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt. Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp.",
+      "Every journey begins with a personal consultation. We listen to your concerns, review your goals and assess the treatment area. When appropriate we use advanced diagnostics and clinical photography to understand more deeply and establish a clear baseline — not only what is visible but underlying factors affecting skin, hair, face or body."
+    ],
+    [
+      "Varje resa börjar med en personlig konsultation.Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt. Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp.",
+      "Every journey begins with a personalised consultation. We listen to your concerns, review your goals and assess the area to be treated. Where appropriate, we use advanced diagnostic technology and clinical photography to gain a deeper understanding and establish a clear starting point. This enables us to identify not only what is visible, but also underlying factors that may affect your skin, hair, face or body."
+    ],
+    [
+      "Elit nisi in eleifend sed nisi. Pulvinar at orci, proin imperdiet commodo consectetur convallis risus. Sed condimentum enim dignissim adipiscing faucibus consequat, urna. Viverra purus et erat auctor aliquam. Risus, volutpat vulputate posuere purus sit congue convallis aliquet. Arcu id augue ut feugiat donec porttitor neque. Mauris, neque ultricies eu vestibulum, bibendum quam lorem id. Dolor lacus, eget nunc lectus in tellus, pharetra, porttitor.",
+      "Elit nisi in eleifend sed nisi. Pulvinar at orci, proin imperdiet commodo consectetur convallis risus. Sed condimentum enim dignissim adipiscing faucibus consequat, urna. Viverra is plain and was the author of aliquam. Risus, volutpat vulputate posuere is plain and sits congue convallis aliquet. Arcu id augue ut feugiat donec porttitor neque. Mauris, neque ultricies eu vestibulum, bibendum quam lorem id. Dolor lacus, eget nunc lectus in tellus, pharetra, porttitor."
+    ],
+    [
+      "De bästa resultaten kommer ofta från att kombinera rätt behandlingar. Vivaci erbjuder ett brett utbud av avancerad teknik, medicinska behandlingar och specialistkompetens. Det gör att vi kan skapa noggrant planerade kombinationsbehandlingar som adresserar olika aspekter av samma problematik. Vi följer din utveckling och justerar behandlingsplanen vid behov för att hjälpa dig nå bästa möjliga resultat.",
+      "The best outcomes often come from combining the right treatments. Vivaci offers advanced technology, medical treatments and specialist expertise to create carefully planned combination protocols. We follow your progress and adjust the plan when needed."
+    ],
+    [
+      "Långsiktiga resultat kräver rätt uppföljning och underhåll. Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd. Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid.",
+      "Long-term results need the right follow-up and maintenance. After treatment we give personal recommendations — follow-up visits, maintenance treatments, professional skincare or lifestyle advice — to help you preserve and support your results over time."
+    ],
+    [
+      "Långsiktiga resultat kräver rätt uppföljning och underhåll. Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd.Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid.",
+      "Long-term results require the right follow-up and maintenance. Following your treatment, we provide personalised recommendations based on your needs and progress. This may include follow-up appointments, maintenance treatments, professional skincare or lifestyle advice. Our aim is not only to improve your condition today, but also to help you maintain and support your results over time."
+    ],
+    [
+      "Stretchmärken är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.Tillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
+      "Stretch marks are a common cosmetic concern for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being. The condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically-based treatments tailored to your individual needs."
+    ],
+    [
+      "På Vivaci börjar varje behandlingsresa med en konsultation. Vi tar oss tid att förstå dina funderingar, bedöma dina individuella behov och hitta den mest lämpliga approachen för dig. Vår process — identifiera, behandla, optimera och bibehålla — genomsyrar allt vi gör, från första mötet till uppföljning.",
+      "At Vivaci, every treatment journey begins with a consultation. We take the time to understand your concerns, assess your individual needs and find the most suitable approach for you. Our process — identify, treat, optimise and maintain — underpins everything we do, from the first appointment through to follow-up."
+    ],
+    [
+      "Din behandling väljs och anpassas specifikt för dig. Baserat på konsultation och bedömning väljer våra specialister den mest lämpliga behandlingen, tekniken och protokollet för dina individuella behov. Varje behandling utförs med stark fokus på säkerhet, precision, komfort och naturliga resultat.",
+      "Your treatment is chosen and tailored specifically for you. Based on consultation and assessment our specialists select the most suitable treatment, technique and protocol. Every procedure is performed with strong focus on safety, precision, comfort and natural results."
+    ],
+    [
+      "Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend faucibus eget vestibulum felis. Dictum quis montes, sit sit. Tellus aliquam enim urna, etiam. Mauris posuere vulputate arcu amet, vitae nisi, tellus tincidunt. At feugiat sapien varius id.",
+      "Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend faucibus eget vestibulum felis. Dictum quis montes, sit sit. Tellus aliquam enim is a shade of grey, and so is the hem. The lower part of the body is curved and slanted, with a life-like, soft edge, and the lower part is a shade of grey. The top part is a light brown with a slanted edge."
+    ],
+    [
+      "Vivaci Klinik grundades med en tydlig idé: att erbjuda säkra, personliga och medicinskt förankrade estetiska behandlingar i en premium miljö. Vi är IVO-registrerade och arbetar med legitimerad personal som tar sig tid att förstå dina mål innan vi rekommenderar en behandling.",
+      "Vivaci Klinik was founded with a clear vision: to offer safe, personalised and medically sound aesthetic treatments in a premium setting. We are registered with the IVO and employ qualified staff who take the time to understand your goals before recommending a treatment."
+    ],
+    [
+      "Odio felis sagittis, morbi feugiat tortor vitae feugiat fusce aliquet. Nam elementum urna nisi aliquet erat dolor enim. Ornare id morbi eget ipsum. Aliquam senectus neque ut id eget consectetur dictum. Donec posuere pharetra odio consequat scelerisque et, nunc tortor.",
+      "Odio felis sagittis, morbi feugiat tortor vitae feugiat fusce aliquet. Nam elementum is in the colour ‘urna’, with an ‘aliquet’ in the colour ‘nisi’, and the ‘erat’ is in the colour ‘dolor’ and the ‘enim’ in the colour ‘enim’. Ornare id morbi has an ‘eget’ in the colour ‘ipsum’. Aliquam senectus is ‘neque’ in the colour ‘ut’, and id eget consectetur dictum. Donec posuere pharetra odio consequat scelerisque et, nunc tortor."
+    ],
+    [
       "Botulinumtoxin (Botox® och motsvarande preparat) är en av de mest efterfrågade behandlingarna på Vivaci Klinik. Grundkursen speglar vår kliniska vardag: du lär dig bedöma mimik, välja områden och dosera så att patienten ser utvilad ut — inte masklik.",
       "Botulinum toxin (Botox® and corresponding preparations) is one of the most requested treatments at Vivaci Clinic. The basic course reflects our clinical everyday life: you learn to assess facial expressions, choose areas and dose so that the patient looks rested — not mask clicks."
     ],
     [
-      "Behandlingar och utbildning utförs av legitimerad personal enligt gällande medicinska riktlinjer. Produktinformation på webbplatsen är vägledande; vi förbehåller oss rätten att korrigera uppenbara fel.",
-      "Treatments and training are performed by licensed personnel according to current medical guidelines. Product information on the website is indicative; we reserve the right to correct obvious errors."
+      "När du går till kassan kan du betala med bankkort (Visa, Mastercard m.fl.), Swish och Klarna — betala direkt eller dela upp köpet när Klarna erbjuds för din order. Betalningen hanteras säkert via Shopifys kassa; Vivaci lagrar inte dina kortuppgifter.",
+      "When you proceed to the checkout, you can pay by debit or credit card (Visa, Mastercard, etc.), Swish and Klarna — pay straight away or split the cost of your purchase if Klarna is available for your order. Payments are processed securely via Shopify’s checkout; Vivaci does not store your card details."
+    ],
+    [
+      "Vi säljer inte dina uppgifter. Uppgifter kan delas med betalleverantörer, bokningssystem, IT-leverantörer och andra personuppgiftsbiträden som endast får behandla data enligt våra instruktioner och avtal. Uppgifter kan lämnas ut om lagen kräver det.",
+      "We do not sell your personal data. Personal data may be shared with payment providers, booking systems, IT service providers and other data processors, who are only permitted to process data in accordance with our instructions and agreements. Personal data may be disclosed if required by law."
+    ],
+    [
+      "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.Vi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.",
+      "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna. We assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan to your needs."
+    ],
+    [
+      "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.Symtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
+      "Common signs include changes in the texture, colour or appearance of the skin in the affected area. Symptoms vary from person to person. During a free consultation, our experts will assess your specific condition."
+    ],
+    [
+      "The rich text element allows you to create and format headings, paragraphs, blockquotes, images, and video all in one place instead of having to add and format them individually. Just double-click and easily create content.",
+      "The rich text element allows you to create and format headings, paragraphs, block quotes, images and videos all in one place, rather than having to add and format them individually. Simply double-click to create content with ease."
+    ],
+    [
+      "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.Vi går igenom de faktorer som kan bidra till stretchmärken och skapar en behandlingsplan baserad på din unika situation.",
+      "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing. We’ll go through the factors that can contribute to stretch marks and draw up a treatment plan based on your unique situation."
+    ],
+    [
+      "Legitimation, vit klinikrock om du har, och eventuell egen modell (vi skickar screeningformulär i förväg). Förberedande e-learning (ca 90 min) skickas två veckor före kursstart — den ska vara genomförd innan du praktiserar.",
+      "Identification, a white lab coat if you have one, and any model of your own (we will send you a screening form in advance). The preparatory e-learning module (approx. 90 mins) will be sent two weeks before the course starts — you must have completed it before you begin your practical training."
+    ],
+    [
+      "En introduktionskurs för behörig medicinsk personal som vill komma igång med botulinumtoxin i klinisk vardag. Du får samma struktur som Vivaci använder i mottagningen: tydlig bedömning, låga doser och naturliga resultat.",
+      "An introductory course for qualified medical staff who wish to start using botulinum toxin in their day-to-day clinical practice. You’ll follow the same approach that Vivaci uses in its clinic: clear assessment, low doses and natural-looking results."
+    ],
+    [
+      "Har du betalat i förskott och avbokar i enlighet med reglerna ovan återbetalar vi beloppet till samma betalsätt inom rimlig tid. Del av förskottsbetalning kan enligt avtal vara icke återbetalningsbar vid sen avbokning.",
+      "If you have paid in advance and cancel in accordance with the rules set out above, we will refund the amount to the same payment method within a reasonable time. Depending on the terms of the agreement, part of the advance payment may be non-refundable in the event of a late cancellation."
+    ],
+    [
+      "Här förklarar vi vad fina linjer & rynkor är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
+      "Here, we explain what fine lines and wrinkles are, why they appear, and how we at Vivaci Klinik can help you. You’ll also find out more about assessments, treatment options and which approach is best suited to your specific needs."
+    ],
+    [
+      "Effekten utvecklas gradvis: de första förändringarna märks efter 3–7 dagar och full effekt nås efter cirka två veckor. Därefter håller resultatet vanligtvis i 3–6 månader innan muskelaktiviteten gradvis återkommer.",
+      "The effect develops gradually: the first changes become noticeable after 3–7 days, and the full effect is achieved after around two weeks. The results then usually last for 3–6 months before muscle activity gradually returns."
+    ],
+    [
+      "Vivaci Klinik värnar om din personliga integritet. Denna policy beskriver hur vi samlar in, använder, lagrar och skyddar personuppgifter i enlighet med EU:s dataskyddsförordning (GDPR) och tillämplig svensk lag.",
+      "Vivaci Klinik is committed to protecting your privacy. This policy sets out how we collect, use, store and protect personal data in accordance with the EU General Data Protection Regulation (GDPR) and applicable Swedish law."
+    ],
+    [
+      "Dessa villkor gäller när du bokar behandling, köper produkter i webshoppen eller anmäler dig till utbildning hos Vivaci Klinik (\"vi\", \"oss\"). Genom att genomföra en bokning eller ett köp godkänner du villkoren.",
+      "These terms and conditions apply when you book a treatment, purchase products from the online shop or enrol on a course at Vivaci Klinik (“we”, “us”). By making a booking or a purchase, you agree to these terms and conditions."
+    ],
+    [
+      "I Solna Centrum möter vi patienter från hela Stockholm — med samma omsorg i konsultationsrummet som i behandlingsrummet. Här får du tydlig vägledning, transparent information och resultat som ser naturliga ut.",
+      "At Solna Centrum, we welcome patients from all over Stockholm — offering the same level of care in the consultation room as in the treatment room. Here, you’ll receive clear guidance, transparent information and results that look natural."
+    ],
+    [
+      "Du har rätt till information, rättelse, radering (i den utsträckning lagen medger), begränsning, invändning mot viss behandling och dataportabilitet. Du kan också klaga hos Integritetsskyddsmyndigheten (IMY).",
+      "You have the right to access, rectification, erasure (to the extent permitted by law), restriction, objection to certain processing and data portability. You may also lodge a complaint with the Data Protection Authority (IMY)."
+    ],
+    [
+      "Legitimerad läkare, tandläkare med särskild behörighet eller sjuksköterska med vidareutbildning inom estetisk medicin. Minst ett års erfarenhet av kliniskt patientarbete. Vi begär legitimation vid anmälan.",
+      "A registered doctor, dentist with specialist qualifications, or nurse with further training in aesthetic medicine. At least one year’s experience of clinical patient care. We require proof of registration upon application."
+    ],
+    [
+      "Sommaren innebär ofta resa, semester och ett mer rörligt schema. På Vivaci Klinik erbjuder vi därför digitala videokonsultationer så att du kan få en professionell bedömning utan att vänta till hösten.",
+      "Summer often means travel, holidays and a busier schedule. At Vivaci Klinik, we therefore offer digital video consultations so that you can receive a professional assessment without having to wait until the autumn."
+    ],
+    [
+      "Priser anges i svenska kronor inklusive moms om inget annat anges. Betalning sker enligt valt sätt vid bokning, köp eller efter behandling enligt överenskommelse. Vi kan använda extern betalleverantör.",
+      "Prices are quoted in Swedish kronor, inclusive of VAT, unless otherwise stated. Payment is made via the method selected at the time of booking, purchase or following treatment, as agreed. We may use an external payment provider."
     ],
     [
       "\"Ipsum sit mattis nulla quam nulla. Gravida id gravida ac enim mauris id. Non pellentesque congue eget consectetur turpis. Sapien, dictum molestie sem tempor. Diam elit, orci, tincidunt aenean tempus.\"",
       "“Ipsum sit mattis nulla quam nulla. Pregnant id pregnant ac enim mauris id. Non pellentesque congue own consectetur turpis. Sapien, dictum molestie sem tempor. Diam elite, orci, tincidunt aenean tempus.\""
     ],
     [
+      "Behandlingar och utbildning utförs av legitimerad personal enligt gällande medicinska riktlinjer. Produktinformation på webbplatsen är vägledande; vi förbehåller oss rätten att korrigera uppenbara fel.",
+      "Treatments and training are performed by licensed personnel according to current medical guidelines. Product information on the website is indicative; we reserve the right to correct obvious errors."
+    ],
+    [
+      "Frakt och leveranstid beräknas i kassan utifrån din adress. Vi skickar inom Sverige med spårbar leverans där det är tillgängligt. Du får bekräftelse och spårningslänk via e-post när ordern är skickad.",
+      "Postage and delivery times are calculated at checkout based on your address. We dispatch orders within Sweden using a trackable delivery service where available. You will receive a confirmation and a tracking link by email once your order has been dispatched."
+    ],
+    [
+      "Skin boosters och biorevitalisering för förbättrad hudkvalitet, lyster och fina linjer. Lär dig serieprotokoll, kombination med Vivacis hudprogram och patientkommunikation kring gradvisa resultat.",
+      "Skin boosters and biorevitalisation to improve skin quality, radiance and the appearance of fine lines. Learn about treatment protocols, how to combine these with the Vivacis skincare programme, and how to communicate with patients regarding gradual results."
+    ],
+    [
       "Botulinumtoxin blockerar tillfälligt nervsignalerna till den behandlade muskeln. När muskeln slappnar av slätas huden ovanför ut — och de linjer som mimiken skapat blir mjukare eller försvinner.",
       "The botulinum toxin temporarily blocks the nerve signals to the treated muscle. As the muscle relaxes, the skin above it smoothes out — and the lines created by the mimicry become softer or disappear."
+    ],
+    [
+      "Lär dig bygga volym och kontur säkert — från patientbedömning till injektion i kind, käklinje och läppintroduktion. Kursen bygger på Vivacis filler-protokoll och fokus på naturliga proportioner.",
+      "Learn how to build volume and contour safely — from patient assessment to injections in the cheeks, jawline and lips. The course is based on Vivaci’s filler protocol and focuses on natural proportions."
+    ],
+    [
+      "Under samtalet går vi igenom dina mål, eventuella tidigare behandlingar och lämpliga alternativ. Du får en tydlig rekommendation och kan boka tid för behandling när du är tillbaka i Stockholm.",
+      "During the consultation, we’ll go through your goals, any previous treatments you’ve had and suitable options. You’ll receive a clear recommendation and can book an appointment for treatment when you’re back in Stockholm."
     ],
     [
       "Boka en kostnadsfri konsultation med en av våra erfarna behandlare. Vi lyssnar på dina mål, bedömer dina förutsättningar och tar fram en plan som är skräddarsydd för dig — helt utan köptvång.",
       "Book a free consultation with one of our experienced therapists. We listen to your goals, assess your prerequisites and develop a plan that is tailored to you — without any compulsion to buy."
     ],
     [
+      "Skin boosters passar patienter som vill jobba med hudkvalitet snarare än volym. Kursen kopplar produktval till hudtyp, ålder och livsstil — och till hur du paketerar serier i kliniken.",
+      "Skin boosters are suitable for patients who wish to focus on skin quality rather than volume. The course links product selection to skin type, age and lifestyle — and to how you package treatment programmes in the clinic."
+    ],
+    [
       "På Vivaci börjar varje behandlingsresa med en konsultation. Vi tar oss tid att förstå dina funderingar, bedöma dina individuella behov och hitta den mest lämpliga approachen för dig.",
       "At Vivaci every journey starts with a consultation. We take time to understand your concerns, assess your needs and find the most suitable approach for you."
+    ],
+    [
+      "Vi har lanserat Mina sidor — en trygg digital yta där du som patient kan följa bokningar, ta del av information efter besök och kommunicera med kliniken på ett mer strukturerat sätt.",
+      "We have launched ‘My Pages’ — a secure digital platform where, as a patient, you can keep track of your appointments, access information following your visits and communicate with the clinic in a more structured way."
+    ],
+    [
+      "Om något kräver vidare utredning eller kirurgisk åtgärd hänvisar vi dig vidare i rätt vårdkedja. Kontakta oss om du är osäker — det är alltid bättre att fråga en gång för mycket.",
+      "If anything requires further investigation or surgical treatment, we will refer you to the appropriate care pathway. Please contact us if you are unsure — it is always better to ask once too often."
+    ],
+    [
+      "Fillers ställer högre krav på anatomi än botox. På den här kursen lär du dig identifiera riskzoner, välja produktviskosite och arbeta med både nål och kanyl där det är indicerat.",
+      "Fillers place greater demands on anatomical knowledge than Botox. On this course, you will learn to identify risk areas, select the appropriate product viscosity and work with both needles and cannulas where indicated."
+    ],
+    [
+      "Paketet kan till exempel inkludera medicinsk ansiktsbehandling eller en injektionsbehandling beroende på vad som passar dig. Antalet platser är begränsat under kampanjperioden.",
+      "The package may, for example, include a medical facial or an injection treatment, depending on what suits you best. Places are limited during the promotional period."
+    ],
+    [
+      "Utbildningen följer svensk regelverk kring reklam, journal och IVO-krav för estetiska injektioner. All praktik sker på frivilliga modeller som screenats enligt vårt protokoll.",
+      "The course complies with Swedish regulations on advertising, medical journalism and IVO requirements for aesthetic injections. All practical training is carried out on volunteer models who have been screened in accordance with our protocol."
+    ],
+    [
+      "Officiell certifieringsdag för HydraFacial — maskin, handstycken, serumval och patientflöde från konsultation till seriebehandling. Godkänd examination krävs för certifikat.",
+      "Official HydraFacial certification day — the machine, handpieces, choice of serums and patient flow from consultation to a course of treatments. A pass in the examination is required to obtain the certificate."
+    ],
+    [
+      "Huden förändras över tid — det är normalt. Men vissa förändringar bör bedömas av en läkare: asymmetri, ojämn kant, färgskiftningar, växande storlek eller sår som inte läker.",
+      "The skin changes over time — this is normal. However, certain changes should be assessed by a doctor: asymmetry, irregular edges, changes in colour, an increase in size, or sores that do not heal."
+    ],
+    [
+      "Om vi bedömer att ett fysiskt möte behövs innan behandling, berättar vi det tydligt. Boka via vår kontaktsida eller telefon — ange gärna att du önskar digital konsultation.",
+      "If we consider that a face-to-face appointment is required before treatment, we will make this clear. Book via our contact page or by telephone — please do mention that you would like a digital consultation."
     ],
     [
       "Avbokning senare än 48 timmar före eller uteblivet besök: vi kan debitera en avbokningsavgift motsvarande behandlingens ordinarie pris, om inte annat skriftligen avtalats.",
       "Cancellation later than 48 hours before or no visit: we may charge a cancellation fee equal to the regular price of the treatment, unless otherwise agreed in writing."
     ],
     [
+      "Premium estetisk medicin i hjärtat av Solna. Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård — med fokus på patientsäkerhet och naturliga resultat.",
+      "Premium aesthetic medicine in the heart of Solna. We combine medical expertise, advanced technology and personalised care — with a focus on patient safety and natural-looking results."
+    ],
+    [
+      "Kom gärna utan tung makeup i behandlingsområdet, undvik alkohol dagen innan om du får injektionsbehandling, och ta med en lista över läkemedel och eventuella allergier.",
+      "Please avoid wearing heavy make-up in the treatment area, avoid alcohol the day before if you are having an injection treatment, and bring a list of any medicines you are taking and any allergies you may have."
+    ],
+    [
+      "Sol, ålder och genetik påverkar risken. Regelbundna kontroller gör att misstänkta förändringar kan upptäckas tidigt, vilket ger bättre förutsättningar för rätt åtgärd.",
+      "Sun exposure, age and genetics all influence the risk. Regular check-ups enable suspicious changes to be detected at an early stage, which improves the chances of taking the right course of action."
+    ],
+    [
+      "GSAP Scroll-in Animation: add attribute is-div to any container to animate its immediate children.\n     Children will slide up from below and blur -> sharp on enter.",
+      "GSAP Scroll-in Animation: add the ‘is-div’ attribute to any container to animate its immediate children.\n     The children will slide up from below and transition from blurred to sharp on entry."
+    ],
+    [
+      "Efter behandlingen får du skriftliga råd. Planera gärna in lite lugn tid samma dag — särskilt om du har socialt program där synliga rodnader tillfälligt kan synas.",
+      "After your treatment, you will be given written advice. Do try to set aside some quiet time on the same day — especially if you have social engagements where visible redness may temporarily be noticeable."
+    ],
+    [
+      "Du får inloggningsuppgifter i samband med ditt besök eller via den e-postadress du registrerat hos oss. Har du frågor om aktivering hjälper receptionen dig gärna.",
+      "You will receive your login details either during your visit or via the email address you have registered with us. If you have any questions about activation, the reception team will be happy to help."
+    ],
+    [
+      "Konsultationer och behandlingar bokas via vår webbplats, telefon eller på plats. Du ansvarar för att lämna korrekta kontaktuppgifter och relevant hälsinformation.",
+      "Consultations and treatments can be booked via our website, by telephone or in person. You are responsible for providing accurate contact details and relevant health information."
+    ],
+    [
+      "Strukturerad utbildning i kemisk peeling — från ytlig AHA till medeldjupa protokoll. Bedöm hud, välj syra, planera serier och hantera eftervård och pigmentrisk.",
+      "Structured training in chemical peels — from superficial AHA treatments to medium-depth protocols. Assess the skin, select the acid, plan treatment courses and manage aftercare and the risk of hyperpigmentation."
+    ],
+    [
+      "Oöppnade produkter kan returneras enligt distansavtalslagen inom 14 dagar från mottagande, om inte annat anges för hygienprodukter. Kontakta oss innan retur.",
+      "Unopened products may be returned in accordance with the Distance Contracts Act within 14 days of receipt, unless otherwise stated for hygiene products. Please contact us before returning any items."
+    ],
+    [
+      "Portalen är tänkt att komplettera, inte ersätta, det personliga mötet. Känsliga medicinska frågor hanteras fortsatt enligt våra rutiner och journalsäkerhet.",
+      "The portal is intended to complement, not replace, face-to-face consultations. Sensitive medical matters will continue to be handled in accordance with our procedures and medical record security protocols."
+    ],
+    [
+      "Eftersom effekten är tillfällig och reversibel kan behandlingen anpassas över tid — dos och områden justeras utifrån hur du svarar och vad du vill uppnå.",
+      "As the effect is temporary and reversible, the treatment can be adapted over time — the dose and treatment areas are adjusted based on your response and your treatment goals."
+    ],
+    [
+      "För dig som söker mer varaktiga förbättringar erbjuder vi selektiva kirurgiska ingrepp — alltid med fokus på säkerhet, precision och naturliga resultat.",
+      "For those seeking more lasting improvements, we offer selective surgical procedures — always with a focus on safety, precision and natural-looking results."
+    ],
+    [
+      "Vårens hudvårdspaket är utformat för dig som vill ha en tydlig plan: konsultation, rekommenderad behandling och uppföljning — samlat till ett paketpris.",
+      "Our spring skincare package is designed for those who want a clear plan: a consultation, a recommended treatment and a follow-up — all included in a single package price."
+    ],
+    [
+      "Legitimerad personal med injektionsvana eller genomförd botox-grundkurs. Du bör ha grundläggande kunskap i ansiktsanatomi (e-learning skickas i förväg).",
+      "Qualified staff with experience of administering injections or who have completed a basic Botox course. You should have a basic understanding of facial anatomy (e-learning material will be sent in advance)."
+    ],
+    [
       "Behandlingar kan ske i steg. Ibland är det bättre att börja försiktigt och utvärdera efter ett par veckor, särskilt vid filler eller kombinationsplaner.",
       "Treatments can be done in steps. Sometimes it is better to start cautiously and evaluate after a couple of weeks, especially in the case of filler or combination plans."
+    ],
+    [
+      "Hos Vivaci Klinik gör vi en strukturerad bedömning. Vid behov använder vi dermatoskopi och dokumenterar fynd så att vi kan följa utvecklingen över tid.",
+      "At Vivaci Clinic, we carry out a structured assessment. Where necessary, we use dermatoscopy and document our findings so that we can monitor progress over time."
+    ],
+    [
+      "HydraFacial är en av Vivacis mest bokade hudbehandlingar. Certifieringen säkerställer att hela teamet följer samma protokoll för säkerhet och resultat.",
+      "HydraFacial is one of Vivaci’s most popular skincare treatments. The certification ensures that the whole team follows the same protocols for safety and results."
+    ],
+    [
+      "Injektörer eller hudterapeuter i medicinsk estetisk miljö. Botox- eller filler-grund rekommenderas. Legitimering/klinikkoppling verifieras vid anmälan.",
+      "Practitioners or skincare therapists working in a medical aesthetics setting. A basic understanding of Botox or fillers is recommended. Professional registration and affiliation with a clinic will be verified upon registration."
+    ],
+    [
+      "På Vivaci Klinik är målet aldrig ett “gjort” utseende. Vi utgår från din anatomi, dina proportioner och vad som är medicinskt lämpligt — inte trender.",
+      "At Vivaci Clinic, the aim is never to achieve an ‘artificial’ look. We base our approach on your anatomy, your proportions and what is medically appropriate — not on trends."
+    ],
+    [
+      "Cookies är små textfiler som lagras i din webbläsare. De används för att webbplatsen ska fungera, komma ihåg val och — i vissa fall — mäta användning.",
+      "Cookies are small text files stored in your browser. They are used to ensure the website works properly, to remember your preferences and — in some cases — to measure usage."
+    ],
+    [
+      "Peeling är effektivt när indikation, koncentration och hudens tolerans matchar. Kursen ger beslutsstöd för acne, pigment, photoaging och känslig hud.",
+      "Exfoliation is effective when the indication, concentration and skin tolerance are all appropriate. The course provides guidance on treatment decisions for acne, pigmentation, photoageing and sensitive skin."
+    ],
+    [
+      "Under konsultationen går vi igenom förväntningar, risker, eftervård och realistiska resultat. Du ska alltid känna dig informerad innan du tar beslut.",
+      "During the consultation, we will go through your expectations, the risks involved, aftercare and realistic outcomes. You should always feel fully informed before making a decision."
     ],
     [
       "Från acne och rosacea till pigmentering och förstorade porer — utforska vanliga hudproblem och läs mer om hur vi bedömer och behandlar dem på Vivaci.",
       "From acne and rosacea to pigmentation and enlarged pores — explore common skin concerns and how we assess and treat them at Vivaci."
     ],
     [
+      "En första behandling behöver inte kännas osäker. Med rätt förberedelse blir besöket mer avslappnat och resultatet lättare att utvärdera tillsammans.",
+      "Your first appointment doesn’t have to feel daunting. With the right preparation, the visit will be more relaxed and it will be easier to assess the results together."
+    ],
+    [
+      "Injektör eller hudterapeut i medicinsk estetisk miljö. Botox- eller filler-grund rekommenderas. Legitimation/klinikkoppling verifieras vid anmälan.",
+      "Injector or skincare therapist working in a medical aesthetics setting. A basic understanding of Botox or fillers is recommended. Professional registration and affiliation with a clinic will be verified upon registration."
+    ],
+    [
+      "Muskelanatomi i övre ansikte, dynamiska vs statiska linjer, kontraindikationer, produkter och förvaring. Genomgång av konsultationsflöde och foto.",
+      "Muscle anatomy of the upper face, dynamic versus static lines, contraindications, products and storage. Review of the consultation process and photographs."
+    ],
+    [
+      "Heldagsutbildning med teori, live-demonstration och handledd praktik i små grupper (max 8 deltagare). Kursmaterial, lunch och kursintyg ingår.",
+      "A full-day training course comprising theory, live demonstrations and supervised practical sessions in small groups (maximum 8 participants). Course materials, lunch and a course certificate are included."
+    ],
+    [
+      "Eftervård och realistiska förväntningar är en del av resultatet. Vi berättar vad som är normalt de första dagarna och när du bör höra av dig.",
+      "Aftercare and realistic expectations are part of the outcome. We’ll explain what’s normal during the first few days and when you should get in touch."
+    ],
+    [
+      "Medicinsk direktör, Vivaci Klinik. Anna leder klinikens medicinska arbete med fokus på säkerhet, tydlig information och naturliga resultat.",
+      "Medical Director, Vivaci Clinic. Anna leads the clinic’s medical work, focusing on safety, clear information and natural results."
+    ],
+    [
+      "Kliniska utbildningar för medicinsk personal — teori, demonstration och praktik under handledning av erfarna specialister på Vivaci Klinik.",
+      "Clinical training courses for medical staff — theory, demonstrations and practical sessions under the supervision of experienced specialists at Vivaci Clinic."
+    ],
+    [
+      "Målet är enklare vardag för dig och bättre uppföljning för oss — så att din behandlingsresa blir tydlig från första kontakt till eftervård.",
+      "The aim is to make your day-to-day life easier and to improve our follow-up — so that your treatment journey is clear from the very first contact right through to aftercare."
+    ],
+    [
+      "Vi vill att du ska känna dig trygg när du bokar hos Vivaci Klinik. Nedan beskriver vi hur avbokning, ombokning och återbetalning fungerar.",
+      "We want you to feel confident when booking with Vivaci Klinik. Below, we explain how cancellations, rebookings and refunds work."
+    ],
+    [
+      "Legitimerad personal med injektionsvana eller genomförd botox-grundkurs. Legitimation och vid behov klinikkoppling verifieras vid anmälan.",
+      "Qualified staff with experience of administering injections or who have completed a basic Botox course. Qualifications and, where necessary, affiliation with a clinic will be verified upon registration."
+    ],
+    [
+      "Intyget visar att du genomfört grundutbildningen. Du ska följa din arbetsgivares/kliniks medicinska ansvar och eventuella försäkringskrav.",
+      "This certificate confirms that you have completed the basic training. You must comply with your employer’s or clinic’s medical responsibilities and any insurance requirements."
+    ],
+    [
+      "Efter konsultationen tar vi fram en individuell rekommendation baserad på din hudtyp, dina mål och eventuell tidigare behandlingshistorik.",
+      "Following the consultation, we will draw up a personalised recommendation based on your skin type, your goals and any previous treatment history."
+    ],
+    [
+      "Sjuksköterska, Vivaci Klinik. Maria arbetar nära patienter inför och efter behandling och sammanfattar praktiska råd från klinikens team.",
+      "Nurse, Vivaci Clinic. Maria works closely with patients before and after treatment and summarises practical advice from the clinic’s team."
+    ],
+    [
       "Behöver du flytta tiden? Kontakta oss så snart som möjligt via telefon eller info@vivaci.se. Vi försöker hitta en ny tid som passar dig.",
       "Need to move the time? Contact us as soon as possible by phone or info@vivaci.se. We are trying to find a new time that suits you."
+    ],
+    [
+      "Vi finns här för att hjälpa dig välja rätt behandling och besvara alla dina frågor. Boka tid eller kontakta oss — vi guidar dig gärna.",
+      "We’re here to help you choose the right treatment and answer any questions you may have. Book an appointment or get in touch — we’ll be happy to guide you."
+    ],
+    [
+      "Vi kan använda lokal lagring i webbläsaren för t.ex. varukorg och språkval. Detta är nödvändigt för att tjänsten ska fungera smidigt.",
+      "We may use local storage in the browser for purposes such as the shopping basket and language selection. This is necessary to ensure the service runs smoothly."
+    ],
+    [
+      "Microneedling med Dermapen 4 — sterila rutiner, nåldjup per område, serumval och indikationer från ärr och porer till hudföryngring.",
+      "Microneedling with the Dermapen 4 — sterile procedures, needle depth per area, choice of serum and indications ranging from scars and pores to skin rejuvenation."
+    ],
+    [
+      "Kvalitetsprodukter för hud, hår och välmående — utvalda av vårt team så du kan fortsätta din rutin hemma mellan besöken på kliniken.",
+      "High-quality products for skin, hair and wellbeing — hand-picked by our team so you can continue your routine at home between visits to the clinic."
+    ],
+    [
+      "Under konsultationen bedömer vi ansiktet i vila och rörelse. Det hjälper oss att välja rätt produkt, teknik och mängd för just dig.",
+      "During the consultation, we assess your face both at rest and in motion. This helps us to choose the right product, technique and amount for you specifically."
+    ],
+    [
+      "Hudterapeut, Vivaci Klinik. Sofia fokuserar på hudhälsa, produktval och skonsamma rutiner som kompletterar medicinska behandlingar.",
+      "Skin therapist, Vivaci Clinic. Sofia specialises in skin health, product selection and gentle skincare routines that complement medical treatments."
+    ],
+    [
+      "Vill du veta om paketet passar dig? Boka en konsultation eller kontakta oss så går vi igenom innehåll, pris och tillgängliga tider.",
+      "Would you like to find out if this package is right for you? Book a consultation or get in touch with us, and we’ll go through the details, price and available times."
+    ],
+    [
+      "Vid sjukdom, tekniska störningar eller andra oförutsedda händelser kan vi behöva omboka. Du erbjuds då ny tid eller återbetalning.",
+      "In the event of illness, technical difficulties or other unforeseen circumstances, we may need to reschedule. You will then be offered a new appointment or a refund."
+    ],
+    [
+      "Manage your colors easily with global color schemes simply adding the color scheme class to the section you want it applied to.",
+      "Manage your colours easily using global colour schemes by simply adding the colour scheme class to the section you want it to apply to."
+    ],
+    [
+      "Erfarna specialister inom estetisk medicin — läkare, kirurger och behandlare som arbetar tillsammans kring din behandlingsplan.",
+      "Experienced specialists in aesthetic medicine — doctors, surgeons and practitioners who work together on your treatment plan."
+    ],
+    [
+      "Utforska vårt utbud av medicinska och estetiska behandlingar — från injektioner och hudvård till kropp, hår och plastikkirurgi.",
+      "Explore our range of medical and aesthetic treatments — from injections and skincare to body, hair and cosmetic surgery."
+    ],
+    [
+      "Hudterapeuter, sjuksköterskor och läkare som ska arbeta med HydraFacial på klinik. Ingen tidigare HydraFacial-erfarenhet krävs.",
+      "Skin therapists, nurses and doctors who will be using HydraFacial in a clinic. No previous experience of HydraFacial is required."
+    ],
+    [
+      "Hudterapeut, sjuksköterska eller läkare som ska arbeta med HydraFacial på klinik. Ingen tidigare HydraFacial-erfarenhet krävs.",
+      "Skin therapist, nurse or doctor who will be using HydraFacial in a clinic. No previous experience of HydraFacial is required."
+    ],
+    [
+      "hjälper oss förstå hur webbplatsen används så att vi kan förbättra innehåll och struktur (endast med samtycke där det krävs).",
+      "helps us understand how the website is used so that we can improve its content and structure (only with consent where required)."
+    ],
+    [
+      "Dermapen används dagligen i Vivacis hudprogram. Kursen kopplar teknik till evidens och till hur du säljer serier mot patient.",
+      "The Dermapen is used daily as part of Vivaci’s skincare programme. The course combines the technology with evidence-based practice and teaches you how to sell treatment programmes to patients."
+    ],
+    [
+      "Videokonsultationen genomförs av våra erfarna specialister och följer samma medicinska riktlinjer som ett besök på kliniken.",
+      "The video consultation is carried out by our experienced specialists and follows the same medical guidelines as a visit to the clinic."
+    ],
+    [
+      "Upplever du att något inte stämmer med en produktleverans, kontakta oss inom skälig tid på info@vivaci.se så hjälper vi dig.",
+      "If you feel that something is wrong with a product delivery, please contact us within a reasonable time at info@vivaci.se and we will help you."
+    ],
+    [
+      "Vi ansvarar för tjänster enligt tvingande konsumentlagstiftning. Vi ansvarar inte för indirekta skador eller force majeure.",
+      "We are liable for services in accordance with mandatory consumer legislation. We are not liable for indirect damage or force majeure."
+    ],
+    [
+      "Välj ett tillfälle och klicka Anmäl nu — ange önskat datum, titel och fakturauppgifter. Vi återkommer inom två arbetsdagar.",
+      "Select a session and click ‘Register now’ — enter your preferred date, title and billing details. We’ll get back to you within two working days."
+    ],
+    [
+      "Vi använder tekniska och organisatoriska åtgärder för att skydda uppgifter mot obehörig åtkomst, förlust och missbruk.",
+      "We use technical and organisational measures to protect data against unauthorised access, loss and misuse."
+    ],
+    [
+      "Du kan blockera eller radera cookies i webbläsarens inställningar. Vissa funktioner kan då sluta fungera som avsett.",
+      "You can block or delete cookies in your browser settings. Some features may then stop working as intended."
+    ],
+    [
+      "Har du frågor eller vill boka en kostnadsfri konsultation? Hör av dig — vi återkommer inom 24 timmar på vardagar.",
+      "Do you have any questions or would you like to book a free consultation? Get in touch — we’ll get back to you within 24 hours on weekdays."
+    ],
+    [
+      "För konsultationer och behandlingar som utförs enligt överenskommen tid gäller särskilda regler; se även sidan",
+      "Special rules apply to consultations and treatments carried out at an agreed time; see also the page"
+    ],
+    [
+      "Heldagskurs med obligatorisk e-learning, fallgenomgångar och handledd praktik. Max 6 deltagare per tillfälle.",
+      "Full-day course comprising compulsory e-learning, case studies and supervised practical training. Maximum of 6 participants per session."
+    ],
+    [
+      "Handledd praktik — minst ett område per deltagare. Instruktör godkänner dos och teknik före varje behandling.",
+      "Supervised practical training — at least one area per participant. The instructor approves the dosage and technique before each treatment."
+    ],
+    [
+      "Övriga kunduppgifter sparas så länge det behövs för syftet eller tills du begär radering där det är tillåtet.",
+      "Other customer data is retained for as long as is necessary for the purpose, or until you request its deletion where permitted."
+    ],
+    [
+      "Hudterapeut i medicinsk miljö, sjuksköterska eller läkare. Du ska arbeta under klinikens medicinska ansvar.",
+      "A skin therapist working in a medical setting, a nurse or a doctor. You will work under the clinic’s medical supervision."
+    ],
+    [
+      "Efter godkänd nivå registreras du som certifierad behandlare och får tillgång till uppdaterade protokoll.",
+      "Once you have passed the assessment, you will be registered as a certified practitioner and will have access to updated protocols."
+    ],
+    [
+      "Rättslig grund: avtal, rättslig förpliktelse, samtycke eller berättigat intresse beroende på behandling.",
+      "Legal basis: contract, legal obligation, consent or legitimate interest, depending on the processing."
+    ],
+    [
+      "Ja — demo, praktikprodukter och bokade modeller ingår. Egen modell kan användas efter godkänd screening.",
+      "Yes — demos, training products and booked models are included. You may use your own model following successful screening."
+    ],
+    [
+      "Legitimerad HCP enligt svensk lag. Vi verifierar legitimation och yrkeskategori innan plats bekräftas.",
+      "A registered healthcare professional (HCP) under Swedish law. We verify your registration and professional category before confirming your place."
+    ],
+    [
+      "Live-behandling av modell: markering, dosering, injektionsteknik och eftervård. Frågestund under demo.",
+      "Live demonstration on a model: marking, dosing, injection technique and aftercare. Q&amp;A session during the demonstration."
+    ],
+    [
+      "Webbplatsens innehåll tillhör Vivaci Klinik eller licensgivare och får inte kopieras utan tillstånd.",
+      "The content of this website is the property of Vivaci Klinik or its licensors and may not be copied without permission."
+    ],
+    [
+      "Medicinsk estetisk personal eller erfaren hudterapeut under medicinskt ansvar på registrerad klinik.",
+      "Medical aesthetics staff or an experienced skincare therapist working under medical supervision at a registered clinic."
+    ],
+    [
+      "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna.",
+      "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna."
+    ],
+    [
+      "uppgifter du lämnar vid konsultation, bokning och behandling, samt journal enligt gällande regler.",
+      "information you provide during consultations, bookings and treatment, as well as your medical records in accordance with current regulations."
+    ],
+    [
+      "Denna policy beskriver hur Vivaci Klinik använder cookies och liknande tekniker på vår webbplats.",
+      "This policy explains how Vivaci Klinik uses cookies and similar technologies on our website."
+    ],
+    [
+      "Fat compartments, artärkartor, hyaluronsyrans egenskaper, G-prime och produktval per indikation.",
+      "Fat compartments, arterial maps, the properties of hyaluronic acid, G-prime and product selection by indication."
+    ],
+    [
+      "Halvdagskurs med teori, demo och praktik. Protokollbank och prissättningsstöd för klinik ingår.",
+      "Half-day course comprising theory, demonstrations and practical sessions. Includes a protocol library and pricing support for clinics."
+    ],
+    [
+      "Halvdag teori, demo och behandlingsplanering. Inkluderar Vivacis peel-protokoll per indikation.",
+      "Half-day session covering theory, demonstrations and treatment planning. Includes Vivacis’s peel protocols for each indication."
+    ],
+    [
+      "Rotation mellan stationer: kanyl kind, nål käklinje, läppintroduktion (teori + ev. observatör).",
+      "Rotation between stations: cannula in the cheek, needle in the jawline, lip insertion (theory + observer if applicable)."
+    ],
+    [
+      "Ombokning kostnadsfritt till 14 dagar före start. Senare avbokning debiteras 50 % av avgiften.",
+      "Rescheduling is free of charge up to 14 days before the start date. For cancellations made after this date, 50 per cent of the fee will be charged."
+    ],
+    [
+      "Certifiering enligt leverantörens krav med Vivacis kliniska tillägg. Examination samma dag.",
+      "Certification in accordance with the supplier’s requirements, including Vivaci’s clinical addendum. Examination on the same day."
+    ],
+    [
+      "Utbildning och kampanjpriser kan ha särskilda avbokningsregler — dessa framgår vid anmälan.",
+      "Training courses and promotional offers may be subject to specific cancellation policies — these are set out at the time of booking."
     ],
     [
       "Skonsamma, effektiva behandlingar utformade för naturliga resultat — i en lugn klinikmiljö.",
       "Gentle, effective treatments designed for natural results — in a calm clinic environment."
     ],
     [
+      "Shadows allow you to add depth and realism to designs by positioning elements on a z-axis.",
+      "Shadows allow you to add depth and realism to designs by positioning elements along the z-axis."
+    ],
+    [
+      "Svensk lag gäller. Tvist kan prövas av allmän domstol eller via ARN för konsumenttvister.",
+      "Swedish law applies. Any dispute may be settled by the ordinary courts or, in the case of consumer disputes, through ARN."
+    ],
+    [
+      "Genomföra säker behandling av glabella, panna och periorbitala linjer hos lämplig patient",
+      "Carry out safe treatment of glabellar, forehead and periorbital lines in suitable patients"
+    ],
+    [
+      "Öppet köp enligt gällande konsumentköplagen. Kontakta oss om du behöver hjälp med retur.",
+      "Returns are accepted in accordance with the current Consumer Sales Act. Please contact us if you need help with returns."
+    ],
+    [
+      "Därför är det viktigare än någonsin att kontrollera dina hudförändringar — Vivaci Klinik",
+      "That is why it is more important than ever to check for any changes in your skin — Vivaci Clinic"
+    ],
+    [
+      "Här hittar du svar på de vanligaste frågorna om bokning, behandlingar och besök hos oss.",
+      "Answers to common questions about booking, treatments and visits."
+    ],
+    [
+      "Checklista för hemgång, biverkningsrutiner och rekommenderad uppföljning efter 2 veckor.",
+      "Checklist for discharge, procedures for managing side effects and recommended follow-up after two weeks."
+    ],
+    [
+      "Du får tillgång till Vivacis rekommenderade intervall, samtyckesmallar och prisexempel.",
+      "You will have access to Vivaci’s recommended price ranges, consent forms and price examples."
+    ],
+    [
+      "Halvdag med checklistor för samtycke, foto och uppföljning. Kliniska protokoll ingår.",
+      "Half-day session covering checklists for consent, photography and follow-up. Clinical protocols are included."
+    ],
+    [
+      "Linkable labels that categorize or highlight information on cards, products and posts",
+      "Linkable labels that categorise or highlight information on cards, products and posts"
+    ],
+    [
+      "Text alignment classes when typography alignment doesn't match the default HTML tag.",
+      "Text alignment classes when the typographical alignment does not match the default HTML tag."
+    ],
+    [
+      "Du tar med (eller får) exempelfall och skriver behandlingsplan enligt Vivacis mall.",
+      "You will bring (or be given) case studies and draw up a treatment plan using the Vivaci template."
+    ],
+    [
+      "Nej — utbildning sker på Vivacis utrustning. Inköpsstöd kan ges efter certifiering.",
+      "No — training takes place on Vivaci’s equipment. Procurement support may be provided following certification."
+    ],
+    [
+      "vid köp av behandlingar, utbildning eller produkter (hanteras via betalleverantör).",
+      "when purchasing treatments, training courses or products (handled via a payment provider)."
+    ],
+    [
+      "Kontakta oss via telefon, e-post eller kontaktsidan. Konsultationen är kostnadsfri.",
+      "Contact us by phone, email or the contact page. The consultation is free of charge."
+    ],
+    [
+      "Undervisning leds av injektörer som behandlar patienter dagligen på Vivaci Klinik.",
+      "The training is led by practitioners who treat patients on a daily basis at Vivaci Clinic."
+    ],
+    [
       ". För fysiska produkter i webshop gäller distansavtalslagen när den är tillämplig.",
       ". For physical products in the webshop, the Distance Contracts Act applies when applicable."
+    ],
+    [
+      "Planera uppföljning och kombination med andra behandlingar på ett realistiskt sätt",
+      "Plan follow-up and combination with other treatments in a realistic manner"
+    ],
+    [
+      "Journal och vårddata sparas enligt patientdatalagen och tillämpliga föreskrifter.",
+      "Medical records and healthcare data are stored in accordance with the Patient Data Act and the relevant regulations."
+    ],
+    [
+      "Undvik alkohol i 24 timmar före behandlingen — det minskar risken för blåmärken.",
+      "Avoid alcohol for 24 hours before the treatment — this reduces the risk of bruising."
+    ],
+    [
+      "Medium radius is applied to elements which are between 2 and 3 columns in width.",
+      "A medium radius is applied to elements that are between 2 and 3 columns wide."
+    ],
+    [
+      "Vi kan uppdatera denna policy. Gällande version publiceras alltid på vivaci.se.",
+      "We may update this policy. The current version is always published on vivaci.se."
+    ],
+    [
+      "Useful utility classes we like to use in most of our projects to build faster.",
+      "Useful utility classes that we like to use in most of our projects to speed up development."
+    ],
+    [
+      "Small radius is applied to elements which are smaller than 4 columns in width.",
+      "A small radius is applied to elements that are less than 4 columns wide."
+    ],
+    [
+      "Text weight classes when typography weight doesn't match the default HTML tag.",
+      "Text weight classes when the typographic weight does not match the default HTML tag."
+    ],
+    [
+      "Medicinsk estetisk personal och erfarna hudterapeuter under medicinskt ansvar.",
+      "Medical aesthetics staff and experienced skincare therapists working under medical supervision."
+    ],
+    [
+      "Last Published: Wed Nov 04 2026 14:09:00 GMT+0000 (Coordinated Universal Time)",
+      "Last published: Wed 4 Nov 2026 14:09:00 GMT+0000 (Coordinated Universal Time)"
+    ],
+    [
+      "Vivaci klinisk modul; separat Dermapen-cert kan bokas om kliniken kräver det.",
+      "Vivaci clinical module; a separate Dermapen certificate can be booked if the clinic requires it."
+    ],
+    [
+      "Text style classes when typography style doesn't match the default HTML tag.",
+      "Text style classes when the typography style does not match the default HTML tag."
+    ],
+    [
+      "Live-behandling kind/käklinje. Diskussion kring asymmetri och touch-up-plan.",
+      "Live treatment of the cheek/jawline. Discussion regarding asymmetry and the touch-up plan."
+    ],
+    [
+      "Känna igen vanliga biverkningar och veta när du ska avbryta eller remittera",
+      "Recognising common side effects and knowing when to stop treatment or refer the patient"
+    ],
+    [
+      "Use the max-width CSS property to contain inner content to a maximum width.",
+      "Use the `max-width` CSS property to limit the width of the inner content to a maximum value."
+    ],
+    [
+      "Text sizes classes when typography size doesn't match the default HTML tag.",
+      "Text size classes when the typography size does not match the default HTML tag."
+    ],
+    [
+      "Demo alltid; praktik på kollega/modell under handledning när tid tillåter.",
+      "Always practise on a colleague or model under supervision, whenever time allows."
+    ],
+    [
+      "Förklara förväntningar, risker och alternativ på ett patientcentrerat sätt",
+      "Explain expectations, risks and options in a patient-centred way"
+    ],
+    [
+      "Så skapar vi naturliga resultat med injektionsbehandlingar — Vivaci Klinik",
+      "How we achieve natural-looking results with injection treatments — Vivaci Clinic"
+    ],
+    [
+      "Heading classes when typography style doesn't match the default HTML tag.",
+      "Heading classes when the typography style does not match the default HTML tag."
+    ],
+    [
+      "Effekten avtar gradvis — dags för påfyllnad om du vill behålla resultatet",
+      "The effect wears off gradually — it’s time for a top-up if you want to maintain the results"
+    ],
+    [
+      "Därför är det viktigare än någonsin att kontrollera dina hudförändringar",
+      "That is why it is more important than ever to check for any changes in your skin"
+    ],
+    [
+      "Planera och genomföra grundbehandling i medelansikte hos lämplig patient",
+      "Plan and carry out basic treatment of the midface in suitable patients"
+    ],
+    [
+      "krävs för grundläggande funktioner (t.ex. varukorg, språkval, säkerhet).",
+      "is required for basic functions (e.g. shopping basket, language selection, security)."
+    ],
+    [
+      "Dokumentera konsultation, samtycke och behandling enligt Vivacis mallar",
+      "Document consultations, consent and treatment in accordance with Vivaci’s templates"
+    ],
+    [
+      "Vivaci bottom booking CTA — canonical header6 shell (matches homepage).",
+      "Vivaci bottom booking CTA — canonical header6 shell (matches the homepage)."
+    ],
+    [
+      "Enligt HydraFacials riktlinjer; refresher rekommenderas vart tredje år.",
+      "According to HydraFacial’s guidelines, a refresher treatment is recommended every three years."
     ],
     [
       "Bekymmersrynkan mellan ögonbrynen — området som ger ett \"argt\" intryck.",
       "Worry wrinkle between the eyebrows — the area that gives an \"angry\" impression."
     ],
     [
+      "Ja, med fokus på säkerhetsgränser; djupare TCA kräver avancerad modul.",
+      "Yes, with a focus on safety limits; more in-depth TCA requires an advanced module."
+    ],
+    [
+      "Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård.",
+      "We combine medical expertise, advanced technology and personalised care."
+    ],
+    [
+      "Tips från våra experter, nyheter och praktiska råd från Vivaci Klinik.",
+      "Tips from our experts, news and practical advice from Vivaci Clinic."
+    ],
+    [
+      "IP-adress, enhet, webbläsare och — med ditt samtycke — cookies (se vår",
+      "IP address, device, browser and — with your consent — cookies (see our"
+    ],
+    [
+      "Large radius is applied to elements which are 1 or 2 columns in width.",
+      "A large radius is applied to elements that are 1 or 2 columns wide."
+    ],
+    [
+      "Grundkursen introducerar läppanatomi; full läppmodul erbjuds separat.",
+      "The basic course introduces lip anatomy; a full lip module is available separately."
+    ],
+    [
+      "Kom osminkad i behandlingsområdet, eller så rengör vi huden på plats.",
+      "Please come to the treatment area without make-up, or we will cleanse your skin there."
+    ],
+    [
       "Avslappning av spända käkmuskler — kan även mjuka upp ansiktsformen.",
       "Relaxation of tense jaw muscles — can also soften the face shape."
+    ],
+    [
+      "Defined and flexible core structure we can use on all or most pages.",
+      "A well-defined and flexible core structure that we can use on all or most pages."
+    ],
+    [
+      "Varje resultat är unikt och baserat på individuella förutsättningar.",
+      "Every result is unique and based on individual circumstances."
+    ],
+    [
+      "Hantera tidiga tecken på vaskulära komplikationer enligt checklista",
+      "Manage early signs of vascular complications in accordance with the checklist"
+    ],
+    [
+      "Rekommenderas. Undantag görs vid dokumenterad injektionserfarenhet.",
+      "Recommended. Exceptions may be made in cases where there is documented experience of injections."
+    ],
+    [
+      "Enkel tillgång med tunnelbana och buss. Parkering finns i centret.",
+      "Easy to get to by underground and bus. Parking is available in the town centre."
+    ],
+    [
+      "Mina sidor — vår nya digitala kommunikationsportal — Vivaci Klinik",
+      "My Pages — our new digital communication portal — Vivaci Clinic"
+    ],
+    [
+      "Det första steget är att boka en kostnadsfri konsultation hos oss.",
+      "The first step is to book a free consultation with us."
+    ],
+    [
+      "Modeller enligt schema (alternativt egen modell efter godkännande)",
+      "Models as per the schedule (or your own model, subject to approval)"
+    ],
+    [
+      "Produktoversikt: hyaluronsyra, polyneucleotider och kombinationer",
+      "Product overview: hyaluronic acid, polynucleotides and combinations"
     ],
     [
       "Bläddra efter kategori och hitta behandlingar utifrån dina behov.",
       "Browse by category and find treatments based on your needs."
     ],
     [
+      "Digitala samtyckes- och uppföljningsmallar skickas efter kursen.",
+      "Digital consent and follow-up templates will be sent out after the course."
+    ],
+    [
+      "Så förbereder du dig inför din första behandling — Vivaci Klinik",
+      "How to prepare for your first treatment — Vivaci Clinic"
+    ],
+    [
       "Avancerad diagnostik. Personliga behandlingar. Bättre resultat.",
       "Advanced diagnostics. Personal treatments. Better results."
+    ],
+    [
+      "används endast om du samtycker och om sådana verktyg aktiveras.",
+      "is used only if you give your consent and if such tools are enabled."
+    ],
+    [
+      "Välj ett tillfälle i listan och skicka anmälan med valt datum.",
+      "Select a date from the list and submit your registration for the chosen date."
+    ],
+    [
+      "Små förberedelser gör behandlingen både säkrare och bekvämare.",
+      "A few simple preparations make the treatment both safer and more comfortable."
     ],
     [
       "Upptäck skräddarsydda behandlingar i en lugn, exklusiv miljö.",
       "Discover tailored treatments in a calm, exclusive setting."
     ],
     [
+      "Tips från våra experter, nyheter och våra senaste erbjudanden",
+      "Tips from our experts, news and our latest offers"
+    ],
+    [
+      "kommunicera med dig om tid, eftervård och viktig information,",
+      "to communicate with you regarding appointments, aftercare and important information,"
+    ],
+    [
+      "För frågor om integritet, kontakta oss via uppgifterna ovan.",
+      "If you have any questions regarding privacy, please contact us using the details above."
+    ],
+    [
+      "Subtila förbättringar som framhäver ditt naturliga utseende.",
+      "Subtle enhancements that bring out your natural beauty."
+    ],
+    [
+      "Praktisk information om anmälan, certifiering och kursdagen.",
+      "Practical information about registration, certification and the course day."
+    ],
+    [
+      "Hyaluronidas, blåmärken, svullnad och tidsplan för kontroll.",
+      "Hyaluronidase, bruising, swelling and the schedule for follow-up appointments."
+    ],
+    [
+      "Hudterapeuter i medicinsk miljö, sjuksköterskor och läkare.",
+      "Skin therapists working in a medical setting, nurses and doctors."
+    ],
+    [
+      "Digitala videokonsultationer under sommaren — Vivaci Klinik",
+      "Online video consultations during the summer — Vivaci Clinic"
+    ],
+    [
+      "HTML embed icons enable you to control icon color on hover.",
+      "HTML embed icons allow you to control the icon colour on hover."
+    ],
+    [
+      "Så skapar vi naturliga resultat med injektionsbehandlingar",
+      "How we achieve natural-looking results with injection treatments"
+    ],
+    [
+      "Praktisk information om anmälan, behörighet och kursdagen.",
+      "Practical information about registration, entry requirements and the course day."
+    ],
+    [
+      "Protokoll och kontraindikationer gås igenom under kursen.",
+      "Protocols and contraindications are covered during the course."
+    ],
+    [
+      "Horisontella linjer som uppstår när du höjer ögonbrynen.",
+      "Horizontal lines that appear when you raise your eyebrows."
+    ],
+    [
+      "To use on a dark background, simple use the add-on class",
+      "To use on a dark background, simply use the add-on class"
+    ],
+    [
+      "Vi arbetar endast med ledande produkter och teknologier",
+      "We work exclusively with leading products and technologies"
+    ],
+    [
+      "Vi arbetar endast med pålitliga, medicinska varumärken.",
+      "We work exclusively with reliable, medical brands."
+    ],
+    [
+      "skicka nyhetsbrev och erbjudanden när du har samtyckt,",
+      "send newsletters and offers once you have given your consent,"
+    ],
+    [
+      "Vårens hudvårdspaket — begränsat antal — Vivaci Klinik",
+      "Spring skincare package — limited availability — Vivaci Clinic"
+    ],
+    [
+      "Dokumentera behandling med foto enligt Vivaci-standard",
+      "Document the treatment with photographs in accordance with the Vivaci standard"
+    ],
+    [
+      "uppfylla rättsliga skyldigheter (t.ex. journalföring),",
+      "to comply with legal obligations (e.g. record-keeping),"
+    ],
+    [
+      "Jag godkänner att Vivaci lagrar mina uppgifter enligt",
+      "I consent to Vivaci storing my data in accordance with"
+    ],
+    [
+      "Här hittar du svar på vanliga frågor om behandlingen.",
+      "Here you will find answers to frequently asked questions about the treatment."
+    ],
+    [
+      "kommer ihåg inställningar och förbättrar upplevelsen.",
+      "remembers your settings and enhances your experience."
+    ],
+    [
+      "Serieupplägg (typiskt 2–3 behandlingar) och underhåll",
+      "Course of treatment (typically 2–3 sessions) and maintenance"
+    ],
+    [
+      "Fyll i formuläret så kontaktar vi dig inom 24 timmar.",
+      "Please fill in the form and we will contact you within 24 hours."
+    ],
+    [
+      "Oops! Something went wrong while submitting the form.",
+      "Oops! Something went wrong whilst submitting the form."
+    ],
+    [
+      "Ja, under medicinsk delegation på registrerad klinik.",
+      "Yes, under medical supervision at a registered clinic."
+    ],
+    [
+      "This site was created in Webflow. https://webflow.com",
+      "This site was created using Webflow. https://webflow.com"
+    ],
+    [
       "Behandling — 15–30 min, direkt tillbaka till vardagen",
       "Treatment — 15–30 min, directly back to everyday life"
     ],
     [
+      "Effekten börjar synas — musklerna slappnar gradvis av",
+      "The effects are starting to show — the muscles are gradually relaxing"
+    ],
+    [
       "AHA, BHA, TCA, Jessner — egenskaper och indikationer",
       "AHA, BHA, TCA, Jessner — characteristics and indications"
+    ],
+    [
+      "Erfarna läkare och behandlare inom estetisk medicin.",
+      "Experienced doctors and practitioners in the field of aesthetic medicine."
+    ],
+    [
+      "Full effekt — eventuell uppföljning och finjustering",
+      "Full effect — any follow-up and fine-tuning"
+    ],
+    [
+      "Subtil lyftning av ögonbrynen för en öppnare blick.",
+      "A subtle lift of the eyebrows for a more open look."
+    ],
+    [
+      "Högsta standard inom patientsäkerhet och kvalitet.",
+      "The highest standards in patient safety and quality."
+    ],
+    [
+      "Mina sidor — vår nya digitala kommunikationsportal",
+      "My Pages — our new digital communication portal"
+    ],
+    [
+      "Enhet, handstycken, filter och dagligt underhåll",
+      "Unit, handpieces, filters and daily maintenance"
+    ],
+    [
+      "Minskar hur mycket tandkött som syns när du ler.",
+      "Reduces the amount of gum that shows when you smile."
+    ],
+    [
+      "Så förbereder du dig inför din första behandling",
+      "How to prepare for your first treatment"
+    ],
+    [
+      "Får jag behandla patienter direkt efter kursen?",
+      "Will I be able to treat patients straight after the course?"
+    ],
+    [
+      "boka och genomföra behandlingar och utbildning,",
+      "book and carry out treatments and training,"
+    ],
+    [
+      "Ledande utrustning och evidensbaserade metoder.",
+      "State-of-the-art equipment and evidence-based methods."
+    ],
+    [
+      "Varje plan skräddarsys efter dina unika behov.",
+      "Each plan is tailored to your unique needs."
+    ],
+    [
+      "Keep this css code to improve the font quality",
+      "Keep this CSS code to improve the font quality"
+    ],
+    [
+      "för hur vi behandlar personuppgifter i övrigt.",
+      "regarding how we process personal data in general."
+    ],
+    [
+      "Svar på vanliga frågor om kursen och anmälan.",
+      "Answers to frequently asked questions about the course and enrolment."
+    ],
+    [
+      "Thank you! Your submission has been received!",
+      "Thank you! We have received your submission!"
     ],
     [
       "Sidan du söker finns inte eller har flyttats.",
@@ -85,8 +1009,52 @@
       "The processing of personal data is regulated in our"
     ],
     [
+      "Kombination med laser, peeling och hemmavård",
+      "A combination of laser treatment, chemical peels and home care"
+    ],
+    [
+      "Serum och boosters per hudtyp och indikation",
+      "Serums and boosters by skin type and indication"
+    ],
+    [
       "16:30 – 17:30 · Komplikationer & uppföljning",
       "16:30 – 17:30 · Complications & follow-up"
+    ],
+    [
+      "Solna Centrum, Torg 3, Plan 2, 171 45 Solna",
+      "Solna Centrum, Torg 3, Level 2, 171 45 Solna"
+    ],
+    [
+      "Osäker på vilken behandling som passar dig?",
+      "Not sure which treatment is right for you?"
+    ],
+    [
+      "Digitala videokonsultationer under sommaren",
+      "Online video consultations during the summer"
+    ],
+    [
+      "HydraFacial — certifiering — Vivaci Klinik",
+      "HydraFacial — certification — Vivaci Clinic"
+    ],
+    [
+      "Digitalt kursmaterial och Vivaci-protokoll",
+      "Digital course materials and Vivaci minutes"
+    ],
+    [
+      "Erfarna specialister inom estetisk medicin",
+      "Experienced specialists in aesthetic medicine"
+    ],
+    [
+      "Om utbildningen laddas från kursinnehåll.",
+      "If the course material is loaded from the course content."
+    ],
+    [
+      "Medicinsk direktör · estetisk dermatologi",
+      "Medical Director · Aesthetic Dermatology"
+    ],
+    [
+      "Kort sammanfattning av kursen laddas här.",
+      "A brief summary of the course is available here."
     ],
     [
       "Avbokning & återbetalning — Vivaci Klinik",
@@ -97,12 +1065,44 @@
       "09:00 – 10:15 · Theory & Patient Assessment"
     ],
     [
+      "Dermapen / microneedling — Vivaci Klinik",
+      "Dermapen / microneedling — Vivaci Clinic"
+    ],
+    [
+      "HTML tags define default Heading styles.",
+      "HTML tags define default heading styles."
+    ],
+    [
       "15:00 – 17:00 · Hands-on & protokollbank",
       "15:00 – 17:00 · Hands-on & Protocol Bank"
     ],
     [
+      "Serieplan och kombination med hemmavård",
+      "Treatment plan and combination with home care"
+    ],
+    [
+      "Nyhetsbrev: tills du avregistrerar dig.",
+      "Newsletter: until you unsubscribe."
+    ],
+    [
+      "Vårens hudvårdspaket — begränsat antal",
+      "Spring skincare set — limited stock"
+    ],
+    [
       "16:30 – 17:00 · Sammanfattning & intyg",
       "16:30 – 17:00 · Summary & Certificate"
+    ],
+    [
+      "Hudtypning, Fitzpatrick och patch-test",
+      "Skin typing, Fitzpatrick scale and patch test"
+    ],
+    [
+      "Indikativa från-priser per behandling.",
+      "Indicative starting prices per treatment."
+    ],
+    [
+      "Klinisk utbildning på Vivaci Academy.",
+      "Clinical training at Vivaci Academy."
     ],
     [
       "14:00 – 16:00 · Praktik & examination",
@@ -113,12 +1113,40 @@
       "11:30 – 13:00 · Own cases & minutes"
     ],
     [
+      "Injektionsdjup: face, neck, décolleté",
+      "Injection depth: face, neck, décolleté"
+    ],
+    [
+      "Kontraindikationer, samtycke och foto",
+      "Contraindications, consent and photographs"
+    ],
+    [
       "15:30 – 17:30 · Praktik & checklistor",
       "15:30 – 17:30 · Internships & checklists"
     ],
     [
       "Medicinsk estetik · Solna · Stockholm",
       "Medical aesthetics · Solna · Stockholm"
+    ],
+    [
+      "This is a link inside of a rich text",
+      "This is a link within a rich text"
+    ],
+    [
+      "Vivaci Klinik, Råsundavägen 4, Solna",
+      "Vivaci Clinic, Råsundavägen 4, Solna"
+    ],
+    [
+      "Intresserad av den här utbildningen?",
+      "Are you interested in this course?"
+    ],
+    [
+      "Eftervård, solskydd och uppföljning",
+      "Aftercare, sun protection and follow-up"
+    ],
+    [
+      "Sidan hittades inte — Vivaci Klinik",
+      "Page not found — Vivaci Clinic"
     ],
     [
       "09:00 – 10:30 · Anatomi & produkter",
@@ -133,20 +1161,72 @@
       "11:30 – 13:00 · Patient Case Demo"
     ],
     [
-      "4. Ångerrätt och digitala tjänster",
-      "4. Right of withdrawal and digital services"
+      "Fillers — grundkurs — Vivaci Klinik",
+      "Fillers — Introductory Course — Vivaci Clinic"
+    ],
+    [
+      "Praktisk examination med checklista",
+      "Practical examination with a checklist"
+    ],
+    [
+      "Se resultat från våra behandlingar.",
+      "See the results of our treatments."
+    ],
+    [
+      "Certifierade HydraFacial-trainers.",
+      "Certified HydraFacial trainers."
     ],
     [
       "Boka din kostnadsfria konsultation",
       "Book your free consultation"
     ],
     [
-      "Botox — grundkurs — Vivaci Klinik",
-      "Botox — Basic Course — Vivaci Clinic"
+      "Frågor om behörighet? Kontakta oss",
+      "Questions about eligibility? Please contact us"
+    ],
+    [
+      "4. Ångerrätt och digitala tjänster",
+      "4. Right of withdrawal and digital services"
+    ],
+    [
+      "Integritetspolicy — Vivaci Klinik",
+      "Privacy Policy — Vivaci Clinic"
     ],
     [
       "Behandlar vi fullständiga läppar?",
       "Do we treat full lips?"
+    ],
+    [
+      "förbättra webbplats och tjänster.",
+      "improve the website and services."
+    ],
+    [
+      "namn, telefon, e-post och adress.",
+      "name, telephone number, email address and postal address."
+    ],
+    [
+      "Botox — grundkurs — Vivaci Klinik",
+      "Botox — Basic Course — Vivaci Clinic"
+    ],
+    [
+      "Senast uppdaterad: november 2026.",
+      "Last updated: November 2026."
+    ],
+    [
+      "Hälso- och behandlingsuppgifter:",
+      "Health and treatment details:"
+    ],
+    [
+      "Djupkartor: ansikte, hals, kropp",
+      "Detailed maps: face, neck, body"
+    ],
+    [
+      "Demo- och övningsmaterial ingår.",
+      "Demo and practice materials are included."
+    ],
+    [
+      "09:00 – 10:30 · Syror & säkerhet",
+      "09:00 – 10:30 · Acids & Safety"
     ],
     [
       "10:00 – 11:30 · Teori & säkerhet",
@@ -157,32 +1237,148 @@
       "2. What data do we process?"
     ],
     [
-      "Allmänna villkor — Vivaci Klinik",
-      "Terms and Conditions — Vivaci Clinic"
+      "Måste jag gått botox-kurs först?",
+      "Do I have to take a Botox course first?"
     ],
     [
       "Premium estetisk medicin i Solna",
       "Premium aesthetic medicine in Solna"
     ],
     [
-      "09:00 – 10:30 · Syror & säkerhet",
-      "09:00 – 10:30 · Acids & Safety"
+      "Allmänna villkor — Vivaci Klinik",
+      "Terms and Conditions — Vivaci Clinic"
+    ],
+    [
+      "Ärr, striae, porer och PIH-risk",
+      "Scars, stretch marks, pores and the risk of PIH"
+    ],
+    [
+      "Du kan också skriva direkt till",
+      "You can also write directly to"
+    ],
+    [
+      "Vi behandlar uppgifter för att:",
+      "We process data in order to:"
+    ],
+    [
+      "Kliniken ligger i Solna Centrum",
+      "The clinic is located in Solna Centrum"
+    ],
+    [
+      "Typer av cookies vi kan använda",
+      "Types of cookies we may use"
+    ],
+    [
+      "Blog title heading will go here",
+      "The blog title heading will go here"
+    ],
+    [
+      "Produkter för demo och praktik",
+      "Products for demonstration and practical training"
+    ],
+    [
+      "Hur länge gäller certifikatet?",
+      "How long is the certificate valid for?"
+    ],
+    [
+      "Kemisk peeling — Vivaci Klinik",
+      "Chemical peel — Vivaci Clinic"
     ],
     [
       "13:00 – 16:30 · Hands-on i par",
       "13:00 – 16:30 · Hands-on in pairs"
     ],
     [
-      "Boka kostnadsfri konsultation",
-      "Book a free consultation"
+      "hantera webshop och betalning,",
+      "manage the online shop and payments,"
+    ],
+    [
+      "Därför väljer patienter Vivaci",
+      "That is why patients choose Vivaci"
+    ],
+    [
+      "Nyheter & tips — Vivaci Klinik",
+      "News &amp; tips — Vivaci Clinic"
+    ],
+    [
+      "Enhet, engångsnålar och hygien",
+      "Units, disposable needles and hygiene"
+    ],
+    [
+      "Serum och mesoterapi-lösningar",
+      "Serums and mesotherapy solutions"
+    ],
+    [
+      "Tack! Vi återkommer inom kort.",
+      "Thank you! We’ll be in touch shortly."
+    ],
+    [
+      "Hur bokar jag en konsultation?",
+      "How do I book a consultation?"
+    ],
+    [
+      "Hitta rätt behandling för dig",
+      "Find the right treatment for you"
+    ],
+    [
+      "Solna Centrum, Torg 3, Plan 2",
+      "Solna Centrum, Torg 3, Level 2"
+    ],
+    [
+      "Skin boosters — Vivaci Klinik",
+      "Skin boosters — Vivaci Clinic"
+    ],
+    [
+      "Kursintyg från Vivaci Academy",
+      "Course certificate from Vivaci Academy"
+    ],
+    [
+      "10:30 – 12:00 · Demonstration",
+      "10.30 – 12.00 · Demonstration"
+    ],
+    [
+      "Ingår produkter och modeller?",
+      "Are products and models included?"
     ],
     [
       "12:00 – 13:00 · Lunch (ingår)",
       "12:00 – 13:00 · Lunch (included)"
     ],
     [
-      "Hitta rätt behandling för dig",
-      "Find the right treatment for you"
+      "Boka kostnadsfri konsultation",
+      "Book a free consultation"
+    ],
+    [
+      "Fakta om Fina linjer & rynkor",
+      "Facts about fine lines and wrinkles"
+    ],
+    [
+      "Plastikkirurg · ansiktskontur",
+      "Plastic surgeon · facial contouring"
+    ],
+    [
+      "före bokad tid: ingen avgift.",
+      "Before the booked time: no charge."
+    ],
+    [
+      "En klinik byggd på förtroende",
+      "A clinic built on trust"
+    ],
+    [
+      "Cookiepolicy — Vivaci Klinik",
+      "Cookie Policy — Vivaci Clinic"
+    ],
+    [
+      "Senior hudterapeut · trainer",
+      "Senior skincare therapist · trainer"
+    ],
+    [
+      "Behandlingar — Vivaci Klinik",
+      "Treatments — Vivaci Clinic"
+    ],
+    [
+      "Kräver individuell bedömning",
+      "Requires an individual assessment"
     ],
     [
       "10:30 – 12:00 · Demo medfall",
@@ -193,40 +1389,68 @@
       "13:00 – 14:15 · Theory & case"
     ],
     [
-      "Behandlingar — Vivaci Klinik",
-      "Treatments — Vivaci Clinic"
-    ],
-    [
-      "Behörig medicinsk personal.",
-      "Authorized medical personnel."
+      "Personliga behandlingsplaner",
+      "Personalised treatment plans"
     ],
     [
       "3. Syfte och rättslig grund",
       "3. Purpose and legal basis"
     ],
     [
+      "7. Immateriella rättigheter",
+      "7 INTELLECTUAL PROPERTY"
+    ],
+    [
       "2. Bokning och konsultation",
       "2. Booking and consultation"
     ],
     [
-      "7. Immateriella rättigheter",
-      "7 INTELLECTUAL PROPERTY"
+      "Kursintyg och protokollbank",
+      "Course certificates and minutes archive"
+    ],
+    [
+      "Behörig medicinsk personal.",
+      "Authorized medical personnel."
+    ],
+    [
+      "Senior injektionsspecialist",
+      "Senior Injection Specialist"
+    ],
+    [
+      "HydraFacial — certifiering",
+      "HydraFacial — certification"
+    ],
+    [
+      "Välj behandling (valfritt)",
+      "Select a treatment (optional)"
+    ],
+    [
+      "Kvalificerade specialister",
+      "Qualified specialists"
     ],
     [
       "Avancerad medicinsk teknik",
       "Advanced medical technology"
     ],
     [
+      "Vanliga behandlingsområden",
+      "Common areas of treatment"
+    ],
+    [
+      "E-learning (2 h) före kurs",
+      "E-learning (2 hours) prior to the course"
+    ],
+    [
+      "Utbildning — Vivaci Klinik",
+      "Training — Vivaci Clinic"
+    ],
+    [
       "Inte säker vad du behöver?",
       "Not sure what you need?"
     ],
     [
-      "1. Tjänster och produkter",
-      "1. Services and products"
-    ],
-    [
-      "Avbokning & återbetalning",
-      "Cancellation & Refund"
+      "Prislista — Vivaci Klinik",
+      "Price List — Vivaci Clinic"
     ],
     [
       "1. Personuppgiftsansvarig",
@@ -237,32 +1461,108 @@
       "10:30 – 11:30 · Live Demo"
     ],
     [
+      "Avbokning & återbetalning",
+      "Cancellation & Refund"
+    ],
+    [
+      "1. Tjänster och produkter",
+      "1. Services and products"
+    ],
+    [
+      "Rekommenderade produkter",
+      "Recommended products"
+    ],
+    [
       "Boka gratis konsultation",
       "Free Consultation"
     ],
     [
-      "3. Priser och betalning",
-      "§3 Prices and payment"
+      "Hudläkare · academy-lead",
+      "Dermatologist · Academy Lead"
     ],
     [
-      "5. Delning och biträden",
-      "5. Sharing and assistants"
+      "Säker betalning i kassan",
+      "Secure payment at checkout"
+    ],
+    [
+      "Kostnadsfri konsultation",
+      "Free consultation"
+    ],
+    [
+      "Vilken behörighet krävs?",
+      "What qualifications are required?"
     ],
     [
       "Bekymmersrynka i pannan",
       "Worry wrinkle on forehead"
     ],
     [
-      "1 heldag · 09:00–17:00",
-      "1 full day · 09:00–17:00"
+      "Kontakt | Vivaci Klinik",
+      "Contact | Vivaci Clinic"
+    ],
+    [
+      "Relaterade behandlingar",
+      "Related treatments"
+    ],
+    [
+      "3. Priser och betalning",
+      "§3 Prices and payment"
+    ],
+    [
+      ") for grid promo tiles.",
+      ") for grid promotional tiles."
+    ],
+    [
+      "5. Delning och biträden",
+      "5. Sharing and assistants"
+    ],
+    [
+      "Mer om personuppgifter",
+      "More about personal data"
+    ],
+    [
+      "Passar bra för dig som",
+      "Ideal for those who"
+    ],
+    [
+      "Kråksparkar vid ögonen",
+      "Crow’s feet around the eyes"
     ],
     [
       "Behöver du vägledning?",
       "Need guidance?"
     ],
     [
+      "Kan hudterapeut delta?",
+      "Can a skin therapist take part?"
+    ],
+    [
+      "1 heldag · 09:00–17:00",
+      "1 full day · 09:00–17:00"
+    ],
+    [
       "1 heldag · 09:00–17:30",
       "1 full day · 09:00–17:30"
+    ],
+    [
+      "IVO-registrerad klinik",
+      "An IVO-registered clinic"
+    ],
+    [
+      "Om oss | Vivaci Klinik",
+      "About us | Vivaci Clinic"
+    ],
+    [
+      "Ingår leverantörscert?",
+      "Is a supplier certificate included?"
+    ],
+    [
+      "Halvdag · 13:00–17:30",
+      "Half-day · 13:00–17:30"
+    ],
+    [
+      "Produkter för praktik",
+      "Products for work experience"
     ],
     [
       "6. Ansvarsbegränsning",
@@ -273,24 +1573,28 @@
       "13:00 – 14:30 · Theory"
     ],
     [
+      "Halvdag · 09:00–13:00",
+      "Half-day · 09:00–13:00"
+    ],
+    [
+      "Halvdag · 13:00–17:00",
+      "Half-day · 13:00–17:00"
+    ],
+    [
       "Utforska behandlingar",
       "Explore treatments"
     ],
     [
-      "Betalningsuppgifter:",
-      "Invoicing details"
+      "Skicka ett meddelande",
+      "Send a message"
     ],
     [
-      "Utvalda behandlingar",
-      "Featured treatments"
+      "Microneedling & laser",
+      "Microneedling &amp; laser"
     ],
     [
-      "10:15 – 10:30 · Paus",
-      "10:15 – 10:30 · Break"
-    ],
-    [
-      "Läs mer om vår metod",
-      "Learn about our method"
+      "Se tillgängliga datum",
+      "View available dates"
     ],
     [
       "Se alla behandlingar",
@@ -305,92 +1609,372 @@
       "3 p.m."
     ],
     [
+      "10:15 – 10:30 · Paus",
+      "10:15 – 10:30 · Break"
+    ],
+    [
+      "Ingår i kursavgiften",
+      "Included in the course fee"
+    ],
+    [
+      "Kombination med PRP?",
+      "Combined with PRP?"
+    ],
+    [
+      "Betalningsuppgifter:",
+      "Invoicing details"
+    ],
+    [
+      "Redo att anmäla dig?",
+      "Ready to sign up?"
+    ],
+    [
+      "Läs mer om vår metod",
+      "Learn about our method"
+    ],
+    [
       "Fina linjer & rynkor",
       "Fine lines & wrinkles"
     ],
     [
-      "1 dag · 10:00–16:00",
-      "1 day · 10:00–16:00"
+      "Hur anmäler jag mig?",
+      "How do I register?"
+    ],
+    [
+      "Utvalda behandlingar",
+      "Featured treatments"
+    ],
+    [
+      "14:30 – 15:30 · Demo",
+      "14:30 – 15:30 · Demonstration"
+    ],
+    [
+      "Produkter (webshop)",
+      "Products (online shop)"
+    ],
+    [
+      "Product Detail Page",
+      "Product Details Page"
+    ],
+    [
+      "Dr. Sofia Lindqvist",
+      "Dr Sofia Lindqvist"
     ],
     [
       "Sidan hittades inte",
       "Page not found"
     ],
     [
+      "1 dag · 10:00–16:00",
+      "1 day · 10:00–16:00"
+    ],
+    [
       "6. Dina rättigheter",
       "6. Your rights"
+    ],
+    [
+      "Produkter / webshop",
+      "Products / online shop"
+    ],
+    [
+      "Fillers — grundkurs",
+      "Fillers — introductory course"
+    ],
+    [
+      "Medicinsk direktör",
+      "Medical Director"
+    ],
+    [
+      "Spänningshuvudvärk",
+      "Tension-type headache"
+    ],
+    [
+      "Buttons With Icons",
+      "Buttons with Icons"
+    ],
+    [
+      "Praktik på modell?",
+      "An internship as a model?"
+    ],
+    [
+      "Pannlinjer/ Rynkor",
+      "Forehead lines / Wrinkles"
     ],
     [
       "8. Personuppgifter",
       "8. Personal data"
     ],
     [
-      "Boka konsultation",
-      "Book <em>Free</em> Consulting"
+      "Hur vi bedömer det",
+      "Our assessment"
     ],
     [
-      "Avbokningsregler?",
-      "Cancellation Policy"
+      "Naturligt resultat",
+      "Natural result"
+    ],
+    [
+      "Tillgängliga datum",
+      "Available dates"
+    ],
+    [
+      "integritetspolicyn",
+      "privacy policy"
+    ],
+    [
+      "Peeling-specialist",
+      "Exfoliation specialist"
+    ],
+    [
+      "Naturliga resultat",
+      "Natural results"
+    ],
+    [
+      "HTML Headings Tags",
+      "HTML Heading Tags"
+    ],
+    [
+      "Dr. Erik Johansson",
+      "Dr Erik Johansson"
+    ],
+    [
+      "Dr. Anna Lindström",
+      "Dr Anna Lindström"
+    ],
+    [
+      "Klinikansvarig hud",
+      "Head of the Dermatology Clinic"
+    ],
+    [
+      "Kontaktuppgifter:",
+      "Contact details:"
+    ],
+    [
+      "Se plastikkirurgi",
+      "See plastic surgery"
+    ],
+    [
+      "Videokonsultation",
+      "Video consultation"
+    ],
+    [
+      "text-align-center",
+      "text-align-centre"
+    ],
+    [
+      "Möt våra experter",
+      "Meet our experts"
+    ],
+    [
+      "Skicka meddelande",
+      "Send a message"
+    ],
+    [
+      "Resultat över tid",
+      "Results over time"
+    ],
+    [
+      "integritetspolicy",
+      "privacy policy"
+    ],
+    [
+      "Other UI Elements",
+      "Other UI Elements"
+    ],
+    [
+      "Integritetspolicy",
+      "Privacy policy"
     ],
     [
       "Botox — grundkurs",
       "Botox — Basic Course"
     ],
     [
+      "Avbokningsregler?",
+      "Cancellation Policy"
+    ],
+    [
+      "Filler-specialist",
+      "Filler specialist"
+    ],
+    [
+      "Boka konsultation",
+      "Book a consultation"
+    ],
+    [
+      "Premium produkter",
+      "Premium products"
+    ],
+    [
+      "text-color-white",
+      "text-colour-white"
+    ],
+    [
+      "Få antal platser",
+      "Limited number of places"
+    ],
+    [
       "Allmänna villkor",
       "General Terms and Conditions"
     ],
     [
-      "Se alla problem",
-      "See all concerns"
+      "Ingår produkter?",
+      "Are products included?"
+    ],
+    [
+      "container-medium",
+      "medium-sized container"
+    ],
+    [
+      "Mål efter kursen",
+      "Learning outcomes following the course"
+    ],
+    [
+      "Efter behandling",
+      "After treatment"
+    ],
+    [
+      "Före & eftervård",
+      "Pre- and post-treatment care"
+    ],
+    [
+      "Om Vivaci Klinik",
+      "About Vivaci Clinic"
+    ],
+    [
+      "Lägg i varukorg",
+      "Add to basket"
+    ],
+    [
+      "Vad är cookies?",
+      "What are cookies?"
+    ],
+    [
+      "container-small",
+      "small container"
+    ],
+    [
+      "om behandlingen",
+      "about the treatment"
+    ],
+    [
+      "Så fungerar det",
+      "How it works"
     ],
     [
       "Till startsidan",
       "Back to home"
     ],
     [
+      "Hantera cookies",
+      "Manage cookies"
+    ],
+    [
+      "Svettbehandling",
+      "Sweat treatment"
+    ],
+    [
+      "Före behandling",
+      "Before treatment"
+    ],
+    [
+      "Se alla problem",
+      "See all concerns"
+    ],
+    [
       "Boka behandling",
       "Book treatment"
+    ],
+    [
+      "container-large",
+      "large container"
+    ],
+    [
+      "Marknadsföring:",
+      "Marketing:"
+    ],
+    [
+      "Tecken & symtom",
+      "Signs and symptoms"
+    ],
+    [
+      "Om utbildningen",
+      "About the course"
     ],
     [
       "Avbokning minst",
       "Cancelled at least"
     ],
     [
-      "Plastikkirurgi",
-      "Plastic surgery"
-    ],
-    [
-      "9 platser kvar",
-      "9 spots left"
+      "Other HTML Tags",
+      "Other HTML tags"
     ],
     [
       "Behandlingstid",
       "Treatment time"
     ],
     [
+      "5 platser kvar",
+      "5 spots left"
+    ],
+    [
       "4. Lagringstid",
       "4. Duration of storage"
+    ],
+    [
+      "Analys & hälsa",
+      "Analysis & Health"
     ],
     [
       "8 platser kvar",
       "8 spots left"
     ],
     [
+      "Lunch och fika",
+      "Lunch and afternoon tea"
+    ],
+    [
+      "Vår berättelse",
+      "Our story"
+    ],
+    [
       "5. Reklamation",
       "5. Complaints"
     ],
     [
-      "5 platser kvar",
-      "5 spots left"
+      "Plastikkirurgi",
+      "Plastic surgery"
     ],
     [
-      "6 platser kvar",
-      "6 spots left"
+      "Webbplatsdata:",
+      "Website data:"
+    ],
+    [
+      "9 platser kvar",
+      "9 spots left"
+    ],
+    [
+      "Vanliga frågor",
+      "Frequently asked questions"
     ],
     [
       "4 platser kvar",
       "4 spots left"
+    ],
+    [
+      "Nyheter & tips",
+      "News & tips"
+    ],
+    [
+      "Kemisk peeling",
+      "Chemical peel"
+    ],
+    [
+      "color-scheme-1",
+      "colour-scheme-1"
+    ],
+    [
+      "Se fler inlägg",
+      "See more posts"
     ],
     [
       "7 platser kvar",
@@ -398,31 +1982,139 @@
     ],
     [
       "Anmäl intresse",
-      "Signup"
+      "Register your interest"
     ],
     [
-      "Analys & hälsa",
-      "Analysis & Health"
+      "Något gick fel",
+      "Something went wrong"
     ],
     [
-      "5 min läsning",
-      "5 min read"
+      "6 platser kvar",
+      "6 spots left"
     ],
     [
-      "3 min läsning",
-      "3 min read"
+      "max-width-full",
+      "max-width: full"
+    ],
+    [
+      "Se alla frågor",
+      "See all questions"
+    ],
+    [
+      "Mån–Lör 10–18",
+      "Mon–Sat 10am–6pm"
+    ],
+    [
+      "Återbetalning",
+      "Refund"
     ],
     [
       "Ögonbrynslyft",
       "Brow lift"
     ],
     [
+      "Dela inlägget",
+      "Share this post"
+    ],
+    [
+      "Vivaci Klinik",
+      "Vivaci Clinic"
+    ],
+    [
+      "3 min läsning",
+      "3 min read"
+    ],
+    [
+      "5 min läsning",
+      "5 min read"
+    ],
+    [
+      "Plastikkirurg",
+      "Plastic surgeon"
+    ],
+    [
+      "Sjuksköterska",
+      "Nurse"
+    ],
+    [
+      "Color Schemes",
+      "Colour Schemes"
+    ],
+    [
+      "inherit-color",
+      "inherit-colour"
+    ],
+    [
       "4 min läsning",
       "4 min read"
     ],
     [
+      "Klinisk modul",
+      "Clinical module"
+    ],
+    [
+      "Funktionella:",
+      "Functional:"
+    ],
+    [
+      "align-center",
+      "align-centre"
+    ],
+    [
+      "Rensa filter",
+      "Clear filters"
+    ],
+    [
+      "Dermatoskopi",
+      "Dermatoscopy"
+    ],
+    [
+      "cookiepolicy",
+      "cookie policy"
+    ],
+    [
+      "Bloggartikel",
+      "Blog article"
+    ],
+    [
+      "Behandlingar",
+      "Treatments"
+    ],
+    [
+      "Första besök",
+      "First visit"
+    ],
+    [
+      "Konsultation",
+      "Consultation"
+    ],
+    [
       "Beskrivning.",
       "Description"
+    ],
+    [
+      "Öppna i Maps",
+      "Open in Maps"
+    ],
+    [
+      "Snabba fakta",
+      "Quick facts"
+    ],
+    [
+      "Före & Efter",
+      "Before & After"
+    ],
+    [
+      "Fortsättning",
+      "Continued"
+    ],
+    [
+      "Certifiering",
+      "Certification"
+    ],
+    [
+      "Cookiepolicy",
+      "Cookie Policy"
     ],
     [
       "8. Ändringar",
@@ -433,64 +2125,64 @@
       "Contact us"
     ],
     [
-      "Behandlingar",
-      "Treatments"
+      "Instruktörer",
+      "Instructors"
     ],
     [
-      "Bloggartikel",
-      "Blog article"
+      "11 Jan 2022",
+      "11 January 2022"
     ],
     [
-      "28 feb 2026",
-      "Feb 28, 2026"
+      "19 maj 2026",
+      "May 19, 2026"
     ],
     [
-      "28 jan 2026",
-      "28 Jan 2026"
+      "Reservlista",
+      "Reserve list"
     ],
     [
-      "22 mar 2026",
-      "22 Mar 2026"
-    ],
-    [
-      "25 apr 2026",
-      "Apr 25, 2026"
-    ],
-    [
-      "14 mar 2026",
-      "Mar 14, 2026"
-    ],
-    [
-      "15 jan 2026",
-      "Jan 15, 2026"
-    ],
-    [
-      "21 mar 2026",
-      "Mar 21, 2026"
+      "Nödvändiga:",
+      "Essential:"
     ],
     [
       "16 maj 2026",
       "May 16, 2026"
     ],
     [
+      "14 mar 2026",
+      "Mar 14, 2026"
+    ],
+    [
+      "Identifiera",
+      "Identify"
+    ],
+    [
+      "Läs artikel",
+      "Read the article"
+    ],
+    [
+      "15 jan 2026",
+      "Jan 15, 2026"
+    ],
+    [
+      "Vad är det?",
+      "What’s that?"
+    ],
+    [
       "10. Kontakt",
       "10. Contact"
     ],
     [
-      "20 jun 2026",
-      "20 Jun 2026"
-    ],
-    [
-      "18 apr 2026",
-      "Apr 18, 2026"
-    ],
-    [
-      "11 apr 2026",
-      "Apr 11, 2026"
-    ],
-    [
       "Alla kurser",
       "All courses"
+    ],
+    [
+      "21 mar 2026",
+      "Mar 21, 2026"
+    ],
+    [
+      "Injektioner",
+      "Injections"
     ],
     [
       "12 feb 2026",
@@ -501,28 +2193,112 @@
       "7. Security"
     ],
     [
-      "19 maj 2026",
-      "May 19, 2026"
+      "20 jun 2026",
+      "20 Jun 2026"
     ],
     [
-      "9. Kontakt",
-      "9. Contact"
+      "Scrolla ner",
+      "Scroll down"
+    ],
+    [
+      "22 mar 2026",
+      "22 Mar 2026"
+    ],
+    [
+      "28 feb 2026",
+      "Feb 28, 2026"
+    ],
+    [
+      "25 apr 2026",
+      "Apr 25, 2026"
+    ],
+    [
+      "Grund–medel",
+      "Basic–intermediate"
+    ],
+    [
+      "18 apr 2026",
+      "Apr 18, 2026"
+    ],
+    [
+      "11 apr 2026",
+      "Apr 11, 2026"
+    ],
+    [
+      "Hudterapeut",
+      "Skin therapist"
+    ],
+    [
+      "28 jan 2026",
+      "28 Jan 2026"
     ],
     [
       "4 apr 2026",
       "Apr 4, 2026"
     ],
     [
-      "10 platser",
-      "10 seats"
+      "Kategorier",
+      "Categories"
     ],
     [
       "3 apr 2026",
       "3 Apr 2026"
     ],
     [
+      "10 platser",
+      "10 seats"
+    ],
+    [
+      "Ingår TCA?",
+      "Is TCA included?"
+    ],
+    [
+      "Meddelande",
+      "Announcement"
+    ],
+    [
       "Behandling",
       "Treatm."
+    ],
+    [
+      "Utbildning",
+      "Education"
+    ],
+    [
+      "Text color",
+      "Text colour"
+    ],
+    [
+      "Utbildande",
+      "Educational"
+    ],
+    [
+      "Öppettider",
+      "Opening hours"
+    ],
+    [
+      "Max Widths",
+      "Maximum Widths"
+    ],
+    [
+      "8 mar 2026",
+      "Mar 8, 2026"
+    ],
+    [
+      "Varumärken",
+      "Brands"
+    ],
+    [
+      "Hudproblem",
+      "Skin concerns"
+    ],
+    [
+      "Ta med dig",
+      "Bring along"
+    ],
+    [
+      "12 platser",
+      "12 Seats"
     ],
     [
       "6 jun 2026",
@@ -533,112 +2309,288 @@
       "8 Jan 2026"
     ],
     [
-      "Hudproblem",
-      "Skin concerns"
-    ],
-    [
-      "8 mar 2026",
-      "Mar 8, 2026"
-    ],
-    [
-      "12 platser",
-      "12 Seats"
+      "5 min read",
+      "5-minute read"
     ],
     [
       "3 jul 2026",
       "3 Jul 2026"
     ],
     [
-      "Betalning",
-      "Payment"
+      "Mina sidor",
+      "My Pages"
     ],
     [
-      "34 900 kr",
-      "SEK 34,900"
+      "Käkmuskler",
+      "Jaw muscles"
     ],
     [
-      "Vår metod",
-      "Our method"
+      "9. Kontakt",
+      "9. Contact"
     ],
     [
-      "Avbokning",
-      "Cancelled appointment"
+      "Kursagenda",
+      "Course programme"
     ],
     [
-      "8 platser",
-      "Atrium 6"
-    ],
-    [
-      "54 900 kr",
-      "54,900 SEK"
-    ],
-    [
-      "32 900 kr",
-      "SEK 32,900"
-    ],
-    [
-      "49 900 kr",
-      "49,900 SEK"
-    ],
-    [
-      "29 900 kr",
-      "29,900 SEK"
-    ],
-    [
-      "48 timmar",
-      "The Clock"
+      "Erbjudande",
+      "Offer"
     ],
     [
       "Injektion",
       "Injectables"
     ],
     [
+      "Ombokning",
+      "Rebooking"
+    ],
+    [
+      "34 900 kr",
+      "SEK 34,900"
+    ],
+    [
+      "32 900 kr",
+      "SEK 32,900"
+    ],
+    [
+      "Avbokning",
+      "Cancelled appointment"
+    ],
+    [
+      "Från-pris",
+      "Starting price"
+    ],
+    [
+      "Hitta oss",
+      "Find us"
+    ],
+    [
+      "Eftervård",
+      "Aftercare"
+    ],
+    [
+      "Vår metod",
+      "Our method"
+    ],
+    [
+      "29 900 kr",
+      "29,900 SEK"
+    ],
+    [
+      "8 platser",
+      "Atrium 6"
+    ],
+    [
+      "48 timmar",
+      "The Clock"
+    ],
+    [
+      "Prislista",
+      "Price list"
+    ],
+    [
+      "Tag three",
+      "Take three"
+    ],
+    [
+      "produkter",
+      "products"
+    ],
+    [
+      "Hudläkare",
+      "Dermatologist"
+    ],
+    [
       "39 900 kr",
       "39,900 SEK"
     ],
     [
+      "Grundkurs",
+      "Introductory course"
+    ],
+    [
+      "Månad 3–6",
+      "Months 3–6"
+    ],
+    [
+      "Betalning",
+      "Payment"
+    ],
+    [
+      "54 900 kr",
+      "54,900 SEK"
+    ],
+    [
+      "49 900 kr",
+      "49,900 SEK"
+    ],
+    [
+      "Kontroll",
+      "Check"
+    ],
+    [
+      "Fördelar",
+      "Advantages"
+    ],
+    [
+      "Detaljer",
+      "Details"
+    ],
+    [
       "Bibehåll",
-      "Contain"
+      "Maintain"
     ],
     [
-      "Behandla",
-      "day note"
-    ],
-    [
-      "9. Tvist",
-      "<g id=\"1\">9</g><g id=\"2\"> Disputes</g>"
-    ],
-    [
-      "Boka tid",
-      "Maak een afspraak"
+      "Telefon:",
+      "Telephone:"
     ],
     [
       "Anmäl nu",
       "Signup now!"
     ],
     [
-      "Kontakt",
-      "Contact"
+      "Digitalt",
+      "Digital"
     ],
     [
-      "Artikel",
-      "Item"
+      "Boka tid",
+      "Maak een afspraak"
     ],
     [
-      "Analys:",
-      "Analysis:"
+      "9. Tvist",
+      "<g id=\"1\">9</g><g id=\"2\"> Disputes</g>"
+    ],
+    [
+      "Kategori",
+      "Category"
+    ],
+    [
+      "Populärt",
+      "Popular"
+    ],
+    [
+      "Optimera",
+      "Optimise"
+    ],
+    [
+      "Checkbox",
+      "Tick box"
+    ],
+    [
+      "Hudhälsa",
+      "Skin health"
+    ],
+    [
+      "Innehåll",
+      "Contents"
+    ],
+    [
+      "Shop all",
+      "Shop everything"
+    ],
+    [
+      "Paddings",
+      "Padding"
+    ],
+    [
+      "Behandla",
+      "Treat"
+    ],
+    [
+      "Tag four",
+      "Take four"
+    ],
+    [
+      "Visa mer",
+      "Show more"
+    ],
+    [
+      "För vem?",
+      "Who is it for?"
+    ],
+    [
+      "Hudvård",
+      "Skin care"
+    ],
+    [
+      "Orsaker",
+      "Causes"
+    ],
+    [
+      "Webshop",
+      "Online shop"
     ],
     [
       "Problem",
       "Concerns"
     ],
     [
-      "Adress",
-      "Address"
+      "Moduler",
+      "Modules"
     ],
     [
-      "30 nov",
-      "Nov 30"
+      "is-icon",
+      "ice-icon"
+    ],
+    [
+      "Telefon",
+      "Telephone"
+    ],
+    [
+      "Produkt",
+      "Product"
+    ],
+    [
+      "Kontakt",
+      "Contact"
+    ],
+    [
+      "Returer",
+      "Returns"
+    ],
+    [
+      "Analys:",
+      "Analysis:"
+    ],
+    [
+      "Tag two",
+      "Take two"
+    ],
+    [
+      "Läs mer",
+      "Read more"
+    ],
+    [
+      "E-post:",
+      "Email:"
+    ],
+    [
+      "Läs vår",
+      "Read our"
+    ],
+    [
+      "Dag 3–7",
+      "Days 3–7"
+    ],
+    [
+      "Tag one",
+      "Take one"
+    ],
+    [
+      "Artikel",
+      "Item"
+    ],
+    [
+      "10 nov",
+      "Nov 10"
+    ],
+    [
+      "Teamet",
+      "The team"
+    ],
+    [
+      "Yearly",
+      "Annual"
     ],
     [
       "20 nov",
@@ -649,36 +2601,112 @@
       "Fee"
     ],
     [
-      "10 nov",
-      "Nov 10"
+      "E-post",
+      "Email"
     ],
     [
-      "Annat",
-      "Other"
+      "Adress",
+      "Address"
     ],
     [
-      "Blogg",
-      "Blog"
+      "Sommar",
+      "Summer"
+    ],
+    [
+      "Fördel",
+      "Advantage"
+    ],
+    [
+      "Colors",
+      "Colours"
+    ],
+    [
+      "Dag 14",
+      "Day 14"
+    ],
+    [
+      "Pannan",
+      "The boiler"
+    ],
+    [
+      "30 nov",
+      "Nov 30"
+    ],
+    [
+      "Paket",
+      "Package"
     ],
     [
       "Kropp",
       "Body"
     ],
     [
+      "Annat",
+      "Other"
+    ],
+    [
+      "Nyhet",
+      "News"
+    ],
+    [
+      "Ingår",
+      "Included"
+    ],
+    [
+      "Dag 0",
+      "Day 0"
+    ],
+    [
+      "Frakt",
+      "Delivery"
+    ],
+    [
+      "Efter",
+      "After"
+    ],
+    [
+      "Blogg",
+      "Blog"
+    ],
+    [
       "Antal",
       "Qty"
+    ],
+    [
+      "Visar",
+      "Shows"
+    ],
+    [
+      "Plats",
+      "Location"
     ],
     [
       "0 kr",
       "SEK 0"
     ],
     [
-      "Hud",
-      "Skin"
+      "Nivå",
+      "Level"
+    ],
+    [
+      "Före",
+      "Before"
+    ],
+    [
+      "Namn",
+      "Name"
     ],
     [
       "Hår",
       "Hair"
+    ],
+    [
+      "Hud",
+      "Skin"
+    ],
+    [
+      "Tid",
+      "Time"
     ]
   ]
 }

@@ -4,59 +4,59 @@
     "slug": "acne",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/acne",
     "name": "Acne",
-    "heroIntro": "Här förklarar vi vad acne är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
+    "heroIntro": "Here, we explain what acne is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
     "whatIsIt": "Acne is a common aesthetic concern for which many seek help. It can affect both the appearance of the skin and the feeling of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically based treatments tailored to your individual needs.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till acne och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and the natural ageing process.\n\nWe’ll go through the factors that may contribute to acne and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.",
     "recommendedTreatments": [
       {
         "slug": "hydrafacial",
-        "name": "hud HydraFacial HydraFacial är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifier",
+        "name": "Skin HydraFacial HydraFacial is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified",
         "url": "/behandlingar/hydrafacial"
       },
       {
         "slug": "dermapen-4",
-        "name": "hud Dermapen 4 Dermapen 4 är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierad",
+        "name": "Skin Dermapen 4 Dermapen 4 is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by a certified",
         "url": "/behandlingar/dermapen-4"
       },
       {
         "slug": "chemical-peels",
-        "name": "hud Chemical Peels Chemical Peels är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av cer",
+        "name": "Skin Chemical Peels Chemical Peels are one of our premium treatments at Vivaci Klinik in Solna. The treatment is carried out by certified",
         "url": "/behandlingar/chemical-peels"
       },
       {
         "slug": "prx-t33",
-        "name": "hud PRX-T33 PRX-T33 är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade expe",
+        "name": "skin PRX-T33 The PRX-T33 is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified experts",
         "url": "/behandlingar/prx-t33"
       }
     ],
     "faqs": [
       {
-        "question": "Kan acne behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can acne be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Rekommenderade behandlingar",
-      "Vilken behandling passar mig?",
-      "Före & Efter",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Recommended treatments",
+      "Which treatment is right for me?",
+      "Before & After",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -65,35 +65,35 @@
     "slug": "acne-scars",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/acne-scars",
     "name": "Acne scars",
-    "heroIntro": "Här förklarar vi vad acnärr är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
+    "heroIntro": "Here, we explain what ACN is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
     "whatIsIt": "Acnärr is a common aesthetic concern for which many seek help. It can affect both the appearance of the skin and the feeling of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically based treatments tailored to your individual needs.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till acnärr och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to acne scarring and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan acnärr behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can acne be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -102,35 +102,35 @@
     "slug": "alopecia",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/alopecia",
     "name": "Alopeciaa",
-    "heroIntro": "Här förklarar vi vad alopecia är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
+    "heroIntro": "Here, we explain what alopecia is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
     "whatIsIt": "Alopecia is a common aesthetic concern for which many seek help. It can affect both the appearance of the skin and the feeling of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically based treatments tailored to your individual needs.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till alopecia och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to alopecia and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan alopecia behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can alopecia be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -139,35 +139,35 @@
     "slug": "body-contouring",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/body-contouring",
     "name": "Body sculpting",
-    "heroIntro": "Här förklarar vi vad kroppsskulptering är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Kroppsskulptering är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till kroppsskulptering och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what body contouring is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Body contouring is a common aesthetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that can contribute to body contouring and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan kroppsskulptering behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can body sculpting be treated completely?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -176,35 +176,35 @@
     "slug": "broken-capillaries",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/broken-capillaries",
     "name": "Broken capillaries",
-    "heroIntro": "Här förklarar vi vad brutna kapillärer är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
+    "heroIntro": "Here, we explain what broken capillaries are, why they occur and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
     "whatIsIt": "Broken capillaries are a common aesthetic concern for which many seek help. It can affect both the appearance of the skin and the feeling of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically based treatments tailored to your individual needs.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till brutna kapillärer och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to broken capillaries and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan brutna kapillärer behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can broken capillaries be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -213,67 +213,67 @@
     "slug": "cellulite",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/cellulite",
     "name": "Cellulite",
-    "heroIntro": "Här förklarar vi vad cellulite är, varför det uppstår och hur vi kan hjälpa till att förbättra hudens utseende. Du får också veta mer om olika typer av cellulite, bidragande faktorer och tillgängliga behandlingsalternativ för slätare, fastare hud.",
-    "whatIsIt": "Cellulite är ett mycket vanligt hudproblem som får huden att se ojämn eller gropig ut. Det drabbar oftast lår, rumpa, höfter och mage, men kan förekomma på andra kroppsdelar.\n\nDet uppstår när fett under huden trycker mot bindväven och skapar det karakteristiska \"apelsinhud\"-utseendet. Cellulite är helt normalt och påverkar personer i alla kroppsformer, även de som tränar regelbundet och har normal vikt.\n\nÄven om cellulite inte är ett medicinskt tillstånd väljer många att behandla det av estetiska skäl för att förbättra hudens utseende och struktur.",
-    "symptoms": "Du kan ha cellulite om du märker: gropig eller ojämn hudstruktur, apelsinhud, små fördjupningar i huden, mindre slät hud på vissa områden, förändringar på lår, rumpa, höfter eller mage.",
-    "causes": "Cellulite utvecklas till följd av flera faktorer snarare än en enda orsak.\n\nGenetik: dina gener påverkar hudtjocklek, bindvävsstruktur och fettfördelning.\n\nHormoner: hormonella förändringar, särskilt östrogen, kan påverka fettlagring och cirkulation.\n\nÅldrande: minskad kollagen och elastin gör huden tunnare och cellulite mer synlig.\n\nBindväv: strukturen och styrkan i bindväven under huden spelar stor roll.\n\nLivsstil: aktivitet, kroppssammansättning och cirkulation kan påverka, men är sällan den enda orsaken.",
-    "assessment": "Varje behandling börjar med en professionell konsultation.\n\nVi bedömer: cellulitens grad, hudkvalitet och elasticitet, kroppssammansättning, områden du vill förbättra, tidigare behandlingar och dina mål.\n\nVid behov kan vi rekommendera kroppssammansättningsanalys eller klinisk fotografering för att följa dina resultat.",
+    "heroIntro": "Here, we explain what cellulite is, why it occurs and how we can help improve the appearance of the skin. You’ll also find out more about the different types of cellulite, contributing factors and the treatment options available for smoother, firmer skin.",
+    "whatIsIt": "Cellulite is a very common skin condition that makes the skin look uneven or dimpled. It most commonly affects the thighs, bottom, hips and stomach, but can occur on other parts of the body.\n\nIt occurs when fat beneath the skin presses against the connective tissue, creating the characteristic ‘orange peel’ appearance. Cellulite is completely normal and affects people of all body shapes, even those who exercise regularly and are of a healthy weight.\n\nAlthough cellulite is not a medical condition, many people choose to treat it for aesthetic reasons to improve the appearance and texture of their skin.",
+    "symptoms": "You may have cellulite if you notice: a dimpled or uneven skin texture, orange-peel skin, small indentations in the skin, skin that is less smooth in certain areas, or changes to your thighs, bottom, hips or tummy.",
+    "causes": "Cellulite develops as a result of several factors rather than a single cause.\n\nGenetics: your genes influence skin thickness, connective tissue structure and fat distribution.\n\nHormones: hormonal changes, particularly oestrogen, can affect fat storage and circulation.\n\nAgeing: a reduction in collagen and elastin makes the skin thinner and cellulite more visible.\n\nConnective tissue: the structure and strength of the connective tissue beneath the skin play a major role.\n\nLifestyle: activity levels, body composition and circulation can all have an impact, but are rarely the sole cause.",
+    "assessment": "Every treatment begins with a professional consultation.\n\nWe assess: the severity of cellulite, skin quality and elasticity, body composition, the areas you wish to improve, previous treatments and your goals.\n\nIf necessary, we can recommend a body composition analysis or clinical photography to monitor your results.",
     "recommendedTreatments": [
       {
         "slug": "lpg-alliance",
-        "name": "kropp LPG Alliance LPG Alliance är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certi",
+        "name": "Body LPG Alliance LPG Alliance is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified",
         "url": "/behandlingar/lpg-alliance"
       },
       {
         "slug": "emtone",
-        "name": "kropp EMTONE EMTONE är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade expe",
+        "name": "Body EMTONE EMTONE is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified experts",
         "url": "/behandlingar/emtone"
       },
       {
         "slug": "carboxy-therapy-body",
-        "name": "kropp Carboxy Therapy Carboxy Therapy är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av",
+        "name": "Body Carboxy Therapy Carboxy Therapy is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by",
         "url": "/behandlingar/carboxy-therapy-body"
       },
       {
         "slug": "subcision",
-        "name": "kropp Subcision Subcision är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierad",
+        "name": "Body Subcision Subcision is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by a certified",
         "url": "/behandlingar/subcision"
       }
     ],
     "faqs": [
       {
-        "question": "Kan cellulite tas bort helt?",
-        "answer": "Cellulite kan inte alltid elimineras helt, men moderna behandlingar kan förbättra utseendet avsevärt."
+        "question": "Can cellulite be completely removed?",
+        "answer": "Cellulite cannot always be completely eliminated, but modern treatments can significantly improve its appearance."
       },
       {
-        "question": "Hur många behandlingar behöver jag?",
+        "question": "How many sessions will I need?",
         "answer": "The number of sessions depends on the degree of cellulitis and the treatment plan recommended at the consultation."
       },
       {
-        "question": "Vilken behandling är mest effektiv?",
-        "answer": "Den bästa behandlingen varierar. I många fall ger kombinationer av behandlingar mest märkbara resultat."
+        "question": "Which treatment is most effective?",
+        "answer": "The best treatment varies. In many cases, a combination of treatments produces the most noticeable results."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta cellulitebehandlingar har minimal downtime, men det varierar beroende på vald metod."
+        "question": "Is there a recovery period?",
+        "answer": "Most cellulite treatments involve minimal downtime, but this varies depending on the method chosen."
       },
       {
-        "question": "Kan cellulite komma tillbaka?",
-        "answer": "Cellulite kan bli mer synlig över tid på grund av åldrande och hormonella förändringar. Underhållsbehandlingar kan hjälpa."
+        "question": "Can cellulite come back?",
+        "answer": "Cellulite can become more visible over time due to ageing and hormonal changes. Maintenance treatments can help."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Rekommenderade behandlingar",
-      "Vilken behandling passar mig?",
-      "Före & Efter",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Recommended treatments",
+      "Which treatment is right for me?",
+      "Before & After",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -282,35 +282,35 @@
     "slug": "dark-circles",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/dark-circles",
     "name": "Dark circles",
-    "heroIntro": "Här förklarar vi vad mörka ringar är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Mörka ringar är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till mörka ringar och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what dark circles are, why they occur and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Dark circles are a common cosmetic concern for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to dark circles and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan mörka ringar behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can dark circles be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -319,49 +319,49 @@
     "slug": "double-chin",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/double-chin",
     "name": "Double chin",
-    "heroIntro": "Här förklarar vi vad dubbelhaka är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Dubbelhaka är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till dubbelhaka och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.",
+    "heroIntro": "Here, we explain what a double chin is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "A double chin is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-backed treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that can contribute to a double chin and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.",
     "recommendedTreatments": [
       {
         "slug": "dermal-fillers",
-        "name": "injektion Dermal Fillers Dermal Fillers är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs ",
+        "name": "Dermal Filler Injections Dermal fillers are one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out",
         "url": "/behandlingar/dermal-fillers"
       },
       {
         "slug": "lpg-alliance",
-        "name": "kropp LPG Alliance LPG Alliance är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certi",
+        "name": "Body LPG Alliance LPG Alliance is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified",
         "url": "/behandlingar/lpg-alliance"
       }
     ],
     "faqs": [
       {
-        "question": "Kan dubbelhaka behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can a double chin be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Rekommenderade behandlingar",
-      "Vilken behandling passar mig?",
-      "Före & Efter",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Recommended treatments",
+      "Which treatment is right for me?",
+      "Before & After",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -370,35 +370,35 @@
     "slug": "dry-skin",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/dry-skin",
     "name": "Dry skin",
-    "heroIntro": "Här förklarar vi vad torr hud är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Torr hud är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till torr hud och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what dry skin is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Dry skin is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and the natural ageing process.\n\nWe’ll go through the factors that may contribute to dry skin and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan torr hud behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can dry skin be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -407,35 +407,35 @@
     "slug": "dull-skin",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/dull-skin",
     "name": "Dull skin",
-    "heroIntro": "Här förklarar vi vad tråkig hud är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Tråkig hud är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till tråkig hud och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what dull skin is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Dull skin is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and the natural ageing process.\n\nWe’ll go through the factors that may contribute to dull skin and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan tråkig hud behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can dull skin be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -444,35 +444,35 @@
     "slug": "enlarged-pores",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/enlarged-pores",
     "name": "Enlarged pores",
-    "heroIntro": "Här förklarar vi vad förstorade porer är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Förstorade porer är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till förstorade porer och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what enlarged pores are, why they occur and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Enlarged pores are a common cosmetic concern for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to enlarged pores and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan förstorade porer behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can enlarged pores be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -481,35 +481,35 @@
     "slug": "excessive-sweating",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/excessive-sweating",
     "name": "Excessive sweating",
-    "heroIntro": "Här förklarar vi vad överdriven svettning är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Överdriven svettning är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till överdriven svettning och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what excessive sweating is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Excessive sweating is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to excessive sweating and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan överdriven svettning behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can excessive sweating be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -518,35 +518,35 @@
     "slug": "eye-bags",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/eye-bags",
     "name": "Under-eye bags",
-    "heroIntro": "Här förklarar vi vad påsar under ögonen är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Påsar under ögonen är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till påsar under ögonen och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what bags under the eyes are, why they occur and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Bags under the eyes are a common cosmetic concern for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-backed treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and the natural ageing process.\n\nWe’ll go through the factors that can contribute to bags under the eyes and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan påsar under ögonen behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can bags under the eyes be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -555,35 +555,35 @@
     "slug": "facial-contouring",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/facial-contouring",
     "name": "Facial contouring",
-    "heroIntro": "Här förklarar vi vad ansiktskonturering är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
+    "heroIntro": "Here, we explain what facial contouring is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
     "whatIsIt": "Facial contouring is a common aesthetic concern for which many seek help. It can affect both the appearance of the skin and the feeling of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically based treatments tailored to your individual needs.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till ansiktskonturering och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that can contribute to facial contouring and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan ansiktskonturering behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can facial contouring be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -592,59 +592,59 @@
     "slug": "fine-lines-wrinkles",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/fine-lines-wrinkles",
     "name": "Fine lines & wrinkles",
-    "heroIntro": "Här förklarar vi vad fina linjer & rynkor är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Fina linjer & rynkor är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till fina linjer & rynkor och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.",
+    "heroIntro": "Here, we explain what fine lines and wrinkles are, why they appear, and how we at Vivaci Klinik can help you. You’ll also find out more about assessments, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Fine lines and wrinkles are a common cosmetic concern for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and the natural ageing process.\n\nWe’ll go through the factors that can contribute to fine lines and wrinkles and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.",
     "recommendedTreatments": [
       {
         "slug": "botulinum-toxin",
-        "name": "injektion Botulinum Toxin Botulinum Toxin är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utför",
+        "name": "Botulinum Toxin Injection Botulinum Toxin is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out",
         "url": "/behandlingar/botulinum-toxin"
       },
       {
         "slug": "dermal-fillers",
-        "name": "injektion Dermal Fillers Dermal Fillers är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs ",
+        "name": "Dermal Filler Injections Dermal fillers are one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out",
         "url": "/behandlingar/dermal-fillers"
       },
       {
         "slug": "sculptra",
-        "name": "injektion Sculptra Sculptra är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifier",
+        "name": "Sculptra injection Sculptra is one of our premium treatments at Vivaci Klinik in Solna. The treatment is carried out by certified",
         "url": "/behandlingar/sculptra"
       },
       {
         "slug": "dermapen-4",
-        "name": "hud Dermapen 4 Dermapen 4 är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierad",
+        "name": "Skin Dermapen 4 Dermapen 4 is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by a certified",
         "url": "/behandlingar/dermapen-4"
       }
     ],
     "faqs": [
       {
-        "question": "Kan fina linjer & rynkor behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can fine lines and wrinkles be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Rekommenderade behandlingar",
-      "Vilken behandling passar mig?",
-      "Före & Efter",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Recommended treatments",
+      "Which treatment is right for me?",
+      "Before & After",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -653,35 +653,35 @@
     "slug": "gummy-smile",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/gummy-smile",
     "name": "Gummy smile",
-    "heroIntro": "Här förklarar vi vad gummy smile är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Gummy smile är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till gummy smile och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what a gummy smile is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "A gummy smile is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-backed treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to a gummy smile and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan gummy smile behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can a gummy smile be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -690,48 +690,48 @@
     "slug": "hair-loss",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/hair-loss",
     "name": "Hair loss",
-    "heroIntro": "Här förklarar vi vad håravfall är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Håravfall är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till håravfall och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.",
+    "heroIntro": "Here, we explain what hair loss is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Hair loss is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to hair loss and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.",
     "recommendedTreatments": [
       {
         "slug": "prp-hair",
-        "name": "har PRP Hair PRP Hair är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade ex",
+        "name": "PRP Hair PRP Hair is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified ex",
         "url": "/behandlingar/prp-hair"
       },
       {
         "slug": "hair-mesotherapy",
-        "name": "har Hair Mesotherapy Hair Mesotherapy är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av",
+        "name": "Hair Mesotherapy Hair Mesotherapy is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by",
         "url": "/behandlingar/hair-mesotherapy"
       }
     ],
     "faqs": [
       {
-        "question": "Kan håravfall behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can hair loss be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Rekommenderade behandlingar",
-      "Vilken behandling passar mig?",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Recommended treatments",
+      "Which treatment is right for me?",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -740,35 +740,35 @@
     "slug": "lip-enhancement",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/lip-enhancement",
     "name": "Lip enhancement",
-    "heroIntro": "Här förklarar vi vad läppförstoring är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Läppförstoring är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till läppförstoring och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what lip augmentation is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about the assessment process, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Lip augmentation is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to lip enlargement and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan läppförstoring behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can lip augmentation be completely reversed?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -777,35 +777,35 @@
     "slug": "loose-skin",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/loose-skin",
     "name": "Loose skin",
-    "heroIntro": "Här förklarar vi vad slapp hud är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Slapp hud är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till slapp hud och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what sagging skin is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Sagging skin is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that can contribute to sagging skin and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan slapp hud behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can sagging skin be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -814,35 +814,35 @@
     "slug": "loose-skin-body",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/loose-skin-body",
     "name": "Loose skin",
-    "heroIntro": "Här förklarar vi vad slapp hud är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Slapp hud är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till slapp hud och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what sagging skin is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Sagging skin is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that can contribute to sagging skin and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan slapp hud behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can sagging skin be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -851,35 +851,35 @@
     "slug": "melasma",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/melasma",
     "name": "Melasma",
-    "heroIntro": "Här förklarar vi vad melasma är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Melasma är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till melasma och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what melasma is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Melasma is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to melasma and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan melasma behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can melasma be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -888,35 +888,35 @@
     "slug": "overweight-weight-loss",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/overweight-weight-loss",
     "name": "Overweight & weight loss",
-    "heroIntro": "Här förklarar vi vad övervikt & viktnedgång är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Övervikt & viktnedgång är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till övervikt & viktnedgång och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what being overweight and weight loss are, why they occur, and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Being overweight and weight loss are common aesthetic concerns for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that can contribute to being overweight and weight loss, and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan övervikt & viktnedgång behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can obesity and weight loss be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -925,54 +925,54 @@
     "slug": "pigmentation",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/pigmentation",
     "name": "Pigmentation",
-    "heroIntro": "Här förklarar vi vad pigmentering är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Pigmentering är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till pigmentering och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.",
+    "heroIntro": "Here, we explain what pigmentation is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Pigmentation is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to pigmentation and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.",
     "recommendedTreatments": [
       {
         "slug": "co-fractional-laser",
-        "name": "hud CO₂ Fractional Laser CO₂ Fractional Laser är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen u",
+        "name": "Skin CO₂ Fractional Laser The CO₂ Fractional Laser is one of our premium treatments at Vivaci Clinic in Solna. The treatment u",
         "url": "/behandlingar/co-fractional-laser"
       },
       {
         "slug": "chemical-peels",
-        "name": "hud Chemical Peels Chemical Peels är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av cer",
+        "name": "Skin Chemical Peels Chemical Peels are one of our premium treatments at Vivaci Klinik in Solna. The treatment is carried out by certified",
         "url": "/behandlingar/chemical-peels"
       },
       {
         "slug": "prx-t33",
-        "name": "hud PRX-T33 PRX-T33 är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade expe",
+        "name": "skin PRX-T33 The PRX-T33 is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified experts",
         "url": "/behandlingar/prx-t33"
       }
     ],
     "faqs": [
       {
-        "question": "Kan pigmentering behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can pigmentation be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Rekommenderade behandlingar",
-      "Vilken behandling passar mig?",
-      "Före & Efter",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Recommended treatments",
+      "Which treatment is right for me?",
+      "Before & After",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -981,36 +981,36 @@
     "slug": "rosacea",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/rosacea",
     "name": "Rosacea",
-    "heroIntro": "Här förklarar vi vad rosacea är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Rosacea är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till rosacea och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.",
+    "heroIntro": "Here, we explain what rosacea is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Rosacea is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to rosacea and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan rosacea behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can rosacea be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Före & Efter",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Before & After",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1019,35 +1019,35 @@
     "slug": "scars",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/scars",
     "name": "Scars",
-    "heroIntro": "Här förklarar vi vad ärr är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Ärr är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till ärr och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what scars are, why they form and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Scars are a common cosmetic concern for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to scarring and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan ärr behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can scars be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1056,35 +1056,35 @@
     "slug": "sensitive-skin",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/sensitive-skin",
     "name": "Sensitive skin",
-    "heroIntro": "Här förklarar vi vad känslig hud är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Känslig hud är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till känslig hud och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what sensitive skin is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Sensitive skin is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to sensitive skin and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan känslig hud behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can sensitive skin be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1093,35 +1093,35 @@
     "slug": "skin-lesions",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/skin-lesions",
     "name": "Skin lesions",
-    "heroIntro": "Här förklarar vi vad hudförändringar är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Hudförändringar är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till hudförändringar och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what skin changes are, why they occur and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Skin changes are a common cosmetic concern for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and the natural ageing process.\n\nWe’ll go through the factors that may contribute to skin changes and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan hudförändringar behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can skin changes be completely cured?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1130,35 +1130,35 @@
     "slug": "skin-quality-hydration",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/skin-quality-hydration",
     "name": "Skin quality & hydration",
-    "heroIntro": "Här förklarar vi vad hudkvalitet & hydrering är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Hudkvalitet & hydrering är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till hudkvalitet & hydrering och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what skin quality and hydration are, why these issues arise, and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Skin quality and hydration are common aesthetic concerns for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that can affect skin quality and hydration, and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan hudkvalitet & hydrering behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can skin quality and hydration be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1167,35 +1167,35 @@
     "slug": "stretch-marks",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/stretch-marks",
     "name": "Stretch marks",
-    "heroIntro": "Här förklarar vi vad stretchmärken är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Stretchmärken är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till stretchmärken och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what stretch marks are, why they occur and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Stretch marks are a common cosmetic concern for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that can contribute to stretch marks and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan stretchmärken behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can stretch marks be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1204,35 +1204,35 @@
     "slug": "stretch-marks-body",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/stretch-marks-body",
     "name": "Stretch marks",
-    "heroIntro": "Här förklarar vi vad stretchmärken är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Stretchmärken är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till stretchmärken och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what stretch marks are, why they occur and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Stretch marks are a common cosmetic concern for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that can contribute to stretch marks and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan stretchmärken behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can stretch marks be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1241,35 +1241,35 @@
     "slug": "stubborn-fat",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/stubborn-fat",
     "name": "Stubborn fat",
-    "heroIntro": "Här förklarar vi vad envis fett är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Envis fett är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till envis fett och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what stubborn fat is, why it develops and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Stubborn fat is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-backed treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to stubborn fat and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan envis fett behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can stubborn fat be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1278,35 +1278,35 @@
     "slug": "swelling-lymphatic-drainage",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/swelling-lymphatic-drainage",
     "name": "Swelling & lymphatic drainage",
-    "heroIntro": "Här förklarar vi vad svullnad & lymfdränage är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Svullnad & lymfdränage är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till svullnad & lymfdränage och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what swelling and lymphatic drainage are, why they occur, and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Swelling and lymphatic drainage are common aesthetic concerns for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to swelling and lymphatic drainage, and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan svullnad & lymfdränage behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can swelling and lymphatic drainage be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1315,35 +1315,35 @@
     "slug": "thinning-hair",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/thinning-hair",
     "name": "Thinning hair",
-    "heroIntro": "Här förklarar vi vad tunnare hår är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Tunnare hår är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till tunnare hår och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what thinning hair is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Thinning hair is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to thinning hair and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan tunnare hår behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can thinning hair be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1352,35 +1352,35 @@
     "slug": "uneven-skin-tone",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/uneven-skin-tone",
     "name": "Uneven skin tone",
-    "heroIntro": "Här förklarar vi vad ojämn hudton är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Ojämn hudton är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till ojämn hudton och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what uneven skin tone is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Uneven skin tone is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and the natural ageing process.\n\nWe’ll go through the factors that may contribute to an uneven skin tone and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan ojämn hudton behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can uneven skin tone be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1389,43 +1389,43 @@
     "slug": "unwanted-hair",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/unwanted-hair",
     "name": "Unwanted hair",
-    "heroIntro": "Här förklarar vi vad oönskat hår är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Oönskat hår är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till oönskat hår och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.",
+    "heroIntro": "Here, we explain what unwanted hair is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Unwanted hair is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is completely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-backed treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to unwanted hair and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.",
     "recommendedTreatments": [
       {
         "slug": "laser-hair-removal",
-        "name": "har Laserhårborttagning Permanent reduktion av oönskat hår med Clarity II på Vivaci Klinik i Solna. Behandlingen utförs ",
+        "name": "Offers laser hair removal: permanent reduction of unwanted hair using Clarity II at Vivaci Clinic in Solna. The treatment is carried out",
         "url": "/behandlingar/laser-hair-removal"
       }
     ],
     "faqs": [
       {
-        "question": "Kan oönskat hår behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can unwanted hair be completely removed?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Rekommenderade behandlingar",
-      "Vilken behandling passar mig?",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Recommended treatments",
+      "Which treatment is right for me?",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1434,35 +1434,35 @@
     "slug": "volume-loss",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/volume-loss",
     "name": "Volume loss",
-    "heroIntro": "Här förklarar vi vad volymförlust är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Volymförlust är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till volymförlust och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+    "heroIntro": "Here, we explain what volume loss is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Loss of volume is a common aesthetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to volume loss and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
     "recommendedTreatments": [],
     "faqs": [
       {
-        "question": "Kan volymförlust behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can volume loss be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
@@ -1471,48 +1471,48 @@
     "slug": "wrinkles",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/wrinkles",
     "name": "Wrinkles",
-    "heroIntro": "Här förklarar vi vad rynkor är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
-    "whatIsIt": "Rynkor är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
-    "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-    "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till rynkor och skapar en behandlingsplan baserad på din unika situation.",
-    "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.",
+    "heroIntro": "Here, we explain what wrinkles are, why they form and how we at Vivaci Klinik can help you. You’ll also find out more about assessments, treatment options and which approach is best suited to your specific needs.",
+    "whatIsIt": "Wrinkles are a common cosmetic concern for which many people seek help. They can affect both the appearance of the skin and one’s sense of well-being.\n\nThis condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
+    "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+    "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and the natural ageing process.\n\nWe’ll go through the factors that can contribute to wrinkles and draw up a treatment plan based on your unique situation.",
+    "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.",
     "recommendedTreatments": [
       {
         "slug": "botulinum-toxin",
-        "name": "injektion Botulinum Toxin Botulinum Toxin är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utför",
+        "name": "Botulinum Toxin Injection Botulinum Toxin is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out",
         "url": "/behandlingar/botulinum-toxin"
       },
       {
         "slug": "dermal-fillers",
-        "name": "injektion Dermal Fillers Dermal Fillers är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs ",
+        "name": "Dermal Filler Injections Dermal fillers are one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out",
         "url": "/behandlingar/dermal-fillers"
       }
     ],
     "faqs": [
       {
-        "question": "Kan rynkor behandlas helt?",
-        "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+        "question": "Can wrinkles be completely treated?",
+        "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
       },
       {
-        "question": "Hur många behandlingar behövs?",
+        "question": "How many sessions are needed?",
         "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
       },
       {
-        "question": "Finns det någon återhämtningstid?",
-        "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+        "question": "Is there a recovery period?",
+        "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
       }
     ],
     "rawSectionHeadings": [
-      "Vad är det?",
-      "Tecken & symtom",
-      "Orsaker",
-      "Hur vi bedömer det",
-      "Rekommenderade behandlingar",
-      "Vilken behandling passar mig?",
-      "Möt våra experter",
+      "What’s that?",
+      "Signs and symptoms",
+      "Causes",
+      "Our assessment",
+      "Recommended treatments",
+      "Which treatment is right for me?",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   }

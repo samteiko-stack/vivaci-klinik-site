@@ -1,33 +1,33 @@
 {
-  "type": "plastikkirurgi",
+  "type": "cosmetic surgery",
   "path": "/plastikkirurgi/dimples",
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/dimples",
   "title": "Dimple creation",
-  "heroIntro": "Gropbildning är ett kirurgiskt ingrepp som skapar naturliga kindergropar för ett leende med mer karaktär och symmetri. På Vivaci Klinik i Solna planeras varje ingrepp individuellt för att passa ditt ansikte.",
+  "heroIntro": "Dimple creation is a surgical procedure that creates natural dimples on the cheeks for a smile with more character and symmetry. At Vivaci Clinic in Solna, every procedure is planned individually to suit your face.",
   "sections": {
     "Om ingreppet": {
       "paragraphs": [
-        "Kindergropar skapas genom att kirurgen formar en liten förbindelse mellan huden och kindmuskeln.",
-        "När du ler dras huden försiktigt inåt och en naturlig grop uppstår.",
-        "Ingreppet utförs vanligtvis under lokal bedövning och tar cirka 20–30 minuter."
+        "Cheek dimples are created by the surgeon forming a small connection between the skin and the cheek muscle.",
+        "When you smile, the skin is gently pulled inwards and a natural dimple appears.",
+        "The procedure is usually carried out under local anaesthetic and takes around 20–30 minutes."
       ],
       "items": [],
       "children": {}
     },
     "Lämpliga kandidater": {
       "paragraphs": [
-        "Ingreppet passar dig som önskar permanenta, naturliga kindergropar och har realistiska förväntningar på resultatet.",
-        "Du bör vara i god hälsa och förstå att gropar syns tydligast när du ler eller rör ansiktsmusklerna.",
-        "Vid konsultationen bedömer kirurgen ansiktsanatomi, hudkvalitet och var gropar bäst placeras."
+        "This procedure is suitable for anyone who wants permanent, natural-looking dimples and has realistic expectations of the results.",
+        "You should be in good health and understand that dimples are most visible when you smile or move your facial muscles.",
+        "During the consultation, the surgeon assesses the facial anatomy, skin quality and the best places to position the dimples."
       ],
       "items": [],
       "children": {}
     },
     "Konsultation": {
       "paragraphs": [
-        "Vi diskuterar önskad gropform, placering och symmetri utifrån ditt ansikte.",
-        "Kirurgen förklarar hur ingreppet utförs, förväntad läkning och vilka resultat som är realistiska.",
-        "Du får information om risker, eftervård och kostnad innan du bestämmer dig."
+        "We’ll discuss the desired shape, placement and symmetry of the dimple, taking your face into account.",
+        "The surgeon explains how the procedure is carried out, the expected recovery and what results are realistic.",
+        "You will be given information about the risks, aftercare and costs before you make your decision."
       ],
       "items": [],
       "children": {}
@@ -45,71 +45,71 @@
     },
     "Återhämtning": {
       "paragraphs": [
-        "Lätt svullnad och ömhet kan förekomma de första dagarna.",
-        "De flesta återgår till vardagen inom 1–2 dagar.",
-        "Gropar kan initialt synas även i vila men blir mer naturliga när svullnad lagt sig — slutresultatet bedöms ofta efter några veckor."
+        "Mild swelling and tenderness may occur during the first few days.",
+        "Most people return to their normal routine within 1–2 days.",
+        "Indentations may initially be visible even at rest, but they become more natural as the swelling subsides — the final result is often assessed after a few weeks."
       ],
       "items": [],
       "children": {}
     },
     "Före behandling": {
       "paragraphs": [
-        "Informera oss om mediciner, allergier och tidigare ingrepp i ansiktet.",
-        "Undvik blodförtunnande preparat enligt instruktion från kirurgen.",
-        "Kom utan smink på behandlingsområdet."
+        "Please let us know about any medication you are taking, any allergies you have and any previous facial procedures.",
+        "Avoid taking blood-thinning medication as instructed by your surgeon.",
+        "Please arrive with no make-up on the treatment area."
       ],
       "items": [],
       "children": {}
     },
     "Efter behandling": {
       "paragraphs": [
-        "Håll området rent och följ munhygieninstruktioner.",
-        "Undvik intensiv fysisk aktivitet och tryck mot kinderna de första dagarna.",
-        "Ät mjukt kost och undvik att röra området i onödan.",
-        "Kontakta kliniken vid ovanlig smärta, rodnad eller tecken på infektion.",
-        "Omdömen"
+        "Keep the area clean and follow the oral hygiene instructions.",
+        "Avoid strenuous physical activity and pressure on your cheeks for the first few days.",
+        "Eat soft foods and avoid touching the area unnecessarily.",
+        "Please contact the clinic if you experience unusual pain, redness or signs of infection.",
+        "Reviews"
       ],
       "items": [],
       "children": {}
     },
     "Patientrecensioner": {
       "paragraphs": [
-        "Vad våra patienter säger",
-        "“ Fantastisk upplevelse från start till slut. Professionellt team och vackra resultat. ”",
-        "“ Mycket nöjd med min behandling. Kliniken känns exklusiv och trygg. ”",
-        "“ Bästa beslutet jag gjort. Naturliga resultat och otroligt trevlig personal. ”",
-        "Teamet"
+        "What our patients say",
+        "“ A fantastic experience from start to finish. A professional team and beautiful results. ”",
+        "“ I’m very happy with my treatment. The clinic feels exclusive and reassuring. ”",
+        "“The best decision I’ve ever made. Natural-looking results and incredibly friendly staff.”",
+        "The team"
       ],
       "items": [],
       "children": {}
     },
     "Möt våra experter": {
       "paragraphs": [
-        "Erfarna specialister inom estetisk medicin"
+        "Experienced specialists in aesthetic medicine"
       ],
       "items": [],
       "children": {
         "Dr. Anna Lindström": {
           "paragraphs": [
-            "Medicinsk direktör"
+            "Medical Director"
           ],
           "items": []
         },
         "Dr. Erik Johansson": {
           "paragraphs": [
-            "Plastikkirurg"
+            "Plastic surgeon"
           ],
           "items": []
         },
         "Sofia Bergman": {
           "paragraphs": [
-            "Hudterapeut"
+            "Skin therapist"
           ],
           "items": []
         },
         "Maria Ekström": {
           "paragraphs": [
-            "Sjuksköterska",
+            "Nurse",
             "Our method"
           ],
           "items": []
@@ -119,25 +119,25 @@
     "Avancerad diagnostik. Personliga behandlingar. Bättre resultat.": {
       "paragraphs": [
         "At Vivaci every journey starts with a consultation. We take time to understand your concerns, assess your needs and find the most suitable approach for you.",
-        "Varje resa börjar med en personlig konsultation.",
-        "Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt.",
-        "Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp.",
-        "Din behandling väljs och anpassas specifikt för dig.",
+        "Every journey begins with a personal consultation.",
+        "We listen to your concerns, discuss your goals and assess the area to be treated. Where appropriate, we use advanced diagnostic techniques and clinical photography to gain a deeper understanding and establish a clear starting point.",
+        "This enables us to identify not only what is visible, but also underlying factors that may affect your skin, hair, face or body.",
+        "Your treatment is selected and tailored specifically for you.",
         "Based on consultation and assessment, our specialists select the most appropriate treatment, technology and protocol for your individual needs. Each treatment is performed with a strong focus on safety, precision, comfort and natural results.",
-        "De bästa resultaten kommer ofta från att kombinera rätt behandlingar.",
-        "Vivaci erbjuder ett brett utbud av avancerad teknik, medicinska behandlingar och specialistkompetens. Det gör att vi kan skapa noggrant planerade kombinationsbehandlingar som adresserar olika aspekter av samma problematik.",
-        "Vi följer din utveckling och justerar behandlingsplanen vid behov för att hjälpa dig nå bästa möjliga resultat.",
-        "Långsiktiga resultat kräver rätt uppföljning och underhåll.",
-        "Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd.",
-        "Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid.",
-        "Varför Vivaci"
+        "The best results often come from combining the right treatments.",
+        "Vivaci offers a wide range of advanced technology, medical treatments and specialist expertise. This enables us to create carefully planned combination treatments that address different aspects of the same condition.",
+        "We’ll monitor your progress and adjust your treatment plan as necessary to help you achieve the best possible results.",
+        "Long-term results require proper monitoring and maintenance.",
+        "Following your treatment, we’ll provide personalised recommendations based on your needs and progress. These may include follow-up appointments, maintenance treatments, professional skincare or lifestyle advice.",
+        "Our aim is not only to improve your current situation, but also to help you maintain and build on your progress over time.",
+        "Why Vivaci"
       ],
       "items": [],
       "children": {}
     },
     "Därför väljer patienter Vivaci": {
       "paragraphs": [
-        "Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård."
+        "We combine medical expertise, advanced technology and personalised care."
       ],
       "items": [
         "01 IVO registered clinic Highest standards in patient safety and quality."
@@ -145,7 +145,7 @@
       "children": {
         "IVO-registrerad klinik": {
           "paragraphs": [
-            "Högsta standard inom patientsäkerhet och kvalitet."
+            "The highest standards in patient safety and quality."
           ],
           "items": [
             "02 Qualified specialists Experienced doctors and practitioners in the field of aesthetic medicine."
@@ -153,7 +153,7 @@
         },
         "Kvalificerade specialister": {
           "paragraphs": [
-            "Erfarna läkare och behandlare inom estetisk medicin."
+            "Experienced doctors and practitioners in the field of aesthetic medicine."
           ],
           "items": [
             "03 Personalized treatment plans Each plan is tailored to your unique needs."
@@ -161,7 +161,7 @@
         },
         "Personliga behandlingsplaner": {
           "paragraphs": [
-            "Varje plan skräddarsys efter dina unika behov."
+            "Each plan is tailored to your unique needs."
           ],
           "items": [
             "04 Advanced Medical Technology Leading-edge equipment and evidence-based methods."
@@ -169,7 +169,7 @@
         },
         "Avancerad medicinsk teknik": {
           "paragraphs": [
-            "Ledande utrustning och evidensbaserade metoder."
+            "State-of-the-art equipment and evidence-based methods."
           ],
           "items": [
             "05 Premium Products We only work with trusted medical brands."
@@ -177,7 +177,7 @@
         },
         "Premium produkter": {
           "paragraphs": [
-            "Vi arbetar endast med pålitliga, medicinska varumärken."
+            "We work exclusively with reliable, medical brands."
           ],
           "items": [
             "06 Natural Results Subtle enhancements that enhance your natural appearance."
@@ -185,7 +185,7 @@
         },
         "Naturliga resultat": {
           "paragraphs": [
-            "Subtila förbättringar som framhäver ditt naturliga utseende.",
+            "Subtle enhancements that bring out your natural beauty.",
             "FAQ"
           ],
           "items": []
@@ -194,18 +194,18 @@
     },
     "Vanliga frågor": {
       "paragraphs": [
-        "Ja, gropbildning skapar en permanent förbindelse. Gropar syns tydligast när du ler, vilket efterliknar naturliga kindergropar.",
-        "Gropar är oftast mest synliga när du ler eller rör ansiktsmusklerna. I vila kan de vara subtila eller knappt synliga, beroende på anatomi.",
-        "Ingreppet utförs under lokal bedövning, så du ska inte känna smärta under proceduren. Lätt ömhet efteråt är normalt.",
-        "Ja, placering planeras tillsammans med kirurgen vid konsultation utifrån ditt ansikte och önskade utseende.",
-        "De flesta återgår till vardagen inom 1–2 dagar. Svullnad lägger sig vanligtvis inom en vecka."
+        "Yes, dimpling creates a permanent connection. Dimples are most visible when you smile, mimicking natural dimples on the cheeks.",
+        "Dimples are usually most visible when you smile or move your facial muscles. At rest, they may be subtle or barely visible, depending on your anatomy.",
+        "The procedure is carried out under local anaesthetic, so you shouldn’t feel any pain during the procedure. A slight tenderness afterwards is normal.",
+        "Yes, the placement is planned in consultation with the surgeon, based on your face and your desired appearance.",
+        "Most people return to their normal routine within 1–2 days. The swelling usually subsides within a week."
       ],
       "items": [],
       "children": {}
     },
     "Boka din kostnadsfria konsultation": {
       "paragraphs": [
-        "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna."
+        "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna."
       ],
       "items": [],
       "children": {}
@@ -215,40 +215,40 @@
   "factsSummary": "",
   "faqs": [
     {
-      "question": "Är kindergropar permanenta?",
-      "answer": "Ja, gropbildning skapar en permanent förbindelse. Gropar syns tydligast när du ler, vilket efterliknar naturliga kindergropar."
+      "question": "Are dimples permanent?",
+      "answer": "Yes, dimpling creates a permanent connection. Dimples are most visible when you smile, mimicking natural dimples on the cheeks."
     },
     {
-      "question": "Syns gropar hela tiden?",
-      "answer": "Gropar är oftast mest synliga när du ler eller rör ansiktsmusklerna. I vila kan de vara subtila eller knappt synliga, beroende på anatomi."
+      "question": "Are there potholes all the time?",
+      "answer": "Dimples are usually most visible when you smile or move your facial muscles. At rest, they may be subtle or barely visible, depending on your anatomy."
     },
     {
-      "question": "Gör ingreppet ont?",
-      "answer": "Ingreppet utförs under lokal bedövning, så du ska inte känna smärta under proceduren. Lätt ömhet efteråt är normalt."
+      "question": "Does the procedure hurt?",
+      "answer": "The procedure is carried out under local anaesthetic, so you shouldn’t feel any pain during the procedure. A slight tenderness afterwards is normal."
     },
     {
-      "question": "Kan jag välja var gropar placeras?",
-      "answer": "Ja, placering planeras tillsammans med kirurgen vid konsultation utifrån ditt ansikte och önskade utseende."
+      "question": "Can I choose where the potholes are placed?",
+      "answer": "Yes, the placement is planned in consultation with the surgeon, based on your face and your desired appearance."
     },
     {
-      "question": "Hur lång är återhämtningen?",
-      "answer": "De flesta återgår till vardagen inom 1–2 dagar. Svullnad lägger sig vanligtvis inom en vecka."
+      "question": "How long does recovery take?",
+      "answer": "Most people return to their normal routine within 1–2 days. The swelling usually subsides within a week."
     }
   ],
   "related": [],
   "rawSectionHeadings": [
-    "Om ingreppet",
-    "Lämpliga kandidater",
-    "Konsultation",
-    "Ingreppssteg",
-    "Återhämtning",
-    "Före behandling",
-    "Efter behandling",
-    "Patientrecensioner",
-    "Möt våra experter",
+    "About the procedure",
+    "Suitable candidates",
+    "Consultation",
+    "Intervention steps",
+    "Recovery",
+    "Before treatment",
+    "After treatment",
+    "Patient reviews",
+    "Meet our experts",
     "Advanced diagnostics. Personal treatments. Better results.",
-    "Därför väljer patienter Vivaci",
-    "Vanliga frågor",
+    "That is why patients choose Vivaci",
+    "Frequently asked questions",
     "Book your free consultation"
   ]
 }

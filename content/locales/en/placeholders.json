@@ -11,7 +11,7 @@
       "path": "/images/ak/sections/section-plastikkirurgi.jpg",
       "source": "ak.se",
       "pexelsPhotoId": 5452293,
-      "label": "Plastikkirurgi på Vivaci Klinik",
+      "label": "Plastic surgery at Vivaci Clinic",
       "attribution": "Akademikliniken (ak.se)",
       "pageUrl": "https://ak.se/vart-utbud/fettsugning/"
     },
@@ -19,7 +19,7 @@
       "path": "/images/ak/sections/section-method.jpg",
       "source": "ak.se",
       "pexelsPhotoId": 6129507,
-      "label": "Vår metod — konsultation på Vivaci",
+      "label": "Our approach — consultations at Vivaci",
       "attribution": "Akademikliniken (ak.se)",
       "pageUrl": "https://ak.se/vart-utbud/ansiktsbehandlingar/"
     },
@@ -27,8 +27,8 @@
       "path": "/images/ak/team/team-1.png",
       "source": "ak.se",
       "remoteUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=85",
-      "label": "Dr. Angelica Hagelberg",
-      "role": "Specialist i plastikkirurgi",
+      "label": "Dr Angelica Hagelberg",
+      "role": "Specialist in plastic surgery",
       "pageUrl": "https://ak.se/var-personal/dr-angelica-hagelberg/",
       "attribution": "Akademikliniken (ak.se)"
     },
@@ -36,8 +36,8 @@
       "path": "/images/ak/team/team-2.png",
       "source": "ak.se",
       "remoteUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=85",
-      "label": "Dr. Gabriella Sellman",
-      "role": "Specialist i plastikkirurgi · medicinskt ansvarig",
+      "label": "Dr Gabriella Sellman",
+      "role": "Specialist in plastic surgery · Medical Director",
       "pageUrl": "https://ak.se/var-personal/dr-gabriella-sellman/",
       "attribution": "Akademikliniken (ak.se)"
     },
@@ -45,8 +45,8 @@
       "path": "/images/ak/team/team-3.png",
       "source": "ak.se",
       "remoteUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=800&q=85",
-      "label": "Dr. Ulf Samuelson",
-      "role": "Specialist i plastikkirurgi",
+      "label": "Dr Ulf Samuelson",
+      "role": "Specialist in plastic surgery",
       "pageUrl": "https://ak.se/var-personal/dr-ulf-garpered/",
       "attribution": "Akademikliniken (ak.se)"
     },
@@ -55,7 +55,7 @@
       "source": "ak.se",
       "remoteUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=85",
       "label": "Malin Medin",
-      "role": "Leg. specialistsköterska",
+      "role": "Registered specialist nurse",
       "pageUrl": "https://ak.se/var-personal/malin-medin/",
       "attribution": "Akademikliniken (ak.se)"
     },
@@ -63,7 +63,7 @@
       "path": "/images/stock/blog-1.jpg",
       "source": "unsplash",
       "remoteUrl": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=85",
-      "label": "Wellness editorial"
+      "label": "Wellness feature"
     },
     "blog-2": {
       "path": "/images/stock/blog-2.jpg",
@@ -75,7 +75,7 @@
       "path": "/images/stock/blog-3.jpg",
       "source": "unsplash",
       "remoteUrl": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1600&q=85",
-      "label": "Beauty editorial"
+      "label": "Beauty feature"
     },
     "blog-4": {
       "path": "/images/stock/blog-4.jpg",
@@ -87,13 +87,13 @@
       "path": "/images/stock/blog-nav-1.jpg",
       "source": "unsplash",
       "remoteUrl": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=85",
-      "label": "Nav blog thumb"
+      "label": "Nav blog thumbnail"
     },
     "blog-nav-2": {
       "path": "/images/stock/blog-nav-2.jpg",
       "source": "unsplash",
       "remoteUrl": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=85",
-      "label": "Nav blog thumb"
+      "label": "Nav blog thumbnail"
     },
     "cta-bottom": {
       "path": "/images/ak/cta/cta-bottom.jpg",
@@ -137,7 +137,7 @@
       "path": "/images/stock/product-5.jpg",
       "source": "unsplash",
       "remoteUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=85",
-      "label": "Bathroom shelf products"
+      "label": "Bathroom shelving products"
     },
     "product-6": {
       "path": "/images/stock/product-6.jpg",

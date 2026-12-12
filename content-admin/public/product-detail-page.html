@@ -3,9 +3,10 @@
 <head>
 <style>
 html{background-color:var(--vivaci-surface-page,#fff)}
-html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
+html.vivaci-page-loading body{opacity:1;visibility:visible}
+html.vivaci-page-ready body,html:not(.vivaci-page-loading) body{opacity:1;visibility:visible}
 </style>
-<script>(function(){var r=document.documentElement,n='vivaci-internal-nav';try{if(sessionStorage.getItem(n)){r.classList.add('vivaci-page-nav');sessionStorage.removeItem(n);}}catch(e){}r.classList.add('vivaci-page-loading');})();</script>
+<script>(function(){var r=document.documentElement,n='vivaci-internal-nav';try{if(sessionStorage.getItem(n)){r.classList.add('vivaci-page-nav');sessionStorage.removeItem(n);}}catch(e){}r.classList.add('vivaci-page-loading','vivaci-nav-enter-pending');setTimeout(function(){r.classList.remove('vivaci-nav-enter-pending');},1500);})();</script>
 <script src="/js/vivaci-shopify-client.js" defer></script>
 <script src="/js/vivaci-shopify-cart.js" defer></script>
 <script src="/js/shopify-webshop.js" defer></script>
@@ -777,6 +778,7 @@ html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
             <div id="w-node-_1410c972-6f31-23be-65e8-e448831acf59-ec3ab64d" class="navbar14_button-wrapper vivaci-nav-actions" data-vivaci-nav-actions></div>
           </div>
         </nav>
+        <div class="vivaci-nav-actions-slot" data-vivaci-nav-actions-slot data-vivaci-nav-actions aria-hidden="true"></div>
         <div class="navbar14_menu-button w-nav-button">
           <div class="menu-icon2">
             <div class="menu-icon2_line-top"></div>
@@ -785,7 +787,7 @@ html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
             </div>
             <div class="menu-icon2_line-bottom"></div>
           </div>
-          <div data-w-id="1410c972-6f31-23be-65e8-e448831acf64" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/679bd4228fb2bc20a7594650/67e5984e79a97607f17bd571_201019_fyrberg_6408.webp" data-loop="0" data-direction="1" data-autoplay="1" data-is-ix2-target="0" data-renderer="svg" data-default-duration="0" data-duration="0" data-loading="eager"></div>
+          
         </div>
       </div>
     </div>

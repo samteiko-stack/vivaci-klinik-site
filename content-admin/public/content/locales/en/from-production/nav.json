@@ -195,37 +195,37 @@
         {
           "href": "/behandlingar/botulinum-toxin",
           "label": "Botox",
-          "description": "Mjukt upp mimiska rynkor med naturligt resultat — ofta kallat Botox.",
+          "description": "Gently smooths expression lines for a natural-looking result — often referred to as Botox.",
           "image": "/images/ak/treatments/botulinum-toxin.jpg"
         },
         {
           "href": "/behandlingar/dermal-fillers",
           "label": "Dermal Fillers",
-          "description": "Återställ volym och forma konturer med hyaluronsyra.",
+          "description": "Restore volume and define contours with hyaluronic acid.",
           "image": "/images/ak/treatments/dermal-fillers.png"
         },
         {
           "href": "/behandlingar/sculptra",
           "label": "Sculptra",
-          "description": "Stimulera kollagen för gradvis, naturlig volymförbättring.",
+          "description": "Stimulate collagen for a gradual, natural increase in volume.",
           "image": "/images/ak/treatments/sculptra.jpg"
         },
         {
           "href": "/behandlingar/skin-boosters",
           "label": "Skin Boosters",
-          "description": "Djup återfuktning och bättre hudkvalitet från insidan.",
+          "description": "Deep hydration and improved skin quality from within.",
           "image": "/images/ak/treatments/skin-boosters.jpg"
         },
         {
           "href": "/behandlingar/plasma-lift",
           "label": "Plasma Lift",
-          "description": "Egen plasma för spänst och lyster i huden.",
+          "description": "Your own plasma for firmness and radiance in the skin.",
           "image": "/images/ak/treatments/plasma-lift.png"
         },
         {
           "href": "/behandlingar/vitamin-injections",
           "label": "Vitamin Injections",
-          "description": "Vitaminer och näringsämnen direkt där kroppen behöver dem.",
+          "description": "Vitamins and nutrients delivered straight to where the body needs them.",
           "image": "/images/ak/treatments/vitamin-injections.jpg"
         },
         {
@@ -275,13 +275,13 @@
         {
           "href": "/behandlingar/botulinum-toxin",
           "label": "Botox",
-          "description": "Mjukt upp mimiska rynkor med naturligt resultat — ofta kallat Botox.",
+          "description": "Gently smooths expression lines for a natural-looking result — often referred to as Botox.",
           "image": "/images/ak/treatments/botulinum-toxin.jpg"
         },
         {
           "href": "/behandlingar/dermal-fillers",
           "label": "Dermal Fillers",
-          "description": "Återställ volym och forma konturer med hyaluronsyra.",
+          "description": "Restore volume and define contours with hyaluronic acid.",
           "image": "/images/ak/treatments/dermal-fillers.png"
         }
       ]
@@ -408,7 +408,7 @@
     },
     {
       "href": "/prislista",
-      "label": "Prislista"
+      "label": "Price list"
     },
     {
       "href": "/kontakt",
@@ -422,7 +422,7 @@
     },
     {
       "href": "/prislista",
-      "label": "Prislista"
+      "label": "Price list"
     },
     {
       "href": "/kontakt",

@@ -1,6 +1,6 @@
 {
-  "title": "Prislista",
-  "intro": "Indikativa från-priser per behandling. Exakt kostnad fastställs vid kostnadsfri konsultation utifrån omfattning och individuell plan.",
+  "title": "Price list",
+  "intro": "Indicative starting prices per treatment. The exact cost will be determined during a free consultation, based on the scope of treatment and your individual plan.",
   "disclaimer": "All prices are indicative until confirmed in the clinic.",
   "sections": [
     {
@@ -9,32 +9,32 @@
         {
           "label": "Botulinum Toxin",
           "href": "/behandlingar/botulinum-toxin",
-          "price": "fr. 2 990 kr"
+          "price": "from 2,990 SEK"
         },
         {
           "label": "Dermal Fillers",
           "href": "/behandlingar/dermal-fillers",
-          "price": "fr. 4 990 kr"
+          "price": "from 4,990 SEK"
         },
         {
           "label": "Sculptra",
           "href": "/behandlingar/sculptra",
-          "price": "fr. 5 990 kr"
+          "price": "from 5,990 SEK"
         },
         {
           "label": "Skin Boosters",
           "href": "/behandlingar/skin-boosters",
-          "price": "fr. 3 990 kr"
+          "price": "from 3,990 SEK"
         },
         {
           "label": "Plasma Lift",
           "href": "/behandlingar/plasma-lift",
-          "price": "fr. 3 490 kr"
+          "price": "from 3,490 SEK"
         },
         {
           "label": "Vitamin Injections",
           "href": "/behandlingar/vitamin-injections",
-          "price": "fr. 1 290 kr"
+          "price": "from 1,290 SEK"
         }
       ]
     },
@@ -44,47 +44,47 @@
         {
           "label": "HydraFacial",
           "href": "/behandlingar/hydrafacial",
-          "price": "fr. 1 995 kr"
+          "price": "from 1,995 SEK"
         },
         {
           "label": "Chemical Peels",
           "href": "/behandlingar/chemical-peels",
-          "price": "fr. 1 895 kr"
+          "price": "from 1,895 SEK"
         },
         {
           "label": "CO₂ Fractional Laser",
           "href": "/behandlingar/co-fractional-laser",
-          "price": "fr. 4 990 kr"
+          "price": "from 4,990 SEK"
         },
         {
           "label": "Dermapen 4",
           "href": "/behandlingar/dermapen-4",
-          "price": "fr. 2 495 kr"
+          "price": "from 2,495 SEK"
         },
         {
           "label": "PRX-T33",
           "href": "/behandlingar/prx-t33",
-          "price": "fr. 2 990 kr"
+          "price": "from 2,990 SEK"
         },
         {
           "label": "Carboxy Therapy",
           "href": "/behandlingar/carboxy-therapy",
-          "price": "fr. 1 495 kr"
+          "price": "from 1,495 SEK"
         },
         {
           "label": "Carboxy Therapy",
           "href": "/behandlingar/carboxy-therapy-body",
-          "price": "fr. 1 695 kr"
+          "price": "from 1,695 SEK"
         },
         {
           "label": "Subcision",
           "href": "/behandlingar/subcision",
-          "price": "fr. 3 990 kr"
+          "price": "from 3,990 SEK"
         },
         {
           "label": "Skin Lesion Removal",
           "href": "/behandlingar/skin-lesion-removal",
-          "price": "fr. 1 495 kr"
+          "price": "from 1,495 SEK"
         }
       ]
     },
@@ -94,32 +94,32 @@
         {
           "label": "EMS Body Sculpting",
           "href": "/behandlingar/ems-body-sculpting",
-          "price": "fr. 1 495 kr"
+          "price": "from 1,495 SEK"
         },
         {
           "label": "EMTONE",
           "href": "/behandlingar/emtone",
-          "price": "fr. 1 695 kr"
+          "price": "from 1,695 SEK"
         },
         {
           "label": "Exilis Ultra 360",
           "href": "/behandlingar/exilis-ultra-360",
-          "price": "fr. 2 495 kr"
+          "price": "from 2,495 SEK"
         },
         {
           "label": "LPG Alliance",
           "href": "/behandlingar/lpg-alliance",
-          "price": "fr. 1 295 kr"
+          "price": "from 1,295 SEK"
         },
         {
           "label": "Medical Weight Loss",
           "href": "/behandlingar/medical-weight-loss",
-          "price": "fr. 2 990 kr"
+          "price": "from 2,990 SEK"
         },
         {
           "label": "Visbody Body Analysis",
           "href": "/behandlingar/visbody-body-analysis",
-          "price": "fr. 1 490 kr"
+          "price": "from 1,490 SEK"
         }
       ]
     },
@@ -127,29 +127,29 @@
       "title": "Hair",
       "items": [
         {
-          "label": "Laserhårborttagning",
+          "label": "Laser hair removal",
           "href": "/behandlingar/laser-hair-removal",
-          "price": "fr. 995 kr"
+          "price": "from 995 SEK"
         },
         {
           "label": "Hair Analysis",
           "href": "/behandlingar/hair-analysis",
-          "price": "fr. 990 kr"
+          "price": "from 990 SEK"
         },
         {
           "label": "Hair Mesotherapy",
           "href": "/behandlingar/hair-mesotherapy",
-          "price": "fr. 2 490 kr"
+          "price": "from 2,490 SEK"
         },
         {
           "label": "PRP Hair",
           "href": "/behandlingar/prp-hair",
-          "price": "fr. 3 990 kr"
+          "price": "from 3,990 SEK"
         },
         {
           "label": "PRP Skin",
           "href": "/behandlingar/prp-skin",
-          "price": "fr. 3 490 kr"
+          "price": "from 3,490 SEK"
         }
       ]
     },
@@ -159,27 +159,27 @@
         {
           "label": "OBSERV 520X Skin Analysis",
           "href": "/behandlingar/observ-520x-skin-analysis",
-          "price": "fr. 1 290 kr"
+          "price": "from 1,290 SEK"
         },
         {
           "label": "OligoCheck",
           "href": "/behandlingar/oligocheck",
-          "price": "fr. 990 kr"
+          "price": "from 990 SEK"
         },
         {
           "label": "SO/Check",
           "href": "/behandlingar/so-check",
-          "price": "fr. 890 kr"
+          "price": "from 890 SEK"
         },
         {
-          "label": "Health Check & Blood Tests",
+          "label": "Health Check &amp; Blood Tests",
           "href": "/behandlingar/health-check-blood-tests",
-          "price": "fr. 1 990 kr"
+          "price": "from 1,990 SEK"
         },
         {
           "label": "IV Therapy",
           "href": "/behandlingar/iv-therapy",
-          "price": "fr. 1 490 kr"
+          "price": "from 1,490 SEK"
         }
       ]
     },
@@ -189,37 +189,37 @@
         {
           "label": "Buccal fat removal",
           "href": "/plastikkirurgi/buccal-fat-removal",
-          "price": "fr. 45 000 kr"
+          "price": "from 45,000 SEK"
         },
         {
           "label": "Dimple creation",
           "href": "/plastikkirurgi/dimples",
-          "price": "fr. 35 000 kr"
+          "price": "from 35,000 SEK"
         },
         {
           "label": "Brow lift",
           "href": "/plastikkirurgi/eyebrow-lift",
-          "price": "fr. 55 000 kr"
+          "price": "from 55,000 SEK"
         },
         {
           "label": "Eyelid surgery",
           "href": "/plastikkirurgi/eyelid-surgery",
-          "price": "fr. 42 000 kr"
+          "price": "from 42,000 SEK"
         },
         {
           "label": "Hair transplant",
           "href": "/plastikkirurgi/hair-transplant",
-          "price": "fr. 65 000 kr"
+          "price": "from 65,000 SEK"
         },
         {
           "label": "Liposuction",
           "href": "/plastikkirurgi/liposuction",
-          "price": "fr. 75 000 kr"
+          "price": "from 75,000 SEK"
         },
         {
           "label": "Otoplasty (ear correction)",
           "href": "/plastikkirurgi/otoplasty",
-          "price": "fr. 48 000 kr"
+          "price": "from 48,000 SEK"
         }
       ]
     }

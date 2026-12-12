@@ -44,7 +44,8 @@ export function pickAnimationVariant(key: string): (typeof ANIMATION_VARIANTS)[n
   return ANIMATION_VARIANTS[Math.abs(hash) % ANIMATION_VARIANTS.length];
 }
 
-export function dicebearStyle(_gender?: AgentGender | null): string {
+export function dicebearStyle(gender?: AgentGender | null): string {
+  void gender;
   return "clay";
 }
 

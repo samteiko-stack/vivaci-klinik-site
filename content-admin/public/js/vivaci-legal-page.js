@@ -18,7 +18,11 @@
   };
 
   function slugFromPath() {
-    var path = window.location.pathname.replace(/\/$/, "") || "/";
+    var path =
+      window.VivaciLocaleRouting && window.VivaciLocaleRouting.stripLocalePrefix
+        ? window.VivaciLocaleRouting.stripLocalePrefix(window.location.pathname)
+        : window.location.pathname.replace(/^\/en(?=\/|$)/, "");
+    path = path.replace(/\/$/, "") || "/";
     if (SLUG_BY_PATH[path]) return SLUG_BY_PATH[path];
     var m = path.match(/\/legal\/([^/]+?)(?:\.html)?$/);
     return m ? m[1] : null;

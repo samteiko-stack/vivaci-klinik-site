@@ -172,6 +172,22 @@
   right: 0;
   width: 100%;
   z-index: var(--vivaci-z-nav) !important;
+  transition: opacity 200ms ease-out, transform 200ms ease-out;
+}
+
+html.vivaci-nav-enter-pending .div-block-302 {
+  opacity: 0;
+  transform: translateY(-12px);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .div-block-302 {
+    transition: none;
+  }
+  html.vivaci-nav-enter-pending .div-block-302 {
+    transform: none;
+  }
 }
 
 /* Full-width fixed top bar (replaces floating pill + inset margins) */
@@ -580,6 +596,10 @@ html:not(.vivaci-nav-ready) [data-vivaci-nav-actions]:not([data-vivaci-nav-actio
   pointer-events: auto;
 }
 
+html[data-vivaci-locale="en"]:not(.vivaci-nav-content-ready) .navbar14_menu-links {
+  visibility: hidden;
+}
+
 /* Nav search + varukorg cluster */
 .navbar14_container .vivaci-nav-actions-slot {
   display: flex;
@@ -588,6 +608,11 @@ html:not(.vivaci-nav-ready) [data-vivaci-nav-actions]:not([data-vivaci-nav-actio
   margin-left: auto;
   margin-right: 0.75rem;
   flex-shrink: 0;
+}
+
+html:not(.vivaci-nav-ready) .navbar14_container > .vivaci-nav-actions-slot {
+  min-width: 11.5rem;
+  visibility: hidden;
 }
 
 .vivaci-nav-actions,
@@ -951,6 +976,10 @@ html.vivaci-nav-search-open {
   -webkit-backdrop-filter: blur(var(--vivaci-button-backdrop-blur));
   backdrop-filter: blur(var(--vivaci-button-backdrop-blur));
   background-color: var(--vivaci-button-filled-bg);
+}
+
+.button:hover {
+  opacity: 1;
 }
 
 .button.is-link,
@@ -2105,6 +2134,10 @@ a.layout527_card-hit {
 }
 
 @media (max-width: 991px) {
+  html:not(.vivaci-nav-ready) .navbar14_container > .vivaci-nav-actions-slot {
+    min-width: 7.5rem;
+  }
+
   .page-shell .floating-section {
     position: relative;
     top: auto;
@@ -2954,6 +2987,10 @@ nav.breadcrumb-group {
  * Add --pad-top / --pad-bottom when a neighbor lacks .padding-section-large or a different
  * section background (e.g. bg-light) would make the image flush on the seam.
  */
+#vivaci-home-problems + #vivaci-treatment-finder .padding-section-large {
+  padding-top: 0;
+}
+
 header.is-section.is-vivaci-header36--pad-top {
   padding-top: var(--vivaci-section-pad-y);
 }

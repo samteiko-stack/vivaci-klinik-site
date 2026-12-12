@@ -7,6 +7,9 @@
     "searchEmpty": "No results.",
     "close": "Close",
     "cart": "Cart",
+    "more": "More",
+    "products": "Products",
+    "education": "Education",
     "popularTreatments": "Popular treatments"
   },
   "cart": {
@@ -18,7 +21,7 @@
     "continueShopping": "Continue shopping",
     "decrease": "Decrease quantity",
     "increase": "Increase quantity",
-    "remove": "Ta bort",
+    "remove": "Delete",
     "payments": "Payment options"
   },
   "footer": {
@@ -26,8 +29,43 @@
   },
   "finder": {
     "searchPlaceholder": "Search treatments",
-    "emptySearch": "Inga behandlingar matchar din sökning.",
-    "emptyCategory": "Inga behandlingar i den här kategorin."
+    "emptySearch": "No treatments match your search.",
+    "emptyCategory": "There are no treatments in this category.",
+    "readMore": "Read more",
+    "registerInterest": "Register your interest",
+    "guidance": "Need guidance?",
+    "bookConsultation": "Book a consultation"
+  },
+  "treatmentPage": {
+    "benefits": "Advantages",
+    "trustHeading": "That is why patients choose Vivaci",
+    "trustIntro": "We combine medical expertise, advanced technology and personalised care.",
+    "trust": [
+      {
+        "title": "An IVO-registered clinic",
+        "body": "The highest standards in patient safety and quality."
+      },
+      {
+        "title": "Qualified specialists",
+        "body": "Experienced doctors and practitioners in the field of aesthetic medicine."
+      },
+      {
+        "title": "Personalised treatment plans",
+        "body": "Each plan is tailored to your unique needs."
+      },
+      {
+        "title": "Advanced medical technology",
+        "body": "State-of-the-art equipment and evidence-based methods."
+      },
+      {
+        "title": "Premium products",
+        "body": "We work exclusively with reliable, medical brands."
+      },
+      {
+        "title": "Natural results",
+        "body": "Subtle enhancements that bring out your natural beauty."
+      }
+    ]
   },
   "page404": {
     "title": "Page not found",

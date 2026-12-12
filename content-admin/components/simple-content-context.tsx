@@ -55,6 +55,7 @@ export function SimpleContentProvider({ children }: { children: ReactNode }) {
 
   const [doc, setDoc] = useState<Record<string, unknown> | null>(null);
   const [saved, setSaved] = useState<Record<string, unknown> | null>(null);
+  const [revision, setRevision] = useState("");
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
 
@@ -65,30 +66,43 @@ export function SimpleContentProvider({ children }: { children: ReactNode }) {
     if (!kind || !apiBase || !slug) {
       setDoc(null);
       setSaved(null);
+      setRevision("");
       setLoading(false);
       return;
     }
-    let cancelled = false;
+    const controller = new AbortController();
     setLoading(true);
-    fetch(`${apiBase}/${encodeURIComponent(slug)}`, { credentials: "same-origin" })
-      .then((res) => {
+    fetch(`${apiBase}/${encodeURIComponent(slug)}`, {
+      credentials: "same-origin",
+      signal: controller.signal,
+    })
+      .then(async (res) => {
         if (!res.ok) throw new Error(String(res.status));
-        return res.json();
+        return {
+          payload: (await res.json()) as {
+            slug: string;
+            data: Record<string, unknown>;
+          },
+          revision: res.headers.get("etag") ?? "",
+        };
       })
-      .then((payload: { slug: string; data: Record<string, unknown> }) => {
-        if (cancelled) return;
+      .then(({ payload, revision: loadedRevision }) => {
+        if (controller.signal.aborted) return;
         const data = payload.data;
+        setRevision(loadedRevision);
         setDoc(data);
         setSaved(structuredClone(data));
       })
-      .catch(() => {
-        if (!cancelled) toast.error("Kunde inte ladda sidan.");
+      .catch((error) => {
+        if (!controller.signal.aborted) {
+          toast.error(error instanceof Error ? error.message : "Kunde inte ladda sidan.");
+        }
       })
       .finally(() => {
-        if (!cancelled) setLoading(false);
+        if (!controller.signal.aborted) setLoading(false);
       });
     return () => {
-      cancelled = true;
+      controller.abort();
     };
   }, [apiBase, kind, slug]);
 
@@ -130,18 +144,23 @@ export function SimpleContentProvider({ children }: { children: ReactNode }) {
       const res = await fetch(`${apiBase}/${encodeURIComponent(slug)}`, {
         method: "PUT",
         credentials: "same-origin",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          ...(revision ? { "If-Match": revision } : {}),
+        },
         body: JSON.stringify(doc),
       });
+      if (res.status === 409) throw new Error("Sidan ändrades i en annan flik. Ladda om sidan.");
       if (!res.ok) throw new Error(String(res.status));
+      setRevision(res.headers.get("etag") ?? revision);
       setSaved(structuredClone(doc));
       toast.success("Sparat.");
-    } catch {
-      toast.error("Kunde inte spara.");
+    } catch (error) {
+      toast.error(error instanceof Error ? error.message : "Kunde inte spara.");
     } finally {
       setSaving(false);
     }
-  }, [apiBase, doc, slug]);
+  }, [apiBase, doc, revision, slug]);
 
   const value = useMemo<SimpleContentContextValue>(
     () => ({

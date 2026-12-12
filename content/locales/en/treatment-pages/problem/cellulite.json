@@ -9,7 +9,7 @@
     "hero": {
       "enabled": true,
       "title": "Cellulite",
-      "intro": "Här förklarar vi vad cellulite är, varför det uppstår och hur vi kan hjälpa till att förbättra hudens utseende. Du får också veta mer om olika typer av cellulite, bidragande faktorer och tillgängliga behandlingsalternativ för slätare, fastare hud.",
+      "intro": "Here, we explain what cellulite is, why it occurs and how we can help improve the appearance of the skin. You’ll also find out more about the different types of cellulite, contributing factors and the treatment options available for smoother, firmer skin.",
       "primaryCta": {
         "label": "Free Consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -21,27 +21,27 @@
     },
     "facts": {
       "enabled": true,
-      "title": "Snabba fakta",
-      "summary": "Det första steget är att boka en kostnadsfri konsultation hos oss.",
+      "title": "Quick facts",
+      "summary": "The first step is to book a free consultation with us.",
       "items": [
         {
-          "label": "Typ",
+          "label": "Type",
           "value": "Skin concerns",
           "icon": "layout-grid"
         },
         {
-          "label": "Konsultation",
-          "value": "Kostnadsfri",
+          "label": "Consultation",
+          "value": "Free of charge",
           "icon": "calendar-check"
         },
         {
           "label": "Treatment time",
-          "value": "Varierar",
+          "value": "Varies",
           "icon": "timer"
         },
         {
-          "label": "Pris",
-          "value": "Vid konsultation",
+          "label": "Price",
+          "value": "During a consultation",
           "icon": "wallet"
         }
       ]
@@ -49,30 +49,30 @@
     "overview": {
       "enabled": true,
       "tagline": "Skin concerns",
-      "heading": "Fakta om Cellulite",
+      "heading": "Facts about Cellulite",
       "blocks": [
         {
           "id": "whatIsIt",
-          "heading": "Vad är det?",
-          "body": "Cellulite är ett mycket vanligt hudproblem som får huden att se ojämn eller gropig ut. Det drabbar oftast lår, rumpa, höfter och mage, men kan förekomma på andra kroppsdelar.\n\nDet uppstår när fett under huden trycker mot bindväven och skapar det karakteristiska \"apelsinhud\"-utseendet. Cellulite är helt normalt och påverkar personer i alla kroppsformer, även de som tränar regelbundet och har normal vikt.\n\nÄven om cellulite inte är ett medicinskt tillstånd väljer många att behandla det av estetiska skäl för att förbättra hudens utseende och struktur.",
+          "heading": "What’s that?",
+          "body": "Cellulite is a very common skin condition that makes the skin look uneven or dimpled. It most commonly affects the thighs, bottom, hips and stomach, but can occur on other parts of the body.\n\nIt occurs when fat beneath the skin presses against the connective tissue, creating the characteristic ‘orange peel’ appearance. Cellulite is completely normal and affects people of all body shapes, even those who exercise regularly and are of a healthy weight.\n\nAlthough cellulite is not a medical condition, many people choose to treat it for aesthetic reasons to improve the appearance and texture of their skin.",
           "enabled": true
         },
         {
           "id": "symptoms",
-          "heading": "Tecken & symtom",
-          "body": "Du kan ha cellulite om du märker: gropig eller ojämn hudstruktur, apelsinhud, små fördjupningar i huden, mindre slät hud på vissa områden, förändringar på lår, rumpa, höfter eller mage.",
+          "heading": "Signs and symptoms",
+          "body": "You may have cellulite if you notice: a dimpled or uneven skin texture, orange-peel skin, small indentations in the skin, skin that is less smooth in certain areas, or changes to your thighs, bottom, hips or tummy.",
           "enabled": true
         },
         {
           "id": "causes",
-          "heading": "Orsaker",
-          "body": "Cellulite utvecklas till följd av flera faktorer snarare än en enda orsak.\n\nGenetik: dina gener påverkar hudtjocklek, bindvävsstruktur och fettfördelning.\n\nHormoner: hormonella förändringar, särskilt östrogen, kan påverka fettlagring och cirkulation.\n\nÅldrande: minskad kollagen och elastin gör huden tunnare och cellulite mer synlig.\n\nBindväv: strukturen och styrkan i bindväven under huden spelar stor roll.\n\nLivsstil: aktivitet, kroppssammansättning och cirkulation kan påverka, men är sällan den enda orsaken.",
+          "heading": "Causes",
+          "body": "Cellulite develops as a result of several factors rather than a single cause.\n\nGenetics: your genes influence skin thickness, connective tissue structure and fat distribution.\n\nHormones: hormonal changes, particularly oestrogen, can affect fat storage and circulation.\n\nAgeing: a reduction in collagen and elastin makes the skin thinner and cellulite more visible.\n\nConnective tissue: the structure and strength of the connective tissue beneath the skin play a major role.\n\nLifestyle: activity levels, body composition and circulation can all have an impact, but are rarely the sole cause.",
           "enabled": true
         },
         {
           "id": "assessment",
-          "heading": "Hur vi bedömer det",
-          "body": "Varje behandling börjar med en professionell konsultation.\n\nVi bedömer: cellulitens grad, hudkvalitet och elasticitet, kroppssammansättning, områden du vill förbättra, tidigare behandlingar och dina mål.\n\nVid behov kan vi rekommendera kroppssammansättningsanalys eller klinisk fotografering för att följa dina resultat.",
+          "heading": "Our assessment",
+          "body": "Every treatment begins with a professional consultation.\n\nWe assess: the severity of cellulite, skin quality and elasticity, body composition, the areas you wish to improve, previous treatments and your goals.\n\nIf necessary, we can recommend a body composition analysis or clinical photography to monitor your results.",
           "enabled": true
         }
       ]
@@ -102,52 +102,52 @@
     },
     "faq": {
       "enabled": true,
-      "intro": "Här hittar du svar på vanliga frågor om Cellulite. Boka gärna en kostnadsfri konsultation om du vill gå igenom dina förutsättningar.",
+      "intro": "Here you’ll find answers to frequently asked questions about cellulite. Please feel free to book a free consultation if you’d like to discuss your individual circumstances.",
       "methodCta": {
         "label": "Learn about our method",
         "href": "#vivaci-method"
       },
       "items": [
         {
-          "question": "Kan cellulite tas bort helt?",
-          "answer": "Cellulite kan inte alltid elimineras helt, men moderna behandlingar kan förbättra utseendet avsevärt."
+          "question": "Can cellulite be completely removed?",
+          "answer": "Cellulite cannot always be completely eliminated, but modern treatments can significantly improve its appearance."
         },
         {
-          "question": "Hur många behandlingar behöver jag?",
+          "question": "How many sessions will I need?",
           "answer": "The number of sessions depends on the degree of cellulitis and the treatment plan recommended at the consultation."
         },
         {
-          "question": "Vilken behandling är mest effektiv?",
-          "answer": "Den bästa behandlingen varierar. I många fall ger kombinationer av behandlingar mest märkbara resultat."
+          "question": "Which treatment is most effective?",
+          "answer": "The best treatment varies. In many cases, a combination of treatments produces the most noticeable results."
         },
         {
-          "question": "Finns det någon återhämtningstid?",
-          "answer": "De flesta cellulitebehandlingar har minimal downtime, men det varierar beroende på vald metod."
+          "question": "Is there a recovery period?",
+          "answer": "Most cellulite treatments involve minimal downtime, but this varies depending on the method chosen."
         },
         {
-          "question": "Kan cellulite komma tillbaka?",
-          "answer": "Cellulite kan bli mer synlig över tid på grund av åldrande och hormonella förändringar. Underhållsbehandlingar kan hjälpa."
+          "question": "Can cellulite come back?",
+          "answer": "Cellulite can become more visible over time due to ageing and hormonal changes. Maintenance treatments can help."
         }
       ]
     },
     "related": {
       "enabled": true,
-      "heading": "Relaterade behandlingar",
+      "heading": "Related treatments",
       "items": [
         {
-          "title": "kropp LPG Alliance LPG Alliance är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certi",
+          "title": "Body LPG Alliance LPG Alliance is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified",
           "href": "/behandlingar/lpg-alliance"
         },
         {
-          "title": "kropp EMTONE EMTONE är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade expe",
+          "title": "Body EMTONE EMTONE is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified experts",
           "href": "/behandlingar/emtone"
         },
         {
-          "title": "kropp Carboxy Therapy Carboxy Therapy är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av",
+          "title": "Body Carboxy Therapy Carboxy Therapy is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by",
           "href": "/behandlingar/carboxy-therapy-body"
         },
         {
-          "title": "kropp Subcision Subcision är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierad",
+          "title": "Body Subcision Subcision is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by a certified",
           "href": "/behandlingar/subcision"
         }
       ]
@@ -163,7 +163,7 @@
     },
     "quizCta": {
       "enabled": true,
-      "heading": "Osäker på vilken behandling som passar dig?",
+      "heading": "Not sure which treatment is right for you?",
       "intro": "Book a free consultation with one of our experienced therapists. We listen to your goals, assess your prerequisites and develop a plan that is tailored to you — without any compulsion to buy.",
       "primaryCta": {
         "enabled": false
@@ -176,7 +176,7 @@
     "bottomCta": {
       "enabled": true,
       "heading": "Book your free consultation",
-      "intro": "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna.",
+      "intro": "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna.",
       "primaryCta": {
         "label": "Contact us",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -184,37 +184,37 @@
     },
     "beforeAfterGallery": {
       "enabled": true,
-      "heading": "Före & Efter",
-      "intro": "Se resultat från våra behandlingar.",
-      "disclaimer": "Varje resultat är unikt och baserat på individuella förutsättningar.",
+      "heading": "Before & After",
+      "intro": "See the results of our treatments.",
+      "disclaimer": "Every result is unique and based on individual circumstances.",
       "items": [
         {
-          "title": "Exempel 1",
+          "title": "Example 1",
           "beforeImage": "/images/photoshoot/frame-01.jpg",
           "afterImage": "/images/photoshoot/frame-02.jpg"
         },
         {
-          "title": "Exempel 2",
+          "title": "Example 2",
           "beforeImage": "/images/photoshoot/frame-02.jpg",
           "afterImage": "/images/photoshoot/frame-03.jpg"
         },
         {
-          "title": "Exempel 3",
+          "title": "Example 3",
           "beforeImage": "/images/photoshoot/frame-03.jpg",
           "afterImage": "/images/photoshoot/frame-04.jpg"
         },
         {
-          "title": "Exempel 4",
+          "title": "Example 4",
           "beforeImage": "/images/photoshoot/frame-04.jpg",
           "afterImage": "/images/photoshoot/frame-05.jpg"
         },
         {
-          "title": "Exempel 5",
+          "title": "Example 5",
           "beforeImage": "/images/photoshoot/frame-05.jpg",
           "afterImage": "/images/photoshoot/frame-06.jpg"
         },
         {
-          "title": "Exempel 6",
+          "title": "Example 6",
           "beforeImage": "/images/photoshoot/frame-06.jpg",
           "afterImage": "/images/photoshoot/frame-01.jpg"
         }

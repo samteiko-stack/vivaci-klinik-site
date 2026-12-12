@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "category": "plastikkirurgi",
+  "category": "cosmetic surgery",
   "slug": "buccal-fat-removal",
   "path": "/plastikkirurgi/buccal-fat-removal",
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/buccal-fat-removal",
@@ -21,58 +21,58 @@
     },
     "facts": {
       "enabled": true,
-      "title": "Snabba fakta",
-      "summary": "Det första steget är att boka en kostnadsfri konsultation hos oss.",
+      "title": "Quick facts",
+      "summary": "The first step is to book a free consultation with us.",
       "items": [
         {
           "label": "Treatment time",
-          "value": "30–45 min",
+          "value": "30–45 mins",
           "icon": "timer"
         },
         {
-          "label": "Återhämtning",
+          "label": "Recovery",
           "value": "1 to 7",
           "icon": "heart-pulse"
         },
         {
-          "label": "Smärtnivå",
-          "value": "Lokal bedövning",
+          "label": "Pain level",
+          "value": "Local anaesthetic",
           "icon": "bandage"
         },
         {
-          "label": "Pris",
-          "value": "fr. 45 000 kr",
+          "label": "Price",
+          "value": "from 45,000 SEK",
           "icon": "wallet"
         }
       ]
     },
     "overview": {
       "enabled": true,
-      "tagline": "Om behandlingen",
+      "tagline": "About the treatment",
       "heading": "Buccal fat removal",
       "blocks": [
         {
           "id": "whatIsIt",
-          "heading": "Om behandlingen",
+          "heading": "About the treatment",
           "body": "Abdominal fat removal means that the fat pads on the inside of the cheeks (buccal fat pads) are removed via a small incision in the oral cavity.\n\nThe goal is to create a more defined cheek contour and a slimmer facial expression without affecting the skin's surface from the outside.\n\nThe procedure is often performed under local anesthesia and usually takes about 30–45 minutes.",
           "enabled": true
         },
         {
           "id": "symptoms",
-          "heading": "Tecken & symtom",
+          "heading": "Signs and symptoms",
           "body": "",
           "enabled": false
         },
         {
           "id": "causes",
-          "heading": "Orsaker",
+          "heading": "Causes",
           "body": "1. Local anesthesia of the treatment area\n\n2. Small incision on the inside of the cheek (in the oral cavity)\n\n3. Careful removal of buccal fat pad\n\n4. Checking symmetry and closing with suture\n\n5. Aftercare instructions and follow-up plan",
           "enabled": true
         },
         {
           "id": "assessment",
-          "heading": "Hur vi bedömer det",
-          "body": "Konsultationen börjar med en noggrann bedömning av ditt ansikte, kindvolym och hudkvalitet.\n\nVi går igenom dina mål, medicinsk historik, tidigare ingrepp och eventuella mediciner.\n\nDu får tydlig information om förväntade resultat, risker, återhämtning och kostnad innan du fattar beslut.",
+          "heading": "Our assessment",
+          "body": "The consultation begins with a thorough assessment of your face, cheek volume and skin quality.\n\nWe will discuss your goals, medical history, previous procedures and any medication you are taking.\n\nYou will be given clear information about expected results, risks, recovery and cost before you make a decision.",
           "enabled": true
         }
       ]
@@ -86,28 +86,28 @@
       "enabled": true,
       "items": [
         {
-          "title": "Medicinsk expertis",
+          "title": "Medical expertise",
           "body": "The treatment is performed by licensed personnel with experience in aesthetic medicine."
         },
         {
-          "title": "Skräddarsydd plan",
-          "body": "Vi anpassar Bukfettborttagning efter dina mål och förutsättningar — med tydliga förväntningar från start."
+          "title": "A bespoke plan",
+          "body": "We tailor our abdominal fat removal treatment to your goals and circumstances — with clear expectations from the outset."
         },
         {
-          "title": "Trygg klinikmiljö",
-          "body": "Du möter oss i en lugn, exklusiv miljö i Solna där vi går igenom varje steg innan behandling."
+          "title": "A safe clinical environment",
+          "body": "You’ll meet us in a peaceful, exclusive setting in Solna, where we’ll go through every step with you before your treatment."
         }
       ]
     },
     "howItWorks": {
       "enabled": true,
-      "heading": "Så fungerar det",
+      "heading": "How it works",
       "body": "1. Local anesthesia of the treatment area\n\n2. Small incision on the inside of the cheek (in the oral cavity)\n\n3. Careful removal of buccal fat pad\n\n4. Checking symmetry and closing with suture\n\n5. Aftercare instructions and follow-up plan",
       "steps": []
     },
     "resultsTimeline": {
       "enabled": false,
-      "heading": "Resultat över tid",
+      "heading": "Results over time",
       "items": []
     },
     "treatmentAreas": {
@@ -116,52 +116,52 @@
     },
     "faq": {
       "enabled": true,
-      "intro": "Här hittar du svar på vanliga frågor om Bukfettborttagning. Boka gärna en kostnadsfri konsultation om du vill gå igenom dina förutsättningar.",
+      "intro": "Here you will find answers to frequently asked questions about tummy tuck surgery. Please feel free to book a free consultation if you would like to discuss your options.",
       "methodCta": {
         "label": "Book a free consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
       },
       "items": [
         {
-          "question": "Vad är bukfettborttagning?",
-          "answer": "Det är ett kirurgiskt ingrepp där fettkuddarna på insidan av kinderna avlägsnas för att skapa en slankare, mer konturerad ansiktsform."
+          "question": "What is abdominal fat removal?",
+          "answer": "It is a surgical procedure in which the fat pads on the inside of the cheeks are removed to create a slimmer, more contoured facial shape."
         },
         {
-          "question": "Är resultatet permanent?",
-          "answer": "Den borttagna fettvävnaden kommer inte tillbaka. Viktförändringar och naturligt åldrande kan dock påverka ansiktets utseende över tid."
+          "question": "Are the results permanent?",
+          "answer": "The removed fat tissue will not return. However, changes in weight and natural ageing can affect the appearance of the face over time."
         },
         {
-          "question": "Syns det ärr efter ingreppet?",
-          "answer": "Incisionen görs på insidan av munnen, så inga synliga ärr syns utvändigt på ansiktet."
+          "question": "Will there be any scars after the procedure?",
+          "answer": "The incision is made inside the mouth, so there are no visible scars on the outside of the face."
         },
         {
-          "question": "Hur lång är återhämtningen?",
-          "answer": "De flesta kan återgå till vardagen inom några dagar. Svullnad kan kvarstå i 1–2 veckor, och slutresultatet utvecklas gradvis över flera veckor."
+          "question": "How long does recovery take?",
+          "answer": "Most people can return to their normal routine within a few days. Swelling may persist for 1–2 weeks, and the final result develops gradually over several weeks."
         },
         {
-          "question": "Kan bukfettborttagning kombineras med andra ingrepp?",
-          "answer": "Ja, det kan ofta kombineras med till exempel fettsugning eller ansiktskonturering. Vi planerar detta individuellt vid konsultation."
+          "question": "Can abdominal fat removal be combined with other procedures?",
+          "answer": "Yes, it can often be combined with, for example, liposuction or facial contouring. We plan this on an individual basis during the consultation."
         }
       ]
     },
     "related": {
       "enabled": false,
-      "heading": "Relaterat",
+      "heading": "Related",
       "items": []
     },
     "beforeAfterCare": {
       "enabled": true,
-      "introBefore": "Sluta röka minst 4 veckor före ingreppet (rökning försämrar läkning).",
+      "introBefore": "Stop smoking at least 4 weeks before the procedure (smoking impairs healing).",
       "before": [
-        "Informera oss om alla mediciner och kosttillskott — vissa kan behöva pausas.",
-        "Ät lätt före besöket om du får lokal bedövning, och planera för transport hem efteråt."
+        "Please let us know about any medicines and dietary supplements you are taking — you may need to stop taking some of them.",
+        "Eat a light meal before your appointment if you are having a local anaesthetic, and make arrangements for transport home afterwards."
       ],
-      "introAfter": "Följ munhygieninstruktioner noggrant och använd eventuellt munskölj enligt anvisning.",
+      "introAfter": "Follow oral hygiene instructions carefully and, if necessary, use mouthwash as directed.",
       "after": [
-        "Ät mjukt kost de första dagarna och undvik intensivt tuggande.",
-        "Ta ordinerade läkemedel vid behov och kom till planerade kontroller.",
-        "Kontakta kliniken vid kraftig smärta, feber eller tecken på infektion.",
-        "Omdömen"
+        "Eat soft foods for the first few days and avoid chewing too vigorously.",
+        "Take your prescribed medicines as and when required and attend your scheduled check-ups.",
+        "Please contact the clinic if you experience severe pain, a fever or signs of infection.",
+        "Reviews"
       ]
     },
     "method": {
@@ -175,7 +175,7 @@
     },
     "quizCta": {
       "enabled": true,
-      "heading": "Osäker på vilken behandling som passar dig?",
+      "heading": "Not sure which treatment is right for you?",
       "intro": "Book a free consultation with one of our experienced therapists. We listen to your goals, assess your prerequisites and develop a plan that is tailored to you — without any compulsion to buy.",
       "primaryCta": {
         "enabled": false
@@ -188,7 +188,7 @@
     "bottomCta": {
       "enabled": true,
       "heading": "Book your free consultation",
-      "intro": "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna.",
+      "intro": "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna.",
       "primaryCta": {
         "label": "Contact us",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -196,9 +196,9 @@
     },
     "beforeAfterGallery": {
       "enabled": false,
-      "heading": "Före & Efter",
-      "intro": "Se resultat från våra behandlingar.",
-      "disclaimer": "Varje resultat är unikt och baserat på individuella förutsättningar.",
+      "heading": "Before & After",
+      "intro": "See the results of our treatments.",
+      "disclaimer": "Every result is unique and based on individual circumstances.",
       "items": []
     }
   }

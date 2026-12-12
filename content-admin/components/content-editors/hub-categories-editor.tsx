@@ -1,11 +1,13 @@
 "use client";
 
+import { Plus, Trash2 } from "lucide-react";
 import {
   CardListEditor,
   FieldGroup,
   SectionFormBody,
   SubsectionCard,
 } from "@/components/treatment-pages/editor-fields";
+import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
 type HubCategory = {
@@ -48,15 +50,17 @@ export function HubCategoriesEditor({
           key={catIdx}
           title={`Kategori ${catIdx + 1}`}
           action={
-            <button
+            <Button
               type="button"
-              className="text-xs text-muted-foreground hover:text-foreground"
+              variant="ghost"
+              size="sm"
               onClick={() =>
                 updateCategories(categories.filter((_, i) => i !== catIdx))
               }
             >
-              Ta bort kategori
-            </button>
+              <Trash2 data-icon="inline-start" aria-hidden />
+              Ta bort
+            </Button>
           }
         >
           <FieldGroup label="Rubrik">
@@ -85,9 +89,11 @@ export function HubCategoriesEditor({
           />
         </SubsectionCard>
       ))}
-      <button
+      <Button
         type="button"
-        className="w-fit rounded-md border px-3 py-1.5 text-sm hover:bg-muted"
+        variant="outline"
+        size="sm"
+        className="w-fit"
         onClick={() =>
           updateCategories([
             ...categories,
@@ -95,8 +101,9 @@ export function HubCategoriesEditor({
           ])
         }
       >
-        + Lägg till kategori
-      </button>
+        <Plus data-icon="inline-start" aria-hidden />
+        Lägg till kategori
+      </Button>
     </SectionFormBody>
   );
 }

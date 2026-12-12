@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "category": "behandlingar",
+  "category": "treatments",
   "slug": "botulinum-toxin",
   "path": "/behandlingar/botulinum-toxin",
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/behandlingar/botulinum-toxin",
@@ -21,58 +21,58 @@
     },
     "facts": {
       "enabled": true,
-      "title": "Snabba fakta",
-      "summary": "Det första steget är att boka en kostnadsfri konsultation hos oss.",
+      "title": "Quick facts",
+      "summary": "The first step is to book a free consultation with us.",
       "items": [
         {
           "label": "Treatment time",
-          "value": "15–30 min",
+          "value": "15–30 mins",
           "icon": "timer"
         },
         {
-          "label": "Återhämtning",
-          "value": "Ingen",
+          "label": "Recovery",
+          "value": "None",
           "icon": "heart-pulse"
         },
         {
-          "label": "Smärtnivå",
-          "value": "Låg",
+          "label": "Pain level",
+          "value": "Low",
           "icon": "bandage"
         },
         {
-          "label": "Pris",
-          "value": "fr. 2 990 kr",
+          "label": "Price",
+          "value": "from 2,990 SEK",
           "icon": "wallet"
         }
       ]
     },
     "overview": {
       "enabled": true,
-      "tagline": "Om behandlingen",
+      "tagline": "About the treatment",
       "heading": "Botulinum Toxin",
       "blocks": [
         {
           "id": "whatIsIt",
-          "heading": "Om behandlingen",
-          "body": "Botulinumtoxin — ofta kallat Botox — är en av världens mest beprövade estetiska injektionsbehandlingar. Behandlingen mjukar upp mimiska rynkor genom att tillfälligt minska aktiviteten i utvalda ansiktsmuskler, vilket ger ett utvilat och naturligt uttryck.\n\nNär vi ler, kisar eller rynkar pannan drar små muskler i ansiktet ihop huden. Med tiden skapar dessa upprepade rörelser bestående linjer — så kallade dynamiska rynkor. Botulinumtoxin verkar direkt på orsaken: muskeln själv.\n\nPå Vivaci Klinik utgår varje behandling från din ansiktsanatomi och mimik. Vi arbetar med låga, exakta doser och bygger hellre upp resultatet gradvis än överbehandlar. Målet är aldrig ett \"fruset\" ansikte — utan du, fast mer utvilad.\n\nBehandlingen utförs av legitimerad och erfaren personal i en lugn, medicinsk miljö i Solna Centrum. Före varje behandling gör vi en individuell bedömning och går igenom dina mål, din medicinska historik och vad du realistiskt kan förvänta dig.",
+          "heading": "About the treatment",
+          "body": "Botulinum toxin — often referred to as Botox — is one of the world’s most tried and tested aesthetic injection treatments. The treatment smooths out expression lines by temporarily reducing the activity of selected facial muscles, resulting in a rested and natural appearance.\n\nWhen we smile, squint or frown, small muscles in the face pull the skin together. Over time, these repeated movements create permanent lines — known as dynamic wrinkles. Botulinum toxin acts directly on the cause: the muscle itself.\n\nAt Vivaci Klinik, every treatment is tailored to your facial anatomy and facial expressions. We use low, precise doses and prefer to build up the results gradually rather than over-treat. The aim is never a ‘frozen’ face — just you, but looking more rested.\n\nThe treatment is carried out by qualified and experienced staff in a calm, medical setting in Solna Centrum. Before each treatment, we carry out an individual assessment and discuss your goals, your medical history and what you can realistically expect.",
           "enabled": true
         },
         {
           "id": "symptoms",
-          "heading": "Passar bra för dig som",
+          "heading": "Ideal for those who",
           "body": "The treatment often suits you as:\n\n• Wants to soften mimic wrinkles on the forehead, glabella or around the eyes\n• Seeking a natural, rested result — not a \"frozen\" expression\n• Want to prevent dynamic lines from getting deeper over time\n• Prefer a quick treatment with no recovery time",
           "enabled": true
         },
         {
           "id": "causes",
-          "heading": "Orsaker",
-          "body": "Botulinumtoxin blockerar tillfälligt nervsignalerna till den behandlade muskeln. När muskeln slappnar av slätas huden ovanför ut — och de linjer som mimiken skapat blir mjukare eller försvinner.\n\nEffekten utvecklas gradvis: de första förändringarna märks efter 3–7 dagar och full effekt nås efter cirka två veckor. Därefter håller resultatet vanligtvis i 3–6 månader innan muskelaktiviteten gradvis återkommer.\n\nEftersom effekten är tillfällig och reversibel kan behandlingen anpassas över tid — dos och områden justeras utifrån hur du svarar och vad du vill uppnå.",
+          "heading": "Causes",
+          "body": "Botulinum toxin temporarily blocks nerve signals to the treated muscle. As the muscle relaxes, the skin above it smooths out — and the lines caused by facial expressions become softer or disappear.\n\nThe effect develops gradually: the first changes are noticeable after 3–7 days, and the full effect is achieved after around two weeks. The results then usually last for 3–6 months before muscle activity gradually returns.\n\nAs the effect is temporary and reversible, the treatment can be tailored over time — the dose and treatment areas are adjusted based on how you respond and what you wish to achieve.",
           "enabled": true
         },
         {
           "id": "assessment",
-          "heading": "Hur vi bedömer det",
-          "body": "Vi går igenom din mimik, dina mål och din medicinska historik. Du får en ärlig bedömning av vad behandlingen kan — och inte kan — åstadkomma.\n\nGraviditet eller amning — vi rekommenderar att vänta\n\nNeuromuskulära sjukdomar eller vissa mediciner\n\nPågående hudinfektion i behandlingsområdet\n\nTidigare reaktioner på botulinumtoxin",
+          "heading": "Our assessment",
+          "body": "We’ll go through your facial expressions, your goals and your medical history. You’ll receive an honest assessment of what the treatment can — and cannot — achieve.\n\nPregnancy or breastfeeding — we recommend waiting\n\nNeuromuscular disorders or certain medications\n\nAn active skin infection in the treatment area\n\nPrevious reactions to botulinum toxin",
           "enabled": true
         }
       ]
@@ -80,89 +80,89 @@
     "suitability": {
       "enabled": true,
       "goodFor": [
-        "Vill mjuka upp mimiska rynkor i panna, glabella eller runt ögonen",
-        "Söker ett naturligt, utvilat resultat — inte ett \"fruset\" uttryck",
-        "Vill förebygga att dynamiska linjer blir djupare med tiden",
-        "Föredrar en snabb behandling utan återhämtningstid"
+        "Want to reduce expression lines on the forehead, between the eyebrows or around the eyes?",
+        "Looking for a natural, well-rested look — not a ‘frozen’ expression",
+        "To prevent dynamic lines from becoming deeper over time",
+        "Prefer a quick treatment with no recovery time"
       ],
       "needsAssessment": [
-        "Graviditet eller amning — vi rekommenderar att vänta",
-        "Neuromuskulära sjukdomar eller vissa mediciner",
-        "Pågående hudinfektion i behandlingsområdet",
-        "Tidigare reaktioner på botulinumtoxin"
+        "Pregnancy or breastfeeding — we recommend waiting",
+        "Neuromuscular disorders or certain medicines",
+        "Active skin infection in the treatment area",
+        "Previous reactions to botulinum toxin"
       ]
     },
     "benefits": {
       "enabled": true,
       "items": [
         {
-          "title": "Naturligt resultat",
-          "body": "Individuell dosering som bevarar din mimik. Du ser utvilad ut — inte behandlad."
+          "title": "Natural result",
+          "body": "A personalised treatment that preserves your facial expressions. You look well-rested — not as though you’ve had a treatment."
         },
         {
-          "title": "Snabb behandling",
-          "body": "Själva injektionerna tar 15–30 minuter. De flesta återgår till vardagen direkt efteråt."
+          "title": "Prompt treatment",
+          "body": "The injections themselves take 15–30 minutes. Most people get back to their normal routine straight afterwards."
         },
         {
-          "title": "Ingen återhämtningstid",
-          "body": "Inga sjukdagar och ingen synlig läkningstid. Eventuell lätt rodnad lägger sig oftast inom någon timme."
+          "title": "No recovery time",
+          "body": "No sick days and no visible recovery time. Any slight redness usually subsides within an hour or so."
         },
         {
-          "title": "Förebyggande effekt",
-          "body": "Regelbunden behandling kan bromsa utvecklingen av djupare, permanenta linjer över tid."
+          "title": "Preventative effect",
+          "body": "Regular treatment can slow down the development of deeper, permanent lines over time."
         },
         {
-          "title": "Väldokumenterad säkerhet",
+          "title": "Well-documented security",
           "body": "Botulinum toxin has been used medically for decades and is one of the world's most studied aesthetic treatments."
         },
         {
-          "title": "Reversibel effekt",
-          "body": "Effekten avtar gradvis och naturligt. Du bestämmer själv om du vill upprepa behandlingen."
+          "title": "Reversible effect",
+          "body": "The effect wears off gradually and naturally. It is up to you to decide whether you wish to repeat the treatment."
         }
       ]
     },
     "howItWorks": {
       "enabled": true,
-      "heading": "Så fungerar det",
-      "body": "Botulinumtoxin blockerar tillfälligt nervsignalerna till den behandlade muskeln. När muskeln slappnar av slätas huden ovanför ut — och de linjer som mimiken skapat blir mjukare eller försvinner.\n\nEffekten utvecklas gradvis: de första förändringarna märks efter 3–7 dagar och full effekt nås efter cirka två veckor. Därefter håller resultatet vanligtvis i 3–6 månader innan muskelaktiviteten gradvis återkommer.\n\nEftersom effekten är tillfällig och reversibel kan behandlingen anpassas över tid — dos och områden justeras utifrån hur du svarar och vad du vill uppnå.",
+      "heading": "How it works",
+      "body": "Botulinum toxin temporarily blocks nerve signals to the treated muscle. As the muscle relaxes, the skin above it smooths out — and the lines caused by facial expressions become softer or disappear.\n\nThe effect develops gradually: the first changes are noticeable after 3–7 days, and the full effect is achieved after around two weeks. The results then usually last for 3–6 months before muscle activity gradually returns.\n\nAs the effect is temporary and reversible, the treatment can be tailored over time — the dose and treatment areas are adjusted based on how you respond and what you wish to achieve.",
       "steps": [
         {
           "title": "Treatm.",
-          "body": "Injektionerna görs med mycket fin nål och tar 15–30 minuter. De flesta upplever endast små, snabba stick."
+          "body": "The injections are administered using a very fine needle and take 15–30 minutes. Most people only feel small, quick pricks."
         },
         {
-          "title": "Kostnadsfri konsultation",
-          "body": "Vi går igenom din mimik, dina mål och din medicinska historik. Du får en ärlig bedömning av vad behandlingen kan — och inte kan — åstadkomma."
+          "title": "Free consultation",
+          "body": "We’ll go through your facial expressions, your goals and your medical history. You’ll receive an honest assessment of what the treatment can — and cannot — achieve."
         },
         {
-          "title": "Uppföljning",
-          "body": "Efter cirka två veckor utvärderar vi resultatet. Vid behov finjusterar vi doseringen — så att resultatet blir precis rätt."
+          "title": "Follow-up",
+          "body": "After about two weeks, we assess the results. If necessary, we fine-tune the dosage — so that the result is just right."
         },
         {
-          "title": "Individuell plan",
-          "body": "Vi markerar injektionspunkter och bestämmer dosering utifrån din ansiktsanatomi. Allt dokumenteras för att kunna finjusteras vid kommande besök."
+          "title": "Individual plan",
+          "body": "We mark the injection points and determine the dosage based on the anatomy of your face. Everything is documented so that adjustments can be made during future visits."
         }
       ]
     },
     "resultsTimeline": {
       "enabled": true,
-      "heading": "Resultat över tid",
+      "heading": "Results over time",
       "items": [
         {
-          "title": "Dag 0",
+          "title": "Day 0",
           "body": "Treatment — 15–30 min, directly back to everyday life"
         },
         {
-          "title": "Dag 3–7",
-          "body": "Effekten börjar synas — musklerna slappnar gradvis av"
+          "title": "Days 3–7",
+          "body": "The effects are starting to show — the muscles are gradually relaxing"
         },
         {
-          "title": "Dag 14",
-          "body": "Full effekt — eventuell uppföljning och finjustering"
+          "title": "Day 14",
+          "body": "Full effect — any follow-up and fine-tuning"
         },
         {
-          "title": "Månad 3–6",
-          "body": "Effekten avtar gradvis — dags för påfyllnad om du vill behålla resultatet"
+          "title": "Months 3–6",
+          "body": "The effect wears off gradually — it’s time for a top-up if you want to maintain the results"
         }
       ]
     },
@@ -170,84 +170,84 @@
       "enabled": true,
       "items": [
         {
-          "title": "Pannan",
-          "body": "Horisontella linjer som uppstår när du höjer ögonbrynen."
+          "title": "The boiler",
+          "body": "Horizontal lines that appear when you raise your eyebrows."
         },
         {
           "title": "Glabella",
           "body": "Worry wrinkle between the eyebrows — the area that gives an \"angry\" impression."
         },
         {
-          "title": "Kråksparkar",
-          "body": "Solfjäderformade linjer vid ögonens yttre hörn som syns när du ler."
+          "title": "Crow kicks",
+          "body": "Sunburst-shaped lines at the outer corners of the eyes that appear when you smile."
         },
         {
           "title": "Brow lift",
-          "body": "Subtil lyftning av ögonbrynen för en öppnare blick."
+          "body": "A subtle lift of the eyebrows for a more open look."
         },
         {
           "title": "Gummy smile",
-          "body": "Minskar hur mycket tandkött som syns när du ler."
+          "body": "Reduces the amount of gum that shows when you smile."
         },
         {
-          "title": "Käkmuskler",
+          "title": "Jaw muscles",
           "body": "Relaxation of tense jaw muscles — can also soften the face shape."
         }
       ]
     },
     "faq": {
       "enabled": true,
-      "intro": "Här hittar du svar på vanliga frågor om Botulinum Toxin. Boka gärna en kostnadsfri konsultation om du vill gå igenom dina förutsättningar.",
+      "intro": "Here you will find answers to frequently asked questions about botulinum toxin. Please feel free to book a free consultation if you would like to discuss your options.",
       "methodCta": {
         "label": "Book a free consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
       },
       "items": [
         {
-          "question": "Hur snabbt ser jag resultat av botox?",
-          "answer": "De första förändringarna brukar synas inom 3–7 dagar. Full effekt nås efter cirka två veckor — därför bokar vi eventuell uppföljning först då."
+          "question": "How soon will I see the results of Botox?",
+          "answer": "The first changes usually become apparent within 3–7 days. The full effect is achieved after around two weeks — which is why we only book any follow-up appointments then."
         },
         {
-          "question": "Hur länge håller resultatet?",
-          "answer": "Vanligtvis 3–6 månader. Varaktigheten beror på område, dos, din muskelstyrka och ämnesomsättning. Vid regelbunden behandling upplever många att effekten håller längre över tid."
+          "question": "How long do the results last?",
+          "answer": "Usually 3–6 months. The duration depends on the area treated, the dose, your muscle strength and your metabolism. With regular treatment, many people find that the effects last longer over time."
         },
         {
-          "question": "Gör behandlingen ont?",
-          "answer": "De flesta upplever endast små, snabba stick. Nålen är mycket tunn och varje injektion tar under en sekund. Bedövningskräm behövs sällan men kan användas om du önskar."
+          "question": "Does the treatment hurt?",
+          "answer": "Most people only feel a slight, quick prick. The needle is very thin and each injection takes less than a second. Anaesthetic cream is rarely needed, but can be used if you wish."
         },
         {
-          "question": "Kommer jag att se \"frusen\" ut?",
-          "answer": "Nej — inte med rätt dosering. Vår filosofi är att bevara din naturliga mimik. Vi doserar hellre försiktigt och fyller på vid uppföljningen än överbehandlar från start."
+          "question": "Will I look ‘frozen’?",
+          "answer": "No — not with the right dosage. Our philosophy is to preserve your natural facial expressions. We’d rather start with a conservative dosage and top it up at your follow-up appointment than over-treat you from the outset."
         },
         {
-          "question": "Kan jag kombinera botox med fillers?",
-          "answer": "Ja, det är vanligt. Botox behandlar mimiska rynkor medan fillers återställer volym och fyller statiska linjer. Vid konsultationen bedömer vi vad som ger bäst resultat för just dig."
+          "question": "Can I combine Botox with fillers?",
+          "answer": "Yes, that’s common. Botox treats expression lines, whilst fillers restore volume and smooth out static lines. During your consultation, we’ll assess what will give you the best results."
         },
         {
-          "question": "Vad kostar behandlingen?",
-          "answer": "Priset beror på antal områden och dosering, vilket vi fastställer vid en kostnadsfri konsultation. Du får alltid ett tydligt pris innan behandlingen påbörjas."
+          "question": "How much does the treatment cost?",
+          "answer": "The price depends on the number of areas and the dosage, which we will determine during a free consultation. You will always be given a clear quote before treatment begins."
         },
         {
-          "question": "Kan jag göra botox om jag är gravid eller ammar?",
-          "answer": "Vi rekommenderar att vänta under graviditet och amning, eftersom forskningen är begränsad. Vi hjälper dig gärna planera behandlingen till efteråt."
+          "question": "Can I have Botox if I’m pregnant or breastfeeding?",
+          "answer": "We recommend that you wait until after pregnancy and breastfeeding, as there is limited research available. We’d be happy to help you plan your treatment for afterwards."
         },
         {
-          "question": "Finns det biverkningar?",
-          "answer": "Lätt rodnad, svullnad eller små blåmärken vid injektionspunkterna är vanligast och går över inom timmar till dagar. Allvarligare biverkningar är ovanliga när behandlingen utförs av utbildad personal med korrekt teknik."
+          "question": "Are there any side effects?",
+          "answer": "Mild redness, swelling or small bruises at the injection sites are the most common side effects and usually subside within a few hours to a few days. More serious side effects are rare when the treatment is carried out by trained staff using the correct technique."
         },
         {
-          "question": "Hur gammal måste jag vara?",
-          "answer": "Vi behandlar endast personer över 18 år. Många väljer att börja i 25–35-årsåldern i förebyggande syfte, men rätt tidpunkt är individuell och något vi diskuterar vid konsultationen."
+          "question": "How old do I have to be?",
+          "answer": "We only treat people over the age of 18. Many people choose to start treatment between the ages of 25 and 35 as a preventative measure, but the right time varies from person to person and is something we discuss during the consultation."
         },
         {
-          "question": "Vad händer om jag slutar med botox?",
-          "answer": "Muskelaktiviteten återgår gradvis till det normala och rynkorna återkommer långsamt till sitt ursprungliga läge. Huden blir inte sämre än innan — många upplever tvärtom att linjerna är mjukare efter en tids regelbunden behandling."
+          "question": "What happens if I stop having Botox?",
+          "answer": "Muscle activity gradually returns to normal and the wrinkles slowly return to their original position. The skin is no worse off than before — on the contrary, many people find that the lines are softer after a period of regular treatment."
         }
       ]
     },
     "related": {
       "enabled": true,
-      "heading": "Relaterade behandlingar",
+      "heading": "Related treatments",
       "items": [
         {
           "title": "Dermal Fillers",
@@ -262,32 +262,32 @@
           "href": "/behandlingar/skin-boosters"
         },
         {
-          "title": "PRP hud",
+          "title": "PRP skin",
           "href": "/behandlingar/prp-skin"
         }
       ]
     },
     "beforeAfterCare": {
       "enabled": true,
-      "introBefore": "Små förberedelser gör behandlingen både säkrare och bekvämare.",
+      "introBefore": "A few simple preparations make the treatment both safer and more comfortable.",
       "before": [
-        "Kom osminkad i behandlingsområdet, eller så rengör vi huden på plats.",
-        "Undvik alkohol i 24 timmar före behandlingen — det minskar risken för blåmärken.",
-        "Undvik blodförtunnande receptfria preparat (t.ex. ipren, omega-3) några dagar innan, om din läkare godkänner det.",
+        "Please come to the treatment area without make-up, or we will cleanse your skin there.",
+        "Avoid alcohol for 24 hours before the treatment — this reduces the risk of bruising.",
+        "Avoid over-the-counter blood-thinning products (e.g. ibuprofen, omega-3) a few days beforehand, if your doctor agrees.",
         "Tell us about all the medications and supplements you take at the consultation.",
-        "Meddela oss om du är gravid, ammar eller har någon neuromuskulär sjukdom.",
-        "Planera inte behandlingen tätt inpå viktiga händelser — ge resultatet två veckor att sätta sig."
+        "Please let us know if you are pregnant, breastfeeding or have a neuromuscular condition.",
+        "Don’t schedule the treatment too close to important events — allow two weeks for the results to take effect."
       ],
-      "introAfter": "Det första dygnet påverkar hur jämnt resultatet blir. Så här tar du hand om huden.",
+      "introAfter": "The first 24 hours affect how even the result will be. Here’s how to look after your skin.",
       "after": [
-        "Rör, gnugga eller massera inte det behandlade området under de första 4 timmarna.",
-        "Håll dig upprätt — undvik att ligga ner de första 4 timmarna efter behandlingen.",
-        "Träna gärna mimiken lätt (le, rynka pannan) första timmen — det kan hjälpa upptaget.",
-        "Undvik intensiv träning, bastu och varma bad det första dygnet.",
-        "Undvik alkohol och blodförtunnande preparat det första dygnet.",
-        "Vänta minst två veckor med ansiktsbehandlingar och massage i området.",
-        "Lätt rodnad eller små svullnader vid sticken är normalt och lägger sig inom några timmar.",
-        "Kontakta oss vid ovanliga besvär — vi finns här för dig även efter behandlingen."
+        "Do not touch, rub or massage the treated area for the first 4 hours.",
+        "Stay upright — avoid lying down for the first 4 hours after treatment.",
+        "Do feel free to practise your facial expressions a little (smile, frown) during the first hour — it might help with absorption.",
+        "Avoid strenuous exercise, saunas and hot baths for the first 24 hours.",
+        "Avoid alcohol and blood-thinning medication for the first 24 hours.",
+        "Please wait at least two weeks before having any facial treatments or massages in that area.",
+        "A slight redness or slight swelling at the injection site is normal and will subside within a few hours.",
+        "Please contact us if you experience any unusual symptoms — we’re here for you even after your treatment."
       ]
     },
     "method": {
@@ -301,7 +301,7 @@
     },
     "quizCta": {
       "enabled": true,
-      "heading": "Osäker på vilken behandling som passar dig?",
+      "heading": "Not sure which treatment is right for you?",
       "intro": "Book a free consultation with one of our experienced therapists. We listen to your goals, assess your prerequisites and develop a plan that is tailored to you — without any compulsion to buy.",
       "primaryCta": {
         "enabled": false
@@ -314,7 +314,7 @@
     "bottomCta": {
       "enabled": true,
       "heading": "Book your free consultation",
-      "intro": "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna.",
+      "intro": "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna.",
       "primaryCta": {
         "label": "Contact us",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -322,9 +322,9 @@
     },
     "beforeAfterGallery": {
       "enabled": true,
-      "heading": "Före & Efter",
-      "intro": "Se resultat från våra behandlingar.",
-      "disclaimer": "Varje resultat är unikt och baserat på individuella förutsättningar.",
+      "heading": "Before & After",
+      "intro": "See the results of our treatments.",
+      "disclaimer": "Every result is unique and based on individual circumstances.",
       "items": [
         {
           "title": "Fine lines & wrinkles",
@@ -332,27 +332,27 @@
           "afterImage": "/images/photoshoot/frame-01.jpg"
         },
         {
-          "title": "Exempel 1",
+          "title": "Example 1",
           "beforeImage": "/images/photoshoot/frame-01.jpg",
           "afterImage": "/images/photoshoot/frame-02.jpg"
         },
         {
-          "title": "Exempel 2",
+          "title": "Example 2",
           "beforeImage": "/images/photoshoot/frame-02.jpg",
           "afterImage": "/images/photoshoot/frame-03.jpg"
         },
         {
-          "title": "Exempel 3",
+          "title": "Example 3",
           "beforeImage": "/images/photoshoot/frame-03.jpg",
           "afterImage": "/images/photoshoot/frame-04.jpg"
         },
         {
-          "title": "Exempel 4",
+          "title": "Example 4",
           "beforeImage": "/images/photoshoot/frame-04.jpg",
           "afterImage": "/images/photoshoot/frame-05.jpg"
         },
         {
-          "title": "Exempel 5",
+          "title": "Example 5",
           "beforeImage": "/images/photoshoot/frame-05.jpg",
           "afterImage": "/images/photoshoot/frame-06.jpg"
         }

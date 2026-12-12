@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "category": "plastikkirurgi",
+  "category": "cosmetic surgery",
   "slug": "eyelid-surgery",
   "path": "/plastikkirurgi/eyelid-surgery",
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/eyelid-surgery",
@@ -9,7 +9,7 @@
     "hero": {
       "enabled": true,
       "title": "Eyelid surgery",
-      "intro": "Ögonlocksplastik utförs av erfarna kirurger på Vivaci Klinik i Solna.",
+      "intro": "Eyelid surgery is carried out by experienced surgeons at Vivaci Clinic in Solna.",
       "primaryCta": {
         "label": "Free Consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -21,58 +21,58 @@
     },
     "facts": {
       "enabled": true,
-      "title": "Snabba fakta",
-      "summary": "Det första steget är att boka en kostnadsfri konsultation hos oss.",
+      "title": "Quick facts",
+      "summary": "The first step is to book a free consultation with us.",
       "items": [
         {
           "label": "Treatment time",
-          "value": "20–90 min",
+          "value": "20–90 mins",
           "icon": "timer"
         },
         {
-          "label": "Återhämtning",
+          "label": "Recovery",
           "value": "1 to 7",
           "icon": "heart-pulse"
         },
         {
-          "label": "Smärtnivå",
-          "value": "Lokal bedövning",
+          "label": "Pain level",
+          "value": "Local anaesthetic",
           "icon": "bandage"
         },
         {
-          "label": "Pris",
-          "value": "fr. 42 000 kr",
+          "label": "Price",
+          "value": "from 42,000 SEK",
           "icon": "wallet"
         }
       ]
     },
     "overview": {
       "enabled": true,
-      "tagline": "Om behandlingen",
+      "tagline": "About the treatment",
       "heading": "Eyelid surgery",
       "blocks": [
         {
           "id": "whatIsIt",
-          "heading": "Om behandlingen",
-          "body": "Ögonlocksplastik utförs i vår moderna klinikmiljö med högsta säkerhetsstandard.",
+          "heading": "About the treatment",
+          "body": "Eyelid surgery is carried out in our modern clinic, which meets the highest safety standards.",
           "enabled": true
         },
         {
           "id": "symptoms",
-          "heading": "Tecken & symtom",
+          "heading": "Signs and symptoms",
           "body": "",
           "enabled": false
         },
         {
           "id": "causes",
-          "heading": "Orsaker",
-          "body": "Ingrippe planeras individuellt vid konsultation.",
+          "heading": "Causes",
+          "body": "Treatment is planned on an individual basis during a consultation.",
           "enabled": true
         },
         {
           "id": "assessment",
-          "heading": "Hur vi bedömer det",
-          "body": "Vi går igenom mål, medicinsk historik och förväntade resultat.",
+          "heading": "Our assessment",
+          "body": "We go through the objectives, medical history and expected outcomes.",
           "enabled": true
         }
       ]
@@ -86,28 +86,28 @@
       "enabled": true,
       "items": [
         {
-          "title": "Medicinsk expertis",
+          "title": "Medical expertise",
           "body": "The treatment is performed by licensed personnel with experience in aesthetic medicine."
         },
         {
-          "title": "Skräddarsydd plan",
-          "body": "Vi anpassar Ögonlocksplastik efter dina mål och förutsättningar — med tydliga förväntningar från start."
+          "title": "A bespoke plan",
+          "body": "We tailor eyelid surgery to your goals and individual circumstances — with clear expectations from the outset."
         },
         {
-          "title": "Trygg klinikmiljö",
-          "body": "Du möter oss i en lugn, exklusiv miljö i Solna där vi går igenom varje steg innan behandling."
+          "title": "A safe clinical environment",
+          "body": "You’ll meet us in a peaceful, exclusive setting in Solna, where we’ll go through every step with you before your treatment."
         }
       ]
     },
     "howItWorks": {
       "enabled": true,
-      "heading": "Så fungerar det",
-      "body": "Ingrippe planeras individuellt vid konsultation.",
+      "heading": "How it works",
+      "body": "Treatment is planned on an individual basis during a consultation.",
       "steps": []
     },
     "resultsTimeline": {
       "enabled": false,
-      "heading": "Resultat över tid",
+      "heading": "Results over time",
       "items": []
     },
     "treatmentAreas": {
@@ -116,46 +116,46 @@
     },
     "faq": {
       "enabled": true,
-      "intro": "Här hittar du svar på vanliga frågor om Ögonlocksplastik. Boka gärna en kostnadsfri konsultation om du vill gå igenom dina förutsättningar.",
+      "intro": "Here you will find answers to frequently asked questions about eyelid surgery. Please feel free to book a free consultation if you would like to discuss your options.",
       "methodCta": {
         "label": "Book a free consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
       },
       "items": [
         {
-          "question": "Hur bokar jag Ögonlocksplastik?",
-          "answer": "Kontakta Vivaci Klinik i Solna eller boka via webbplatsen. Vi börjar med en kostnadsfri konsultation där vi går igenom om Ögonlocksplastik passar dina mål och förutsättningar."
+          "question": "How do I book an eyelid operation?",
+          "answer": "Please contact Vivaci Clinic in Solna or book an appointment via the website. We’ll start with a free consultation to discuss whether eyelid surgery is suitable for your goals and circumstances."
         },
         {
-          "question": "Hur lång tid tar Ögonlocksplastik?",
+          "question": "How long does eyelid surgery take?",
           "answer": "The treatment time varies depending on the area and scope. At the consultation, you will receive a clear time estimate for your particular setup."
         },
         {
-          "question": "När ser jag resultat?",
-          "answer": "Tidslinjen beror på behandlingstyp och individuella förutsättningar. Vi sätter realistiska förväntningar redan vid första besöket."
+          "question": "When will I see results?",
+          "answer": "The timeline depends on the type of treatment and individual circumstances. We set realistic expectations right from the first appointment."
         },
         {
-          "question": "Finns det återhämtningstid?",
-          "answer": "Det varierar mellan behandlingar. Vi informerar om eventuell rodnad, svullnad eller vila och ger konkret eftervård så att du vet vad som gäller efteråt."
+          "question": "Is there a recovery period?",
+          "answer": "It varies depending on the treatment. We’ll let you know about any redness, swelling or the need for rest, and provide specific aftercare instructions so that you know what to expect afterwards."
         },
         {
-          "question": "Vad kostar Ögonlocksplastik?",
-          "answer": "Priset beror på omfattning och individuell plan. Efter konsultationen får du ett tydligt prisförslag innan du bokar behandling."
+          "question": "How much does eyelid surgery cost?",
+          "answer": "The price depends on the scope of the treatment and your individual plan. Following the consultation, you will receive a clear quote before you book your treatment."
         }
       ]
     },
     "related": {
       "enabled": false,
-      "heading": "Relaterat",
+      "heading": "Related",
       "items": []
     },
     "beforeAfterCare": {
       "enabled": true,
-      "introBefore": "Medicinsk kontroll och specifika instruktioner inför ingreppet.",
+      "introBefore": "A medical check-up and specific instructions prior to the procedure.",
       "before": [],
-      "introAfter": "Regelbundna kontroller och support under återhämtningen.",
+      "introAfter": "Regular check-ups and support during recovery.",
       "after": [
-        "Omdömen"
+        "Reviews"
       ]
     },
     "method": {
@@ -169,7 +169,7 @@
     },
     "quizCta": {
       "enabled": true,
-      "heading": "Osäker på vilken behandling som passar dig?",
+      "heading": "Not sure which treatment is right for you?",
       "intro": "Book a free consultation with one of our experienced therapists. We listen to your goals, assess your prerequisites and develop a plan that is tailored to you — without any compulsion to buy.",
       "primaryCta": {
         "enabled": false
@@ -182,7 +182,7 @@
     "bottomCta": {
       "enabled": true,
       "heading": "Book your free consultation",
-      "intro": "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna.",
+      "intro": "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna.",
       "primaryCta": {
         "label": "Contact us",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -190,9 +190,9 @@
     },
     "beforeAfterGallery": {
       "enabled": false,
-      "heading": "Före & Efter",
-      "intro": "Se resultat från våra behandlingar.",
-      "disclaimer": "Varje resultat är unikt och baserat på individuella förutsättningar.",
+      "heading": "Before & After",
+      "intro": "See the results of our treatments.",
+      "disclaimer": "Every result is unique and based on individual circumstances.",
       "items": []
     }
   }

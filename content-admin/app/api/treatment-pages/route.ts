@@ -1,11 +1,14 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { hasAdminSession } from "@/lib/admin-auth";
+import { contentWriteErrorStatus } from "@/lib/content-write-guard";
 import { isValidContentSlug } from "@/lib/slugify";
 import {
   TREATMENT_PAGE_CATEGORIES,
   createTreatmentPage,
   listTreatmentPages,
+  readTreatmentPageWithRevision,
 } from "@/lib/treatment-pages-store";
+import { syncEnglishTranslation } from "@/lib/content-translation";
 
 export async function GET() {
   if (!(await hasAdminSession())) {
@@ -47,6 +50,16 @@ export async function POST(req: Request) {
   }
   try {
     await createTreatmentPage(category, slug, title.trim());
+    const created = await readTreatmentPageWithRevision(category, slug);
+    after(() =>
+      syncEnglishTranslation(
+        "treatment-pages",
+        category,
+        slug,
+        created.data as Record<string, unknown>,
+        created.revision
+      )
+    );
     return NextResponse.json({
       ok: true,
       category,
@@ -55,7 +68,7 @@ export async function POST(req: Request) {
     });
   } catch (e) {
     const message = e instanceof Error ? e.message : "Create failed";
-    const status = message.includes("exists") ? 409 : 400;
+    const status = message.includes("exists") ? 409 : contentWriteErrorStatus(e);
     return NextResponse.json({ error: message }, { status });
   }
 }

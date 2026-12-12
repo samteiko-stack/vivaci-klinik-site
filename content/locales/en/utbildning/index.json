@@ -7,42 +7,42 @@
         {
           "href": "/utbildning/botox-grundkurs",
           "label": "Botox — Basic Course",
-          "description": "Introduktionskurs för behörig medicinsk personal. Teori, demonstrationer och hands-on under handledning.",
+          "description": "Introductory course for qualified medical staff. Theory, demonstrations and supervised practical sessions.",
           "image": "/images/Fillers_0055.webp"
         },
         {
           "href": "/utbildning/filler-grundkurs",
-          "label": "Fillers — grundkurs",
+          "label": "Fillers — introductory course",
           "description": "Anatomy, products and injection techniques for safe, natural results.",
           "image": "/images/Fillers_0055.webp"
         },
         {
           "href": "/utbildning/skin-boosters",
           "label": "Skin boosters",
-          "description": "Protokoll, hudtyper och injektionsteknik för förbättrad hudkvalitet.",
+          "description": "Protocols, skin types and injection techniques for improved skin quality.",
           "image": "/images/2149152764_12149152764.webp"
         }
       ]
     },
     {
-      "label": "Hud & laser",
+      "label": "Skin &amp; Laser",
       "items": [
         {
           "href": "/utbildning/hydrafacial-certifiering",
-          "label": "HydraFacial — certifiering",
-          "description": "Certifieringsutbildning med protokoll, hudtyper och klinisk tillämpning.",
+          "label": "HydraFacial — certification",
+          "description": "Certification training covering protocols, skin types and clinical application.",
           "image": "/images/Morpheus8_0146.webp"
         },
         {
           "href": "/utbildning/kemisk-peeling",
-          "label": "Kemisk peeling",
-          "description": "Syror, koncentrationer och behandlingsplaner för olika hudtillstånd.",
+          "label": "Chemical peel",
+          "description": "Acids, concentrations and treatment plans for various skin conditions.",
           "image": "/images/2149930751_12149930751.webp"
         },
         {
           "href": "/utbildning/dermapen",
           "label": "Dermapen / microneedling",
-          "description": "Teknik, djup och protokoll för hudföryngring och ärr.",
+          "description": "Techniques, depth and protocols for skin rejuvenation and scar treatment.",
           "image": "/images/Fillers_0055.webp"
         }
       ]

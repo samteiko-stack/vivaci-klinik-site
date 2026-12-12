@@ -1,6 +1,6 @@
 {
   "source": "https://ak.se",
-  "description": "Vivaci treatment href → Akademikliniken page whose og:image / Yoast sitemap image is used locally.",
+  "description": "Vivaci treatment href → Akademikliniken page, where the og:image / Yoast sitemap image is used locally.",
   "byHref": {
     "/behandlingar/botulinum-toxin": "https://ak.se/vart-utbud-inom/injektionsbehandlingar/muskelavslappnande/",
     "/behandlingar/dermal-fillers": "https://ak.se/vart-utbud/fillers-goteborg/",

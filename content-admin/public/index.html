@@ -3,9 +3,10 @@
 <head>
 <style>
 html{background-color:var(--vivaci-surface-page,#fff)}
-html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
+html.vivaci-page-loading body{opacity:1;visibility:visible}
+html.vivaci-page-ready body,html:not(.vivaci-page-loading) body{opacity:1;visibility:visible}
 </style>
-<script>(function(){var r=document.documentElement,n='vivaci-internal-nav';try{if(sessionStorage.getItem(n)){r.classList.add('vivaci-page-nav');sessionStorage.removeItem(n);}}catch(e){}r.classList.add('vivaci-page-loading');})();</script>
+<script>(function(){var r=document.documentElement,n='vivaci-internal-nav';try{if(sessionStorage.getItem(n)){r.classList.add('vivaci-page-nav');sessionStorage.removeItem(n);}}catch(e){}r.classList.add('vivaci-page-loading','vivaci-nav-enter-pending');setTimeout(function(){r.classList.remove('vivaci-nav-enter-pending');},1500);})();</script>
 <script src="/js/vivaci-image.js" defer></script>
 <script src="/js/vivaci-course-enroll.js" type="text/javascript" defer></script>
 <script src="/js/vivaci-faq-accordion.js" type="text/javascript" defer></script>
@@ -768,6 +769,7 @@ html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
             <div id="w-node-_1410c972-6f31-23be-65e8-e448831acf59-ec3ab64d" class="navbar14_button-wrapper vivaci-nav-actions" data-vivaci-nav-actions></div>
           </div>
         </nav>
+        <div class="vivaci-nav-actions-slot" data-vivaci-nav-actions-slot data-vivaci-nav-actions aria-hidden="true"></div>
         <div class="navbar14_menu-button w-nav-button">
           <div class="menu-icon2">
             <div class="menu-icon2_line-top"></div>
@@ -776,7 +778,7 @@ html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
             </div>
             <div class="menu-icon2_line-bottom"></div>
           </div>
-          <div data-w-id="1410c972-6f31-23be-65e8-e448831acf64" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/679bd4228fb2bc20a7594650/67e5984e79a97607f17bd571_201019_fyrberg_6408.webp" data-loop="0" data-direction="1" data-autoplay="1" data-is-ix2-target="0" data-renderer="svg" data-default-duration="0" data-duration="0" data-loading="eager"></div>
+          
         </div>
       </div>
     </div>
@@ -885,7 +887,7 @@ document.addEventListener("DOMContentLoaded", () => {
     <div class="header5_background-image-wrapper">
       <div class="image-overlay-layer"></div><img sizes="(max-width: 3840px) 100vw, 3840px" srcset="images/Morpheus8_0146-p-500.webp 500w, images/Morpheus8_0146-p-800.webp 800w, images/Morpheus8_0146-p-1080.webp 1080w, images/Morpheus8_0146-p-1600.webp 1600w, images/Morpheus8_0146-p-2000.webp 2000w, images/Morpheus8_0146-p-2600.webp 2600w, images/Morpheus8_0146-p-3200.webp 3200w, images/Morpheus8_0146.webp 3840w" alt="" src="images/Morpheus8_0146.webp" loading="eager" class="header5_background-image is-hero">
     </div>
-    <a href="https://www.google.com/maps/search/?api=1&amp;query=Vivaci%20Klinik%2C%20Solna%20Torg%203%2C%20Plan%202%2C%20171%2045%20Solna" target="_blank" rel="noopener noreferrer" class="div-block-311 w-inline-block" aria-label="Hitta oss — Vivaci Klinik, Solna Centrum Torg 3">
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Vivaci%20Klinik%2C%20Solna%20Torg%203%2C%20Plan%202%2C%20171%2045%20Solna" target="_blank" rel="noopener noreferrer" class="div-block-311 w-inline-block" aria-label="Hitta oss — Vivaci Klinik, Solna Centrum Torg 3" aria-hidden="true" tabindex="-1" hidden style="display: none !important;">
       <div class="div-block-312">
         <div class="vivaci-hitta-oss-map image-17">
           <img
@@ -1408,7 +1410,7 @@ document.addEventListener("DOMContentLoaded", () => {
       </div>
     </div>
   </header>
-  <header class="is-section is-vivaci-header36--pad-top">
+  <header class="is-section">
     <div class="w-layout-grid header36_component">
       <div id="w-node-_0f59b552-bec7-695b-f6a3-0197bf77925c-1574e7e8" class="header36_content">
         <div class="margin-bottom margin-small">

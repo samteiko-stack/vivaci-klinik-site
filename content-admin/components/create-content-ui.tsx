@@ -5,11 +5,6 @@ import { usePathname, useRouter } from "next/navigation";
 import { Plus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
-  SidebarMenu,
-  SidebarMenuButton,
-  SidebarMenuItem,
-} from "@/components/ui/sidebar";
-import {
   CreateContentPageDialog,
   type CreateContentMode,
 } from "@/components/create-content-page-dialog";
@@ -135,25 +130,16 @@ export function CreateContentUiProvider({
   );
 }
 
-/** Full-width control for the dark sidebar — uses sidebar tokens, not page `Button outline`. */
-export function CreateContentSidebarButton() {
+/** Primary create action in the contextual page library. */
+export function CreateContentLibraryButton() {
   const { canCreate, openCreate, createLabel } = useCreateContentUi();
   if (!canCreate) return null;
 
   return (
-    <SidebarMenu className="mb-2 px-0">
-      <SidebarMenuItem>
-        <SidebarMenuButton
-          type="button"
-          variant="outline"
-          className="h-9 w-full border-sidebar-border bg-sidebar-primary text-sidebar-primary-foreground shadow-none hover:bg-sidebar-primary/90 hover:text-sidebar-primary-foreground"
-          onClick={openCreate}
-        >
-          <Plus aria-hidden />
-          <span>{createLabel}</span>
-        </SidebarMenuButton>
-      </SidebarMenuItem>
-    </SidebarMenu>
+    <Button type="button" className="w-full justify-start" onClick={openCreate}>
+      <Plus data-icon="inline-start" aria-hidden />
+      <span>{createLabel}</span>
+    </Button>
   );
 }
 

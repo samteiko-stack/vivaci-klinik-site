@@ -20,6 +20,12 @@ Set these on the Vercel project (Production and Preview as needed):
 |----------|----------|---------|
 | `VIVACI_ADMIN_PASSWORD` | Yes | Admin sign-in password |
 | `VIVACI_ADMIN_SESSION_SECRET` | Yes | Session cookie signing (≥ 32 random characters) |
+| `DATABASE_URL` | Yes for production editing | Neon Postgres connection string for durable content |
+| `DEEPL_API_KEY` | Yes for automatic English | DeepL API key; translates only new or changed strings |
+| `AWS_ENDPOINT_URL_S3` | Yes for uploads | Neon Object Storage branch endpoint |
+| `AWS_REGION` | Yes for uploads | Neon Object Storage region |
+| `AWS_ACCESS_KEY_ID` | Yes for uploads | Server-only Neon storage credential ID |
+| `AWS_SECRET_ACCESS_KEY` | Yes for uploads | Server-only Neon storage credential secret |
 | `VIVACI_REPO_ROOT` | Usually no | Absolute repo root if content cannot be resolved automatically |
 | `VIVACI_TRANSLATE_EN` | No | Set to `1` to run live EN translation during build |
 
@@ -45,15 +51,22 @@ Replace `https://your-domain.vercel.app` with your production domain:
 |------|------|
 | `/` | Marketing home (static) |
 | `/login` | Admin sign-in |
-| `/treatment-pages` | Treatment page editor |
+| `/admin/treatment-pages` | Treatment page editor |
 | `/api/treatment-pages/*` | Admin JSON API |
-| `/content-admin` | Redirect → `/treatment-pages` |
+| `/content-admin` | Redirect → `/admin/treatment-pages` |
 
-## JSON persistence on Vercel (important)
+## Content persistence on Vercel
 
-The admin writes treatment JSON with the local filesystem (`content/treatment-pages/` in git locally, or `public/content/treatment-pages` from the static build bundle). **Serverless functions use ephemeral disk**: saves from production do **not** commit to GitHub and may not survive cold starts or redeploys.
+With `DATABASE_URL` configured, admin JSON is stored durably in Neon and served
+to the marketing site at runtime. Without it, production writes fail closed with
+`503` because Vercel's filesystem is ephemeral. Local development continues to
+use the git-tracked JSON files.
 
-For durable production editing you need a follow-up (e.g. GitHub Contents API commit-on-save, Vercel Blob, or a hosted DB). Local dev and a long-lived server (Railway, etc.) behave like normal git-tracked files.
+Image uploads use the public-read `vivaci-uploads` bucket in Neon Object Storage.
+Only the server receives write credentials; browsers receive public object URLs.
+
+The app also limits failed logins per process. Keep platform or reverse-proxy
+rate limiting enabled for multi-instance deployments.
 
 ## Local development
 
@@ -63,7 +76,7 @@ One command, one URL (matches production: marketing + admin on the same origin):
 cd content-admin && npm run dev        # http://localhost:4000
 ```
 
-This bundles CSS, syncs marketing static into `content-admin/public/`, then starts Next.js. Try `/`, `/login`, `/treatment-pages`, and `/content-admin`.
+This bundles CSS, syncs marketing static into `content-admin/public/`, then starts Next.js. Try `/`, `/login`, `/admin/treatment-pages`, and `/content-admin`.
 
 Legacy Python site-only server (optional):
 

@@ -2,13 +2,43 @@
  * Localized JSON fetch — use for every /content/… request.
  */
 (function () {
-  function fetchJson(path) {
-    if (window.VivaciI18n && window.VivaciI18n.fetchContent) {
-      return window.VivaciI18n.fetchContent(path);
+  function siteBootstrap() {
+    if (window.__vivaciSiteBootstrap) return window.__vivaciSiteBootstrap;
+    var el = document.getElementById("vivaci-site-bootstrap");
+    if (!el || !el.textContent) return null;
+    try {
+      window.__vivaciSiteBootstrap = JSON.parse(el.textContent);
+      return window.__vivaciSiteBootstrap;
+    } catch (_) {
+      return null;
     }
-    return fetch(path).then(function (res) {
-      if (!res.ok) throw new Error(path + " " + res.status);
-      return res.json();
+  }
+
+  function whenI18nReady() {
+    if (window.VivaciI18n && window.VivaciI18n.whenReady) {
+      return window.VivaciI18n.whenReady();
+    }
+    if (window.__vivaciI18nReady && window.__vivaciI18nReady.then) {
+      return window.__vivaciI18nReady;
+    }
+    return new Promise(function (resolve) {
+      document.addEventListener("vivaci:i18n-ready", resolve, { once: true });
+    });
+  }
+
+  function fetchJson(path) {
+    return whenI18nReady().then(function () {
+      var bootstrap = siteBootstrap();
+      if (bootstrap && bootstrap.content && bootstrap.content[path]) {
+        return bootstrap.content[path];
+      }
+      if (window.VivaciI18n && window.VivaciI18n.fetchContent) {
+        return window.VivaciI18n.fetchContent(path);
+      }
+      return fetch(path).then(function (res) {
+        if (!res.ok) throw new Error(path + " " + res.status);
+        return res.json();
+      });
     });
   }
 
@@ -16,28 +46,13 @@
     if (typeof fn !== "function") {
       return Promise.resolve();
     }
-    var ranAfterI18n = false;
     var run = function () {
-      var wait =
-        window.VivaciI18n && window.VivaciI18n.whenReady
-          ? window.VivaciI18n.whenReady()
-          : window.__vivaciI18nReady;
-      return Promise.resolve(wait).then(fn);
+      return whenI18nReady().then(fn);
     };
-    var first = run().then(function () {
-      if (window.__vivaciI18nReady) {
-        ranAfterI18n = true;
-      }
-    });
-    document.addEventListener("vivaci:i18n-ready", function () {
-      if (ranAfterI18n) return;
-      ranAfterI18n = true;
-      run();
-    });
     document.addEventListener("vivaci:locale-change", function () {
       run();
     });
-    return first;
+    return run();
   }
 
   window.vivaciFetchJson = fetchJson;

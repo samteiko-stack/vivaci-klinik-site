@@ -3,23 +3,23 @@
   "slug": "dermapen",
   "path": "/utbildning/dermapen",
   "title": "Dermapen / microneedling",
-  "metaDescription": "Dermapen 4: nåldjup, protokoll, serum och indikationer — Vivaci Academy.",
+  "metaDescription": "Dermapen 4: needle depth, protocol, serum and indications — Vivaci Academy.",
   "hero": {
     "title": "Dermapen / microneedling",
-    "intro": "Microneedling med Dermapen 4 — sterila rutiner, nåldjup per område, serumval och indikationer från ärr och porer till hudföryngring.",
-    "audience": "Hudterapeuter i medicinsk miljö, sjuksköterskor och läkare.",
+    "intro": "Microneedling with the Dermapen 4 — sterile procedures, needle depth per area, choice of serum and indications ranging from scars and pores to skin rejuvenation.",
+    "audience": "Skin therapists working in a medical setting, nurses and doctors.",
     "image": "/images/Fillers_0055.webp",
     "ctaPrimary": {
-      "label": "Se tillgängliga datum"
+      "label": "View available dates"
     }
   },
   "summary": {
-    "intro": "Halvdag med checklistor för samtycke, foto och uppföljning. Kliniska protokoll ingår.",
+    "intro": "Half-day session covering checklists for consent, photography and follow-up. Clinical protocols are included.",
     "fee": "SEK 32,900",
-    "feeNote": " / deltagare exkl. moms",
-    "level": "Klinisk modul",
-    "duration": "Halvdag · 13:00–17:30",
-    "location": "Vivaci Klinik, Råsundavägen 4, Solna"
+    "feeNote": "/ participant excl. VAT",
+    "level": "Clinical module",
+    "duration": "Half-day · 13:00–17:30",
+    "location": "Vivaci Clinic, Råsundavägen 4, Solna"
   },
   "dates": [
     {
@@ -34,48 +34,48 @@
     }
   ],
   "about": {
-    "html": "<p>Dermapen används dagligen i Vivacis hudprogram. Kursen kopplar teknik till evidens och till hur du säljer serier mot patient.</p>\n<h4>Innehåll</h4>\n<ul role=\"list\"><li>Enhet, engångsnålar och hygien</li><li>Djupkartor: ansikte, hals, kropp</li><li>Serum och mesoterapi-lösningar</li><li>Ärr, striae, porer och PIH-risk</li></ul>\n<h4>Agenda</h4>\n<h5>13:00 – 14:30 · Teori</h5>\n<h5>14:30 – 15:30 · Demo</h5>\n<h5>15:30 – 17:30 · Praktik &amp; checklistor</h5>\n<p>Digitala samtyckes- och uppföljningsmallar skickas efter kursen.</p>"
+    "html": "<p>The Dermapen is used daily as part of Vivaci’s skincare programme. The course combines the technology with evidence-based practice and teaches you how to sell treatment programmes to patients.</p>\n<h4>Contents</h4>\n<ul role=\"list\"><li>Device, disposable needles and hygiene</li><li>Depth charts: face, neck, body</li><li>Serums and mesotherapy solutions</li><li>Scars, stretch marks, pores and risk of PIH</li></ul>\n<h4>Agenda</h4>\n<h5>13:00 – 14:30 · Theory</h5>\n<h5>14:30 – 15:30 · Demonstration</h5>\n<h5>15:30 – 17:30 · Practical session &amp; checklists</h5>\n<p>Digital consent and follow-up templates will be sent after the course.</p>"
   },
   "instructors": {
     "enabled": true,
-    "heading": "Instruktörer",
+    "heading": "Instructors",
     "intro": "",
     "items": [
       {
         "name": "Karin Ek",
-        "role": "Klinikansvarig hud",
+        "role": "Head of the Dermatology Clinic",
         "image": "/images/2149152764_12149152764.webp"
       },
       {
         "name": "Maja Holm, RN",
-        "role": "Microneedling & laser",
+        "role": "Microneedling &amp; laser",
         "image": "/images/Morpheus8_0146.webp"
       }
     ]
   },
   "faq": {
     "enabled": true,
-    "intro": "Praktisk information om anmälan, behörighet och kursdagen.",
+    "intro": "Practical information about registration, entry requirements and the course day.",
     "items": [
       {
-        "question": "Vilken behörighet krävs?",
-        "answer": "Hudterapeut i medicinsk miljö, sjuksköterska eller läkare. Du ska arbeta under klinikens medicinska ansvar."
+        "question": "What qualifications are required?",
+        "answer": "A skin therapist working in a medical setting, a nurse or a doctor. You will work under the clinic’s medical supervision."
       },
       {
-        "question": "Ingår leverantörscert?",
-        "answer": "Vivaci klinisk modul; separat Dermapen-cert kan bokas om kliniken kräver det."
+        "question": "Is a supplier certificate included?",
+        "answer": "Vivaci clinical module; a separate Dermapen certificate can be booked if the clinic requires it."
       },
       {
-        "question": "Kombination med PRP?",
-        "answer": "Protokoll och kontraindikationer gås igenom under kursen."
+        "question": "Combined with PRP?",
+        "answer": "Protocols and contraindications are covered during the course."
       },
       {
-        "question": "Hur anmäler jag mig?",
-        "answer": "Välj ett tillfälle och klicka Anmäl nu — ange önskat datum, titel och fakturauppgifter. Vi återkommer inom två arbetsdagar."
+        "question": "How do I register?",
+        "answer": "Select a session and click ‘Register now’ — enter your preferred date, title and billing details. We’ll get back to you within two working days."
       },
       {
         "question": "Cancellation Policy",
-        "answer": "Ombokning kostnadsfritt till 14 dagar före start. Senare avbokning debiteras 50 % av avgiften."
+        "answer": "Rescheduling is free of charge up to 14 days before the start date. For cancellations made after this date, 50 per cent of the fee will be charged."
       }
     ]
   }

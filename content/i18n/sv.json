@@ -7,6 +7,9 @@
     "searchEmpty": "Inga träffar.",
     "close": "Stäng",
     "cart": "Varukorg",
+    "more": "Mer",
+    "products": "Produkter",
+    "education": "Utbildning",
     "popularTreatments": "Populära behandlingar"
   },
   "cart": {
@@ -27,7 +30,24 @@
   "finder": {
     "searchPlaceholder": "Sök behandling",
     "emptySearch": "Inga behandlingar matchar din sökning.",
-    "emptyCategory": "Inga behandlingar i den här kategorin."
+    "emptyCategory": "Inga behandlingar i den här kategorin.",
+    "readMore": "Läs mer",
+    "registerInterest": "Anmäl intresse",
+    "guidance": "Behöver du vägledning?",
+    "bookConsultation": "Boka konsultation"
+  },
+  "treatmentPage": {
+    "benefits": "Fördelar",
+    "trustHeading": "Därför väljer patienter Vivaci",
+    "trustIntro": "Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård.",
+    "trust": [
+      { "title": "IVO-registrerad klinik", "body": "Högsta standard inom patientsäkerhet och kvalitet." },
+      { "title": "Kvalificerade specialister", "body": "Erfarna läkare och behandlare inom estetisk medicin." },
+      { "title": "Personliga behandlingsplaner", "body": "Varje plan skräddarsys efter dina unika behov." },
+      { "title": "Avancerad medicinsk teknik", "body": "Ledande utrustning och evidensbaserade metoder." },
+      { "title": "Premium produkter", "body": "Vi arbetar endast med pålitliga, medicinska varumärken." },
+      { "title": "Naturliga resultat", "body": "Subtila förbättringar som framhäver ditt naturliga utseende." }
+    ]
   },
   "page404": {
     "title": "Sidan hittades inte",

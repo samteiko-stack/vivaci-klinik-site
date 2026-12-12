@@ -9,6 +9,14 @@
   var REC_MIN = 2;
   var REC_MAX = 32;
 
+  function uiLabel(sv, en) {
+    var locale =
+      window.VivaciLocaleRouting && window.VivaciLocaleRouting.localeFromPathname
+        ? window.VivaciLocaleRouting.localeFromPathname()
+        : "sv";
+    return locale === "en" ? en : sv;
+  }
+
   function defaultVariantId(product) {
     var variants = (product && product.variants) || [];
     var pick =
@@ -85,7 +93,7 @@
     var btn = card.querySelector(".product4_content-bottom .button");
     if (btn && !btn.dataset.vivaciRecCartBound) {
       btn.dataset.vivaciRecCartBound = "1";
-      btn.textContent = "Lägg i varukorg";
+      btn.textContent = uiLabel("Lägg i varukorg", "Add to basket");
       btn.href = product.href || "#";
       btn.addEventListener("click", function (e) {
         e.preventDefault();
@@ -100,7 +108,7 @@
             window.VivaciShopifyCart.openDrawer();
           })
           .catch(function (err) {
-            alert(err.message || "Kunde inte lägga till i varukorgen.");
+            alert(err.message || uiLabel("Kunde inte lägga till i varukorgen.", "Could not add the item to the basket."));
           });
       });
     }
@@ -150,6 +158,20 @@
   function plainDescription(text) {
     if (!text) return "";
     return text.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  }
+
+  function bootstrappedCatalog() {
+    var bootstrap = window.__vivaciSiteBootstrap;
+    if (!bootstrap) {
+      var el = document.getElementById("vivaci-site-bootstrap");
+      if (el && el.textContent) {
+        try {
+          bootstrap = JSON.parse(el.textContent);
+          window.__vivaciSiteBootstrap = bootstrap;
+        } catch (_) {}
+      }
+    }
+    return bootstrap && bootstrap.content && bootstrap.content[DATA_URL];
   }
 
   /** Current page title is shown in the H1 — drop the trailing crumb. */
@@ -250,11 +272,14 @@
     if (!handle) return Promise.resolve();
     if (root.dataset.vivaciProductHydrated === handle) return Promise.resolve();
 
-    var req = window.vivaciFetchJson
-      ? window.vivaciFetchJson(DATA_URL)
-      : fetch(DATA_URL).then(function (res) {
-          return res.json();
-        });
+    var embeddedCatalog = bootstrappedCatalog();
+    var req = embeddedCatalog
+      ? Promise.resolve(embeddedCatalog)
+      : window.vivaciFetchJson
+        ? window.vivaciFetchJson(DATA_URL)
+        : fetch(DATA_URL).then(function (res) {
+            return res.json();
+          });
     return req
       .then(function (data) {
         var product = (data.products || []).find(function (p) { return p.handle === handle; });
@@ -282,8 +307,8 @@
 
         var crumbBar = root.querySelector(".breadcrumb_component");
         var crumbs = root.querySelectorAll(".breadcrumb-link div");
-        if (crumbs[0]) crumbs[0].textContent = "Alla produkter";
-        if (crumbs[1]) crumbs[1].textContent = product.productType || "Produkter";
+        if (crumbs[0]) crumbs[0].textContent = uiLabel("Alla produkter", "All products");
+        if (crumbs[1]) crumbs[1].textContent = product.productType || uiLabel("Produkter", "Products");
         trimCurrentBreadcrumb(crumbBar);
         root.querySelectorAll(".breadcrumb-link").forEach(function (a, i) {
           if (i === 0) a.href = "/produkter";
@@ -311,7 +336,7 @@
           variants.forEach(function (v) {
             var opt = document.createElement("option");
             opt.value = v.id;
-            opt.textContent = v.title + (v.availableForSale ? "" : " (slut)");
+            opt.textContent = v.title + (v.availableForSale ? "" : uiLabel(" (slut)", " (sold out)"));
             opt.disabled = !v.availableForSale;
             sel.appendChild(opt);
           });
@@ -328,19 +353,22 @@
         var addBtn = root.querySelector(".is-add-to-cart-button");
         if (addBtn && !addBtn.dataset.vivaciCartBound) {
           addBtn.dataset.vivaciCartBound = "1";
-          addBtn.textContent = "Lägg i varukorg";
+          addBtn.textContent = uiLabel("Lägg i varukorg", "Add to basket");
           addBtn.addEventListener("click", function (e) {
             e.preventDefault();
             if (!selectedVariantId || !window.VivaciShopifyCart) return;
             window.VivaciShopifyCart.addVariant(selectedVariantId, quantity).then(function () {
               window.VivaciShopifyCart.openDrawer();
             }).catch(function (err) {
-              alert(err.message || "Kunde inte lägga till i varukorgen.");
+              alert(err.message || uiLabel("Kunde inte lägga till i varukorgen.", "Could not add the item to the basket."));
             });
           });
         }
 
         fillRecommendedSlider(product, data.products || []);
+        if (window.VivaciI18n && window.VivaciI18n.applyStringReplacements) {
+          window.VivaciI18n.applyStringReplacements(root);
+        }
       })
       .catch(function (err) {
         console.warn("[vivaci] Product page:", err);

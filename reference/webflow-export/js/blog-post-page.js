@@ -4,7 +4,11 @@
 (function () {
   "use strict";
 
-  var path = window.location.pathname.replace(/\/$/, "");
+  var path =
+    window.VivaciLocaleRouting && window.VivaciLocaleRouting.stripLocalePrefix
+      ? window.VivaciLocaleRouting.stripLocalePrefix(window.location.pathname)
+      : window.location.pathname.replace(/^\/en(?=\/|$)/, "");
+  path = path.replace(/\/$/, "");
   var match = path.match(/^\/nyheter\/([^/]+)$/);
   if (!match) {
     return;
@@ -14,6 +18,15 @@
   initShareButtons();
 
   function loadPost() {
+    var embedded = document.getElementById("vivaci-blog-data");
+    if (embedded && embedded.textContent) {
+      try {
+        applyPost(JSON.parse(embedded.textContent), slug);
+        return Promise.resolve();
+      } catch (_) {
+        /* fall through to the content endpoint */
+      }
+    }
     var postUrl = "/content/nyheter/" + encodeURIComponent(slug) + ".json";
     var req = window.vivaciFetchJson
       ? window.vivaciFetchJson(postUrl)

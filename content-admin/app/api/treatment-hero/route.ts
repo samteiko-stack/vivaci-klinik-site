@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { hasAdminSession } from "@/lib/admin-auth";
+import { contentWriteErrorStatus } from "@/lib/content-write-guard";
 import { getHeroImageForHref, setHeroImageForHref } from "@/lib/treatment-images-store";
 
 export async function GET(req: Request) {
@@ -34,6 +35,6 @@ export async function PUT(req: Request) {
     return NextResponse.json({ ok: true, href, imagePath });
   } catch (e) {
     const message = e instanceof Error ? e.message : "Save failed";
-    return NextResponse.json({ error: message }, { status: 400 });
+    return NextResponse.json({ error: message }, { status: contentWriteErrorStatus(e) });
   }
 }

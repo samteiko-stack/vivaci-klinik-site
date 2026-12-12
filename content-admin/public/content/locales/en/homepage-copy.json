@@ -48,20 +48,20 @@
     },
     "steps": [
       {
-        "title": "Identifiera",
-        "body": "Varje resa börjar med en personlig konsultation. Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt. Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp."
+        "title": "Identify",
+        "body": "Every journey begins with a personal consultation. We listen to your concerns, review your goals and assess the treatment area. When appropriate we use advanced diagnostics and clinical photography to understand more deeply and establish a clear baseline — not only what is visible but underlying factors affecting skin, hair, face or body."
       },
       {
-        "title": "day note",
-        "body": "Din behandling väljs och anpassas specifikt för dig. Baserat på konsultation och bedömning väljer våra specialister den mest lämpliga behandlingen, tekniken och protokollet för dina individuella behov. Varje behandling utförs med stark fokus på säkerhet, precision, komfort och naturliga resultat."
+        "title": "Treat",
+        "body": "Your treatment is chosen and tailored specifically for you. Based on consultation and assessment our specialists select the most suitable treatment, technique and protocol. Every procedure is performed with strong focus on safety, precision, comfort and natural results."
       },
       {
-        "title": "Optimera",
-        "body": "De bästa resultaten kommer ofta från att kombinera rätt behandlingar. Vivaci erbjuder ett brett utbud av avancerad teknik, medicinska behandlingar och specialistkompetens. Det gör att vi kan skapa noggrant planerade kombinationsbehandlingar som adresserar olika aspekter av samma problematik. Vi följer din utveckling och justerar behandlingsplanen vid behov för att hjälpa dig nå bästa möjliga resultat."
+        "title": "Optimise",
+        "body": "The best outcomes often come from combining the right treatments. Vivaci offers advanced technology, medical treatments and specialist expertise to create carefully planned combination protocols. We follow your progress and adjust the plan when needed."
       },
       {
-        "title": "Contain",
-        "body": "Långsiktiga resultat kräver rätt uppföljning och underhåll. Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd. Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid."
+        "title": "Maintain",
+        "body": "Long-term results need the right follow-up and maintenance. After treatment we give personal recommendations — follow-up visits, maintenance treatments, professional skincare or lifestyle advice — to help you preserve and support your results over time."
       }
     ]
   }

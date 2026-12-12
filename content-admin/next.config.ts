@@ -9,7 +9,17 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 const contentAdminRoot = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(contentAdminRoot, "..");
 
+const securityHeaders = [
+  { key: "Content-Security-Policy", value: "base-uri 'self'; frame-ancestors 'none'; object-src 'none'" },
+  { key: "X-Frame-Options", value: "DENY" },
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+  { key: "Strict-Transport-Security", value: "max-age=31536000" },
+];
+
 const nextConfig: NextConfig = {
+  poweredByHeader: false,
   outputFileTracingRoot: repoRoot,
   outputFileTracingIncludes: {
     "/api/treatment-pages": [
@@ -21,6 +31,16 @@ const nextConfig: NextConfig = {
       "./content/treatment-pages/**/*",
       "./content-admin/content/treatment-pages/**/*",
       "./content-admin/public/content/treatment-pages/**/*",
+    ],
+    "/api/site-page": [
+      "./content-admin/public/treatment-page.html",
+      "./content-admin/public/content/treatment-pages/**/*",
+      "./content-admin/public/content/locales/en/treatment-pages/**/*",
+      "./content-admin/public/content/locales/en/replacements.json",
+    ],
+    "/api/site-shell/[...segments]": [
+      "./content-admin/public/**/*.html",
+      "./content-admin/public/content/**/*.json",
     ],
     "/admin/treatment-pages": [
       "./content/treatment-pages/**/*",
@@ -62,6 +82,9 @@ const nextConfig: NextConfig = {
       "./content-admin/public/images/**/*",
       "./public/images/**/*",
     ],
+  },
+  async headers() {
+    return [{ source: "/:path*", headers: securityHeaders }];
   },
   async redirects() {
     return [

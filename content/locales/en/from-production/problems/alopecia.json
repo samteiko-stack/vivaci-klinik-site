@@ -3,35 +3,35 @@
   "slug": "alopecia",
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/alopecia",
   "name": "Alopeciaa",
-  "heroIntro": "Här förklarar vi vad alopecia är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
+  "heroIntro": "Here, we explain what alopecia is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
   "whatIsIt": "Alopecia is a common aesthetic concern for which many seek help. It can affect both the appearance of the skin and the feeling of well-being.\n\nThe condition is completely normal and affects people of all ages and with different skin types. At Vivaci Clinic, we offer medically based treatments tailored to your individual needs.",
-  "symptoms": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
-  "causes": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till alopecia och skapar en behandlingsplan baserad på din unika situation.",
-  "assessment": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.\n\nTeamet",
+  "symptoms": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
+  "causes": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to alopecia and draw up a treatment plan based on your unique situation.",
+  "assessment": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.\n\nThe team",
   "recommendedTreatments": [],
   "faqs": [
     {
-      "question": "Kan alopecia behandlas helt?",
-      "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+      "question": "Can alopecia be completely cured?",
+      "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
     },
     {
-      "question": "Hur många behandlingar behövs?",
+      "question": "How many sessions are needed?",
       "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
     },
     {
-      "question": "Finns det någon återhämtningstid?",
-      "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+      "question": "Is there a recovery period?",
+      "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
     }
   ],
   "rawSectionHeadings": [
-    "Vad är det?",
-    "Tecken & symtom",
-    "Orsaker",
-    "Hur vi bedömer det",
-    "Möt våra experter",
+    "What’s that?",
+    "Signs and symptoms",
+    "Causes",
+    "Our assessment",
+    "Meet our experts",
     "Advanced diagnostics. Personal treatments. Better results.",
-    "Därför väljer patienter Vivaci",
-    "Vanliga frågor",
+    "That is why patients choose Vivaci",
+    "Frequently asked questions",
     "Book your free consultation"
   ]
 }

@@ -4,7 +4,10 @@ import { createHash, timingSafeEqual } from "node:crypto";
 import { SignJWT, jwtVerify } from "jose";
 import { cookies } from "next/headers";
 
-const COOKIE_NAME = "vivaci_admin_session";
+const COOKIE_NAME =
+  process.env.NODE_ENV === "production"
+    ? "__Host-vivaci_admin_session"
+    : "vivaci_admin_session";
 const SESSION_SECONDS = 60 * 60 * 24 * 7;
 const ISSUER = "vivaci-content-admin";
 const AUDIENCE = "vivaci-admin";

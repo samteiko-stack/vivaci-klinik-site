@@ -9,7 +9,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { toast } from "sonner";
 import type { TreatmentPageMeta } from "@/components/TreatmentPagePicker";
 import {
@@ -29,6 +29,7 @@ import {
   type TreatmentPageDoc,
 } from "@/lib/treatment-page-schema";
 import { readResponseJson } from "@/lib/utils";
+import { ADMIN_TREATMENTS } from "@/lib/admin-routes";
 
 type TreatmentPagesContextValue = {
   pages: TreatmentPageMeta[];
@@ -66,6 +67,8 @@ export function useTreatmentPages() {
 
 export function TreatmentPagesProvider({ children }: { children: ReactNode }) {
   const router = useRouter();
+  const pathname = usePathname();
+  const isTreatmentWorkspace = pathname.startsWith(ADMIN_TREATMENTS);
   const [pages, setPages] = useState<TreatmentPageMeta[]>([]);
   const [query, setQuery] = useState("");
   const [activePageId, setActivePageId] = useState("");
@@ -76,10 +79,14 @@ export function TreatmentPagesProvider({ children }: { children: ReactNode }) {
   const [pendingPageId, setPendingPageId] = useState("");
   const [heroImagePath, setHeroImagePath] = useState("");
   const [heroImageSaved, setHeroImageSaved] = useState("");
+  const [revision, setRevision] = useState("");
 
-  const loadPages = useCallback(async () => {
+  const loadPages = useCallback(async (signal?: AbortSignal) => {
     try {
-      const res = await fetch("/api/treatment-pages", { credentials: "same-origin" });
+      const res = await fetch("/api/treatment-pages", {
+        credentials: "same-origin",
+        signal,
+      });
       if (res.status === 401) {
         router.replace("/login");
         return;
@@ -94,14 +101,24 @@ export function TreatmentPagesProvider({ children }: { children: ReactNode }) {
       setActivePageId((current) =>
         current || (list[0] ? `${list[0].category}/${list[0].slug}` : "")
       );
-    } catch {
-      toast.error("Kunde inte läsa sidlistan");
+    } catch (error) {
+      if (!signal?.aborted) {
+        toast.error(error instanceof Error ? error.message : "Kunde inte läsa sidlistan");
+      }
     }
   }, [router]);
 
   useEffect(() => {
-    void loadPages();
-  }, [loadPages]);
+    if (!isTreatmentWorkspace) {
+      setPages([]);
+      setActivePageId("");
+      setDoc(null);
+      return;
+    }
+    const controller = new AbortController();
+    void loadPages(controller.signal);
+    return () => controller.abort();
+  }, [isTreatmentWorkspace, loadPages]);
 
   const filteredPages = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -113,12 +130,13 @@ export function TreatmentPagesProvider({ children }: { children: ReactNode }) {
     );
   }, [pages, query]);
 
-  const loadPage = useCallback(async (pageId: string) => {
+  const loadPage = useCallback(async (pageId: string, signal?: AbortSignal) => {
     const [category, slug] = pageId.split("/");
     setLoadingPage(true);
     try {
       const res = await fetch(`/api/treatment-pages/${category}/${slug}`, {
         credentials: "same-origin",
+        signal,
       });
       if (res.status === 401) {
         router.replace("/login");
@@ -126,13 +144,14 @@ export function TreatmentPagesProvider({ children }: { children: ReactNode }) {
       }
       if (!res.ok) throw new Error("Not found");
       const data = await readResponseJson<TreatmentPageDoc>(res);
+      setRevision(res.headers.get("etag") ?? "");
       setDoc(ensureAllSections(data));
       setDirty(false);
       const pagePath = String(data.path ?? `/${category}/${slug}`);
       try {
         const heroRes = await fetch(
           `/api/treatment-hero?href=${encodeURIComponent(pagePath)}`,
-          { credentials: "same-origin" }
+          { credentials: "same-origin", signal }
         );
         if (heroRes.ok) {
           const heroData = await readResponseJson<{ imagePath?: string }>(heroRes);
@@ -147,18 +166,23 @@ export function TreatmentPagesProvider({ children }: { children: ReactNode }) {
         setHeroImagePath("");
         setHeroImageSaved("");
       }
-    } catch {
-      toast.error("Kunde inte läsa sidan");
-      setDoc(null);
+    } catch (error) {
+      if (!signal?.aborted) {
+        toast.error(error instanceof Error ? error.message : "Kunde inte läsa sidan");
+        setDoc(null);
+        setRevision("");
+      }
     } finally {
-      setLoadingPage(false);
+      if (!signal?.aborted) setLoadingPage(false);
     }
   }, [router]);
 
   useEffect(() => {
-    if (!activePageId) return;
-    void loadPage(activePageId);
-  }, [activePageId, loadPage]);
+    if (!isTreatmentWorkspace || !activePageId) return;
+    const controller = new AbortController();
+    void loadPage(activePageId, controller.signal);
+    return () => controller.abort();
+  }, [activePageId, isTreatmentWorkspace, loadPage]);
 
   useEffect(() => {
     const title = doc?.title?.trim();
@@ -217,6 +241,24 @@ export function TreatmentPagesProvider({ children }: { children: ReactNode }) {
         pages.find((p) => p.category === category && p.slug === slug)?.path ||
         `/${category}/${slug}`;
 
+      const payload = { ...doc };
+      const heroTitle = (payload.sections?.hero as { title?: string } | undefined)?.title;
+      if (heroTitle?.trim()) payload.title = heroTitle.trim();
+      const res = await fetch(`/api/treatment-pages/${category}/${slug}`, {
+        method: "PUT",
+        headers: {
+          "Content-Type": "application/json",
+          ...(revision ? { "If-Match": revision } : {}),
+        },
+        body: JSON.stringify(payload),
+      });
+      const json = await readResponseJson<{ error?: string }>(res);
+      if (res.status === 409) {
+        throw new Error("Sidan ändrades i en annan flik. Ladda om sidan.");
+      }
+      if (!res.ok) throw new Error(json.error ?? "Sparning misslyckades");
+      setRevision(res.headers.get("etag") ?? revision);
+
       if (heroImagePath !== heroImageSaved) {
         const heroRes = await fetch("/api/treatment-hero", {
           method: "PUT",
@@ -231,16 +273,6 @@ export function TreatmentPagesProvider({ children }: { children: ReactNode }) {
         setHeroImageSaved(heroImagePath);
       }
 
-      const payload = { ...doc };
-      const heroTitle = (payload.sections?.hero as { title?: string } | undefined)?.title;
-      if (heroTitle?.trim()) payload.title = heroTitle.trim();
-      const res = await fetch(`/api/treatment-pages/${category}/${slug}`, {
-        method: "PUT",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-      const json = await readResponseJson<{ error?: string }>(res);
-      if (!res.ok) throw new Error(json.error ?? "Sparning misslyckades");
       setDirty(false);
       toast.success("Sparat");
     } catch (e) {
@@ -248,7 +280,7 @@ export function TreatmentPagesProvider({ children }: { children: ReactNode }) {
     } finally {
       setSaving(false);
     }
-  }, [doc, activePageId, heroImagePath, heroImageSaved, pages]);
+  }, [doc, activePageId, heroImagePath, heroImageSaved, pages, revision]);
 
   const pageTitle = doc?.title ? String(doc.title) : "Välj en sida";
   const pagePath = doc?.path

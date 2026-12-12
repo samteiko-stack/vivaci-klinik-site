@@ -1,6 +1,11 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { hasAdminSession } from "@/lib/admin-auth";
-import { readSimpleContent, writeSimpleContent } from "@/lib/simple-json-store";
+import { contentWriteErrorStatus } from "@/lib/content-write-guard";
+import {
+  readSimpleContentWithRevision,
+  writeSimpleContent,
+} from "@/lib/simple-json-store";
+import { syncEnglishTranslation } from "@/lib/content-translation";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -10,8 +15,8 @@ export async function GET(_req: Request, { params }: Params) {
   }
   const { slug } = await params;
   try {
-    const data = await readSimpleContent("utbildning", slug);
-    return NextResponse.json({ slug, data });
+    const { data, revision } = await readSimpleContentWithRevision("utbildning", slug);
+    return NextResponse.json({ slug, data }, { headers: { ETag: revision } });
   } catch {
     return NextResponse.json({ error: "Not found" }, { status: 404 });
   }
@@ -32,9 +37,20 @@ export async function PUT(req: Request, { params }: Params) {
     return NextResponse.json({ error: "Invalid body" }, { status: 400 });
   }
   try {
-    await writeSimpleContent("utbildning", slug, body as Record<string, unknown>);
-    return NextResponse.json({ ok: true });
-  } catch {
-    return NextResponse.json({ error: "Save failed" }, { status: 400 });
+    const revision = await writeSimpleContent(
+      "utbildning",
+      slug,
+      body as Record<string, unknown>,
+      req.headers.get("if-match")
+    );
+    after(() =>
+      syncEnglishTranslation("utbildning", "", slug, body as Record<string, unknown>, revision)
+    );
+    return NextResponse.json({ ok: true }, { headers: { ETag: revision } });
+  } catch (error) {
+    return NextResponse.json(
+      { error: error instanceof Error ? error.message : "Save failed" },
+      { status: contentWriteErrorStatus(error) }
+    );
   }
 }

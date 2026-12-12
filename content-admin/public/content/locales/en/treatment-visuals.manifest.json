@@ -1,7 +1,7 @@
 {
   "photoshootId": "vivaci-warm-clinic",
-  "description": "One visual family for cards/heroes. Swap frames for your Freepik pack — use direct download URLs.",
-  "problemImages": "photoshoot",
+  "description": "A single visual style for cards and heroes. Swap out the frames in your Freepik pack — use direct download URLs.",
+  "problemImages": "photo shoot",
   "frames": [
     {
       "id": "frame-01",
@@ -37,7 +37,7 @@
       "id": "frame-06",
       "source": "pexels",
       "photoId": 5478164,
-      "label": "Facial treatment close-up"
+      "label": "Close-up of a facial treatment"
     }
   ],
   "freepikExamples": [
@@ -45,7 +45,7 @@
       "id": "frame-freepik-01",
       "source": "freepik",
       "url": "",
-      "label": "Paste licensed Freepik download URL here, then add to frames[]"
+      "label": "Paste the licensed Freepik download URL here, then add it to frames[]"
     }
   ]
 }

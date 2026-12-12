@@ -1,22 +1,22 @@
 {
-  "title": "Så förbereder du dig inför din första behandling",
-  "metaDescription": "Praktiska tips från Vivaci inför konsultation och behandling — så att du känner dig trygg och förberedd.",
+  "title": "How to prepare for your first treatment",
+  "metaDescription": "Practical tips from Vivaci ahead of your consultation and treatment — so that you feel confident and prepared.",
   "category": "Blog article",
-  "excerpt": "Praktiska tips från vårt team inför konsultation och behandling — så att du känner dig trygg och förberedd.",
+  "excerpt": "Practical tips from our team ahead of your consultation and treatment — so that you feel confident and prepared.",
   "date": "Feb 12, 2026",
   "readTime": "4 min read",
   "author": {
     "name": "Maria Ekström",
-    "role": "Sjuksköterska, Vivaci Klinik",
+    "role": "Nurse, Vivaci Clinic",
     "image": "/images/pexels/blog-author.jpg",
-    "bio": "Maria arbetar nära patienter inför och efter behandling och sammanfattar praktiska råd från klinikens team."
+    "bio": "Maria works closely with patients before and after treatment and summarises practical advice from the clinic’s team."
   },
   "heroImage": "/images/pexels/blog-1.jpg",
   "tags": [
-    "Första besök",
-    "Konsultation",
-    "Eftervård"
+    "First visit",
+    "Consultation",
+    "Aftercare"
   ],
-  "bodyHtml": "<p>En första behandling behöver inte kännas osäker. Med rätt förberedelse blir besöket mer avslappnat och resultatet lättare att utvärdera tillsammans.</p><p>Kom gärna utan tung makeup i behandlingsområdet, undvik alkohol dagen innan om du får injektionsbehandling, och ta med en lista över läkemedel och eventuella allergier.</p><p>Under konsultationen går vi igenom förväntningar, risker, eftervård och realistiska resultat. Du ska alltid känna dig informerad innan du tar beslut.</p><p>Efter behandlingen får du skriftliga råd. Planera gärna in lite lugn tid samma dag — särskilt om du har socialt program där synliga rodnader tillfälligt kan synas.</p>",
+  "bodyHtml": "<p>Your first treatment doesn’t have to feel daunting. With the right preparation, your appointment will be more relaxed and it will be easier for us to assess the results together.</p><p>Please avoid wearing heavy make-up in the treatment area, avoid alcohol the day before if you’re having an injection treatment, and bring a list of any medicines you’re taking and any allergies you may have.</p><p>During the consultation, we’ll go through your expectations, the risks, aftercare and realistic results. You should always feel fully informed before making a decision.</p><p>After the treatment, you’ll receive written advice. Please make sure to set aside some quiet time on the same day — especially if you have social engagements where visible redness may temporarily be noticeable.</p>",
   "slug": "forbered-dig-infor-behandling"
 }

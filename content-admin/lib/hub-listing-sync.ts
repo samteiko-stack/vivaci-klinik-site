@@ -61,7 +61,7 @@ export async function appendToContentHub(
   const cat = categories[targetIdx] as { label: string; items: HubItem[] };
   const items = Array.isArray(cat.items) ? [...cat.items] : [];
   if (items.some((row) => row.href === item.href)) {
-    return;
+    return null;
   }
   items.push({
     href: item.href,
@@ -70,5 +70,7 @@ export async function appendToContentHub(
     image: item.image ?? "",
   });
   categories[targetIdx] = { ...cat, items };
-  await writeSimpleContent(kind, slug, { ...hub, categories });
+  const data = { ...hub, categories };
+  const revision = await writeSimpleContent(kind, slug, data);
+  return { data, revision, slug };
 }

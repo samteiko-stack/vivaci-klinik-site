@@ -36,14 +36,72 @@
   }
 }
 
-/* Cross-document view transitions off — root fade caused image/logo flicker on MPA nav */
+/* Keep the old document visible while the next MPA route becomes paint-ready. */
 @view-transition {
   navigation: none;
 }
 
-/* Page body fade disabled — section/CTA content must never wait on a reveal gate */
+@keyframes vivaci-document-enter {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.div-block-302 {
+  view-transition-name: vivaci-navigation;
+}
+
+::view-transition-group(root),
+::view-transition-group(vivaci-navigation) {
+  animation-duration: var(--vivaci-motion-duration-fast);
+  animation-timing-function: var(--vivaci-motion-ease-out);
+}
+
+::view-transition-old(root) {
+  animation: none;
+}
+
+::view-transition-new(root) {
+  animation: vivaci-document-enter var(--vivaci-motion-duration-fast)
+    var(--vivaci-motion-ease-out) both;
+}
+
+::view-transition-group(vivaci-navigation) {
+  z-index: 100;
+}
+
+::view-transition-old(vivaci-navigation),
+::view-transition-new(vivaci-navigation) {
+  animation: none;
+}
+
+/*
+ * Page shell paints immediately; dynamic regions manage their own pending state.
+ * The small opacity lift softens first paint without ever hiding the page.
+ */
+@keyframes vivaci-page-enter {
+  from {
+    opacity: 0.55;
+    translate: 0 6px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
 html.vivaci-page-loading body {
   opacity: 1;
+  visibility: visible;
+}
+
+body > :is(header, section) > div {
+  animation: none;
 }
 
 /* Treatment hero: keep export placeholder hidden until JSON + image decode */
@@ -64,21 +122,33 @@ html.vivaci-page-loading .treatment-grid:empty,
 
 html.vivaci-page-ready body {
   opacity: 1;
+  visibility: visible;
 }
 
 /* Never leave a blank screen if loading class stuck (mobile / slow fonts) */
 html.vivaci-page-ready body,
 html:not(.vivaci-page-loading) body {
   opacity: 1;
+  visibility: visible;
+}
+
+/* Fallback for browsers without cross-document view transitions. */
+html.vivaci-page-leaving body > :is(header, section) > div {
+  animation: none;
+  opacity: 1;
 }
 
 @media (max-width: 991px) {
   html.vivaci-page-loading body {
     opacity: 1;
+    visibility: visible;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  body > :is(header, section) > div {
+    animation: none;
+  }
   @view-transition {
     navigation: none;
   }
@@ -90,6 +160,8 @@ html:not(.vivaci-page-loading) body {
 
   html.vivaci-page-loading body {
     opacity: 1;
+    visibility: visible;
+    animation: none;
     transition: none;
   }
 }

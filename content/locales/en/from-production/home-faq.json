@@ -1,46 +1,46 @@
 {
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/",
   "tagline": "FAQ",
-  "heading": "Vanliga frågor",
-  "intro": "Här hittar du svar på de vanligaste frågorna om bokning, behandlingar och besök hos oss.",
+  "heading": "Frequently asked questions",
+  "intro": "Answers to common questions about booking, treatments and visits.",
   "cta": {
-    "label": "Se alla frågor",
+    "label": "See all questions",
     "href": "/#vivaci-home-faq"
   },
   "items": [
     {
-      "anchorId": "vivaci-faq-bokning",
-      "question": "Hur bokar jag en konsultation?",
-      "answer": "Kontakta oss via telefon, e-post eller kontaktsidan. Konsultationen är kostnadsfri."
+      "anchorId": "vivaci-faq-booking",
+      "question": "How do I book a consultation?",
+      "answer": "Contact us by phone, email or the contact page. The consultation is free of charge."
     },
     {
-      "anchorId": "vivaci-faq-betalning",
-      "question": "Vilka betalningsalternativ erbjuder ni?",
-      "answer": "Vi accepterar kort, Swish och erbjuder delbetalning."
+      "anchorId": "vivaci-faq-payment",
+      "question": "What payment options do you offer?",
+      "answer": "We accept card, Swish and offer instalment plans."
     },
     {
-      "question": "Var ligger kliniken?",
-      "answer": "Solna Torg 3, Plan 2, 171 45 Solna — mitt i Solna Centrum."
+      "question": "Where is the clinic?",
+      "answer": "Solna Torg 3, Plan 2, 171 45 Solna — in the heart of Solna Centrum."
     },
     {
-      "question": "Gör behandlingarna ont?",
-      "answer": "De flesta behandlingar upplevs som milt obehag. Vid behov använder vi bedövning för ökad komfort."
+      "question": "Do treatments hurt?",
+      "answer": "Most treatments feel like mild discomfort. We use numbing when needed for comfort."
     },
     {
-      "question": "Hur snart ser jag resultat?",
-      "answer": "Det beror på behandlingen. Vissa resultat syns direkt, andra utvecklas under dagar till veckor."
+      "question": "How soon will I see results?",
+      "answer": "It depends on the treatment. Some results are immediate; others develop over days or weeks."
     },
     {
-      "question": "Do I need to take sick leave after treatment?",
-      "answer": "Vanligtvis inte. Många återgår till vardagen samma dag. Vi ger alltid individuella råd vid besöket."
+      "question": "Do I need time off work after treatment?",
+      "answer": "Usually not. Many return to daily life the same day. We always give individual advice at your visit."
     },
     {
-      "question": "Är behandlingarna säkra?",
-      "answer": "Vi arbetar enligt medicinska riktlinjer med godkända produkter och erfarna specialister."
+      "question": "Are treatments safe?",
+      "answer": "We follow medical guidelines with approved products and experienced specialists."
     },
     {
-      "question": "Kan jag boka om eller avboka?",
-      "answer": "Ja. Se vår sida för avbokning och återbetalning för tider, avgifter och villkor."
+      "question": "Can I reschedule or cancel?",
+      "answer": "Yes. See our cancellation and refund page for timings, fees and terms."
     }
   ]
 }

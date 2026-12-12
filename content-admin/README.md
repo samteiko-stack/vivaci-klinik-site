@@ -35,6 +35,17 @@ Copy `.env.example` to `.env.local` and set a strong password and session secret
 and its content APIs require a signed admin session. Logging out clears the
 HTTP-only session cookie.
 
-## Data
+Five failed password attempts block that client for 15 minutes. Keep a host-level
+rate limit enabled when deploying more than one server instance, because the
+application limiter is intentionally process-local.
 
-Writes only to `../content/treatment-pages/{category}/{slug}.json` (Vivaci repo).
+## Data, production writes, and translation
+
+Locally, content remains file-backed and writes are atomic. In production, set
+`DATABASE_URL` to store admin content in Neon Postgres. The marketing site reads
+the latest saved database document through `/api/site-content` and falls back to
+the bundled JSON when a document has not been edited yet.
+
+Set `DEEPL_API_KEY` to translate saved Swedish content to English after the save
+response. Only new or changed strings are sent to DeepL. The last completed
+English version remains live if translation fails.

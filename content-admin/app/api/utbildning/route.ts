@@ -1,5 +1,6 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { hasAdminSession } from "@/lib/admin-auth";
+import { contentWriteErrorStatus } from "@/lib/content-write-guard";
 import { scaffoldUtbildningCourse } from "@/lib/content-scaffolds";
 import { appendToContentHub, listHubCategoryLabels } from "@/lib/hub-listing-sync";
 import {
@@ -7,6 +8,7 @@ import {
   listSimpleContent,
 } from "@/lib/simple-json-store";
 import { isValidContentSlug } from "@/lib/slugify";
+import { syncEnglishTranslation } from "@/lib/content-translation";
 
 export async function GET() {
   if (!(await hasAdminSession())) {
@@ -42,10 +44,11 @@ export async function POST(req: Request) {
   }
   try {
     const data = scaffoldUtbildningCourse(slug, title.trim());
-    await createSimpleContent("utbildning", slug, data);
+    const revision = await createSimpleContent("utbildning", slug, data);
+    after(() => syncEnglishTranslation("utbildning", "", slug, data, revision));
     if (addToHub !== false) {
       const label = hubCategory?.trim() || "Övrigt";
-      await appendToContentHub(
+      const hubUpdate = await appendToContentHub(
         "utbildning",
         {
           href: `/utbildning/${slug}`,
@@ -55,11 +58,22 @@ export async function POST(req: Request) {
         },
         label
       );
+      if (hubUpdate) {
+        after(() =>
+          syncEnglishTranslation(
+            "utbildning",
+            "",
+            hubUpdate.slug,
+            hubUpdate.data,
+            hubUpdate.revision
+          )
+        );
+      }
     }
     return NextResponse.json({ ok: true, slug, path: `/utbildning/${slug}` });
   } catch (e) {
     const message = e instanceof Error ? e.message : "Create failed";
-    const status = message.includes("exists") ? 409 : 400;
+    const status = message.includes("exists") ? 409 : contentWriteErrorStatus(e);
     return NextResponse.json({ error: message }, { status });
   }
 }

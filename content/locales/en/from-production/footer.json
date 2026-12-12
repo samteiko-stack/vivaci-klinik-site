@@ -2,7 +2,7 @@
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/",
   "contact": {
     "address": {
-      "label": "Solna Centrum, Torg 3, Plan 2,<br>171 45 Solna",
+      "label": "Solna Centrum, Torg 3, Level 2,<br>171 45 Solna",
       "href": "https://www.google.com/maps/search/?api=1&query=Solna%20Torg%203%2C%20Plan%202%2C%20171%2045%20Solna"
     },
     "phone": {
@@ -33,26 +33,26 @@
   },
   "linkColumns": [
     {
-      "title": "Utforska",
+      "title": "Explore",
       "links": [
         {
-          "label": "Före & Efter",
+          "label": "Before & After",
           "href": "/behandlingar/hydrafacial#results"
         },
         {
-          "label": "Patientrecensioner",
+          "label": "Patient reviews",
           "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
         },
         {
-          "label": "Varumärken",
+          "label": "Brands",
           "href": "/#vivaci-home-brands"
         },
         {
-          "label": "Vanliga frågor",
+          "label": "Frequently asked questions",
           "href": "/#vivaci-home-faq"
         },
         {
-          "label": "Nyheter & tips",
+          "label": "News & tips",
           "href": "/blogg"
         },
         {
@@ -62,14 +62,14 @@
       ]
     },
     {
-      "title": "Om Vivaci",
+      "title": "About Vivaci",
       "links": [
         {
           "label": "About us",
           "href": "/om-oss"
         },
         {
-          "label": "Möt våra experter",
+          "label": "Meet our experts",
           "href": "/om-oss#vivaci-om-team"
         },
         {
@@ -77,30 +77,30 @@
           "href": "/om-oss#vivaci-om-method"
         },
         {
-          "label": "Varför Vivaci",
+          "label": "Why Vivaci",
           "href": "/om-oss#vivaci-om-values"
         },
         {
-          "label": "Patientsäkerhet",
+          "label": "Patient safety",
           "href": "/om-oss#vivaci-om-values"
         },
         {
-          "label": "Karriär",
+          "label": "Careers",
           "href": "/kontakt"
         }
       ]
     }
   ],
   "newsletter": {
-    "sectionTitle": "Nyhetsbrev",
-    "title": "Håll dig uppdaterad",
-    "description": "Få nyheter, behandlingstips och exklusiva erbjudanden från Vivaci Klinik.",
-    "placeholder": "Din e-postadress",
-    "submitLabel": "Prenumerera"
+    "sectionTitle": "Newsletter",
+    "title": "Stay updated",
+    "description": "Get news, treatment tips and exclusive offers from Vivaci Clinic.",
+    "placeholder": "Your email address",
+    "submitLabel": "Subscribe"
   },
   "legal": [
     {
-      "label": "Integritetspolicy",
+      "label": "Privacy policy",
       "href": "/integritetspolicy"
     },
     {
@@ -112,17 +112,17 @@
       "href": "/avbokning"
     },
     {
-      "label": "Franchisemöjligheter",
+      "label": "Cancellation & refunds",
       "href": "/kontakt"
     },
     {
-      "label": "Cookieinställningar",
+      "label": "Temporary admin link",
       "href": "/cookies"
     },
     {
-      "label": "Content admin",
+      "label": "Content Administrator",
       "href": "/content-admin"
     }
   ],
-  "copyright": "© 2026 Vivaci Klinik. Alla rättigheter förbehållna."
+  "copyright": "© 2026 Vivaci Clinic. All rights reserved."
 }

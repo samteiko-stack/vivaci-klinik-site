@@ -3,9 +3,10 @@
 <head>
 <style>
 html{background-color:var(--vivaci-surface-page,#fff)}
-html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
+html.vivaci-page-loading body{opacity:1;visibility:visible}
+html.vivaci-page-ready body,html:not(.vivaci-page-loading) body{opacity:1;visibility:visible}
 </style>
-<script>(function(){var r=document.documentElement,n='vivaci-internal-nav';try{if(sessionStorage.getItem(n)){r.classList.add('vivaci-page-nav');sessionStorage.removeItem(n);}}catch(e){}r.classList.add('vivaci-page-loading');})();</script>
+<script>(function(){var r=document.documentElement,n='vivaci-internal-nav';try{if(sessionStorage.getItem(n)){r.classList.add('vivaci-page-nav');sessionStorage.removeItem(n);}}catch(e){}r.classList.add('vivaci-page-loading','vivaci-nav-enter-pending');setTimeout(function(){r.classList.remove('vivaci-nav-enter-pending');},1500);})();</script>
 <script src="/js/vivaci-image.js" defer></script>
 <script src="/js/vivaci-course-enroll.js" type="text/javascript" defer></script>
 <script src="/js/vivaci-faq-accordion.js" type="text/javascript" defer></script>

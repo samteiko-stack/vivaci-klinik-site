@@ -5,7 +5,7 @@ import path from "node:path";
 import {
   joinContentPath,
   mkdirContentDir,
-  writeContentFile,
+  writeContentFileAtomically,
 } from "@/lib/fs-path";
 
 /**
@@ -26,11 +26,7 @@ export async function mirrorPublicContentJson(
     const key = target;
     if (seen.has(key)) continue;
     seen.add(key);
-    try {
-      await mkdirContentDir(path.dirname(target));
-      await writeContentFile(target, json);
-    } catch {
-      /* skip missing trees */
-    }
+    await mkdirContentDir(path.dirname(target));
+    await writeContentFileAtomically(target, json);
   }
 }

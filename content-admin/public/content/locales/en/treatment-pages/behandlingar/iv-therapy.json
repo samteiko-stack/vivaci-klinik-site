@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "category": "behandlingar",
+  "category": "treatments",
   "slug": "iv-therapy",
   "path": "/behandlingar/iv-therapy",
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/behandlingar/iv-therapy",
@@ -9,7 +9,7 @@
     "hero": {
       "enabled": true,
       "title": "IV Therapy",
-      "intro": "IV Therapy är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade experter i en lugn, exklusiv miljö.",
+      "intro": "IV Therapy is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified experts in a calm, exclusive setting.",
       "primaryCta": {
         "label": "Free Consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -21,58 +21,58 @@
     },
     "facts": {
       "enabled": true,
-      "title": "Snabba fakta",
-      "summary": "Det första steget är att boka en kostnadsfri konsultation hos oss.",
+      "title": "Quick facts",
+      "summary": "The first step is to book a free consultation with us.",
       "items": [
         {
           "label": "Treatment time",
-          "value": "30–90 min",
+          "value": "30–90 mins",
           "icon": "timer"
         },
         {
-          "label": "Återhämtning",
-          "value": "Ofta samma dag",
+          "label": "Recovery",
+          "value": "Often on the same day",
           "icon": "heart-pulse"
         },
         {
-          "label": "Smärtnivå",
-          "value": "Låg till måttlig",
+          "label": "Pain level",
+          "value": "Low to moderate",
           "icon": "bandage"
         },
         {
-          "label": "Pris",
-          "value": "fr. 1 490 kr",
+          "label": "Price",
+          "value": "from 1,490 SEK",
           "icon": "wallet"
         }
       ]
     },
     "overview": {
       "enabled": true,
-      "tagline": "Om behandlingen",
+      "tagline": "About the treatment",
       "heading": "IV Therapy",
       "blocks": [
         {
           "id": "whatIsIt",
-          "heading": "Om behandlingen",
-          "body": "IV Therapy är en avancerad behandling inom estetisk medicin som används för att förbättra hudens eller kroppens utseende och kvalitet.\n\nPå Vivaci Klinik kombinerar vi medicinsk expertis med modern teknik för att leverera säkra, naturliga resultat.",
+          "heading": "About the treatment",
+          "body": "IV Therapy is an advanced treatment in aesthetic medicine used to improve the appearance and quality of the skin or body.\n\nAt Vivaci Clinic, we combine medical expertise with modern technology to deliver safe, natural results.",
           "enabled": true
         },
         {
           "id": "symptoms",
-          "heading": "Tecken & symtom",
-          "body": "De flesta patienter upplever minimalt obehag. Vi prioriterar din komfort genom hela behandlingen.",
+          "heading": "Signs and symptoms",
+          "body": "Most patients experience minimal discomfort. We prioritise your comfort throughout the treatment.",
           "enabled": true
         },
         {
           "id": "causes",
-          "heading": "Orsaker",
+          "heading": "Causes",
           "body": "The treatment works by stimulating the body's natural repair and renewal processes.\n\nThe exact mechanism and technology are explained in detail during your consultation so that you feel safe and informed.",
           "enabled": true
         },
         {
           "id": "assessment",
-          "heading": "Hur vi bedömer det",
-          "body": "Under konsultationen bedömer vi om IV Therapy är rätt behandling för dig baserat på hudtyp, medicinsk historik och estetiska mål.",
+          "heading": "Our assessment",
+          "body": "During the consultation, we will assess whether IV Therapy is the right treatment for you, based on your skin type, medical history and aesthetic goals.",
           "enabled": true
         }
       ]
@@ -86,28 +86,28 @@
       "enabled": true,
       "items": [
         {
-          "title": "Förbättrad hudkvalitet",
-          "body": "Förbättrad hudkvalitet och synliga resultat över tid."
+          "title": "Improved skin quality",
+          "body": "Improved skin quality and visible results over time."
         },
         {
           "title": "Minimal downtime",
-          "body": "Minimal downtime och skräddarsydd plan utifrån dina mål."
+          "body": "Minimal downtime and a bespoke plan tailored to your objectives."
         },
         {
           "title": "Enjoyable experience",
-          "body": "De flesta patienter upplever minimalt obehag. Vi prioriterar din komfort genom hela behandlingen."
+          "body": "Most patients experience minimal discomfort. We prioritise your comfort throughout the treatment."
         }
       ]
     },
     "howItWorks": {
       "enabled": true,
-      "heading": "Så fungerar det",
+      "heading": "How it works",
       "body": "The treatment works by stimulating the body's natural repair and renewal processes.\n\nThe exact mechanism and technology are explained in detail during your consultation so that you feel safe and informed.",
       "steps": []
     },
     "resultsTimeline": {
       "enabled": false,
-      "heading": "Resultat över tid",
+      "heading": "Results over time",
       "items": []
     },
     "treatmentAreas": {
@@ -116,44 +116,44 @@
     },
     "faq": {
       "enabled": true,
-      "intro": "Här hittar du svar på vanliga frågor om IV Therapy. Boka gärna en kostnadsfri konsultation om du vill gå igenom dina förutsättningar.",
+      "intro": "Here you’ll find answers to frequently asked questions about IV Therapy. Please feel free to book a free consultation if you’d like to discuss your individual circumstances.",
       "methodCta": {
         "label": "Book a free consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
       },
       "items": [
         {
-          "question": "Hur lång tid tar IV Therapy?",
+          "question": "How long does IV therapy take?",
           "answer": "Processing time varies but most sessions take between 30 and 90 minutes."
         },
         {
-          "question": "När ser jag resultat?",
-          "answer": "Resultat kan synas gradvis. Tidslinjen beror på behandlingstyp och individuella förutsättningar."
+          "question": "When will I see results?",
+          "answer": "Results may become apparent gradually. The timeframe depends on the type of treatment and individual circumstances."
         },
         {
-          "question": "Hur bokar jag IV Therapy?",
-          "answer": "Kontakta Vivaci Klinik i Solna eller boka via webbplatsen. Vi börjar med en kostnadsfri konsultation där vi går igenom om IV Therapy passar dina mål och förutsättningar."
+          "question": "How do I book IV Therapy?",
+          "answer": "Please contact Vivaci Klinik in Solna or book an appointment via the website. We’ll start with a free consultation to discuss whether IV Therapy is suitable for your goals and circumstances."
         },
         {
-          "question": "Finns det återhämtningstid?",
-          "answer": "Det varierar mellan behandlingar. Vi informerar om eventuell rodnad, svullnad eller vila och ger konkret eftervård så att du vet vad som gäller efteråt."
+          "question": "Is there a recovery period?",
+          "answer": "It varies depending on the treatment. We’ll let you know about any redness, swelling or the need for rest, and provide specific aftercare instructions so that you know what to expect afterwards."
         },
         {
-          "question": "Vad kostar IV Therapy?",
-          "answer": "Priset beror på omfattning och individuell plan. Efter konsultationen får du ett tydligt prisförslag innan du bokar behandling."
+          "question": "How much does IV therapy cost?",
+          "answer": "The price depends on the scope of the treatment and your individual plan. Following the consultation, you will receive a clear quote before you book your treatment."
         }
       ]
     },
     "related": {
       "enabled": false,
-      "heading": "Relaterat",
+      "heading": "Related",
       "items": []
     },
     "beforeAfterCare": {
       "enabled": true,
-      "introBefore": "Följ instruktionerna du får vid konsultationen. Undvik sol, vissa produkter och mediciner enligt anvisning.",
+      "introBefore": "Follow the instructions you are given during your consultation. Avoid the sun, certain products and medicines as advised.",
       "before": [],
-      "introAfter": "Följ eftervårdsinstruktionerna noggrant. Undvik direkt solljus och använd rekommenderade produkter.",
+      "introAfter": "Follow the aftercare instructions carefully. Avoid direct sunlight and use the recommended products.",
       "after": []
     },
     "method": {
@@ -167,7 +167,7 @@
     },
     "quizCta": {
       "enabled": true,
-      "heading": "Osäker på vilken behandling som passar dig?",
+      "heading": "Not sure which treatment is right for you?",
       "intro": "Book a free consultation with one of our experienced therapists. We listen to your goals, assess your prerequisites and develop a plan that is tailored to you — without any compulsion to buy.",
       "primaryCta": {
         "enabled": false
@@ -180,7 +180,7 @@
     "bottomCta": {
       "enabled": true,
       "heading": "Book your free consultation",
-      "intro": "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna.",
+      "intro": "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna.",
       "primaryCta": {
         "label": "Contact us",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -188,9 +188,9 @@
     },
     "beforeAfterGallery": {
       "enabled": false,
-      "heading": "Före & Efter",
-      "intro": "Se resultat från våra behandlingar.",
-      "disclaimer": "Varje resultat är unikt och baserat på individuella förutsättningar.",
+      "heading": "Before & After",
+      "intro": "See the results of our treatments.",
+      "disclaimer": "Every result is unique and based on individual circumstances.",
       "items": []
     }
   }

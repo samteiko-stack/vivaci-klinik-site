@@ -2,24 +2,24 @@
   "version": 1,
   "slug": "hydrafacial-certifiering",
   "path": "/utbildning/hydrafacial-certifiering",
-  "title": "HydraFacial — certifiering",
-  "metaDescription": "Certifieringsutbildning HydraFacial: enhet, serum, hudtyper och examination på Vivaci.",
+  "title": "HydraFacial — certification",
+  "metaDescription": "HydraFacial certification course: the device, serums, skin types and examination at Vivaci.",
   "hero": {
-    "title": "HydraFacial — certifiering",
-    "intro": "Officiell certifieringsdag för HydraFacial — maskin, handstycken, serumval och patientflöde från konsultation till seriebehandling. Godkänd examination krävs för certifikat.",
-    "audience": "Hudterapeuter, sjuksköterskor och läkare som ska arbeta med HydraFacial på klinik. Ingen tidigare HydraFacial-erfarenhet krävs.",
+    "title": "HydraFacial — certification",
+    "intro": "Official HydraFacial certification day — the machine, handpieces, choice of serums and patient flow from consultation to a course of treatments. A pass in the examination is required to obtain the certificate.",
+    "audience": "Skin therapists, nurses and doctors who will be using HydraFacial in a clinic. No previous experience of HydraFacial is required.",
     "image": "/images/Morpheus8_0146.webp",
     "ctaPrimary": {
-      "label": "Se tillgängliga datum"
+      "label": "View available dates"
     }
   },
   "summary": {
-    "intro": "Certifiering enligt leverantörens krav med Vivacis kliniska tillägg. Examination samma dag.",
+    "intro": "Certification in accordance with the supplier’s requirements, including Vivaci’s clinical addendum. Examination on the same day.",
     "fee": "29,900 SEK",
-    "feeNote": " / deltagare exkl. moms",
-    "level": "Certifiering",
+    "feeNote": "/ participant excl. VAT",
+    "level": "Certification",
     "duration": "1 day · 10:00–16:00",
-    "location": "Vivaci Klinik, Råsundavägen 4, Solna"
+    "location": "Vivaci Clinic, Råsundavägen 4, Solna"
   },
   "dates": [
     {
@@ -34,48 +34,48 @@
     }
   ],
   "about": {
-    "html": "<p>HydraFacial är en av Vivacis mest bokade hudbehandlingar. Certifieringen säkerställer att hela teamet följer samma protokoll för säkerhet och resultat.</p>\n<h4>Moduler</h4>\n<ul role=\"list\"><li>Enhet, handstycken, filter och dagligt underhåll</li><li>Serum och boosters per hudtyp och indikation</li><li>Kontraindikationer, samtycke och foto</li><li>Praktisk examination med checklista</li></ul>\n<h4>Agenda</h4>\n<h5>10:00 – 11:30 · Teori &amp; säkerhet</h5>\n<h5>11:30 – 13:00 · Demo på patientfall</h5>\n<h5>13:00 – 14:00 · Lunch</h5>\n<h5>14:00 – 16:00 · Praktik &amp; examination</h5>\n<p>Efter godkänd nivå registreras du som certifierad behandlare och får tillgång till uppdaterade protokoll.</p>"
+    "html": "<p>HydraFacial is one of Vivaci’s most popular skincare treatments. The certification ensures that the whole team follows the same protocols for safety and results.</p>\n<h4>Modules</h4>\n<ul role=\"list\"><li>Unit, handpieces, filters and daily maintenance</li><li>Serums and boosters by skin type and indication</li><li>Contraindications, consent and photography</li><li>Practical examination with checklist</li></ul>\n<h4>Agenda</h4>\n<h5>10:00 – 11:30 · Theory &amp; safety</h5>\n<h5>11:30 – 13:00 · Demonstration of patient cases</h5>\n<h5>13:00 – 14:00 · Lunch</h5>\n<h5>14:00 – 16:00 · Practical session &amp; examination</h5>\n<p>Once you have passed the course, you will be registered as a certified practitioner and gain access to updated protocols.</p>"
   },
   "instructors": {
     "enabled": true,
-    "heading": "Instruktörer",
-    "intro": "Certifierade HydraFacial-trainers.",
+    "heading": "Instructors",
+    "intro": "Certified HydraFacial trainers.",
     "items": [
       {
         "name": "Lisa Nyström",
-        "role": "Senior hudterapeut · trainer",
+        "role": "Senior skincare therapist · trainer",
         "image": "/images/Morpheus8_0146.webp"
       },
       {
         "name": "Karin Ek",
-        "role": "Klinikansvarig hud",
+        "role": "Head of the Dermatology Clinic",
         "image": "/images/2149152764_12149152764.webp"
       }
     ]
   },
   "faq": {
     "enabled": true,
-    "intro": "Praktisk information om anmälan, certifiering och kursdagen.",
+    "intro": "Practical information about registration, certification and the course day.",
     "items": [
       {
-        "question": "Vilken behörighet krävs?",
-        "answer": "Hudterapeut, sjuksköterska eller läkare som ska arbeta med HydraFacial på klinik. Ingen tidigare HydraFacial-erfarenhet krävs."
+        "question": "What qualifications are required?",
+        "answer": "Skin therapist, nurse or doctor who will be using HydraFacial in a clinic. No previous experience of HydraFacial is required."
       },
       {
         "question": "Does the clinic already need a device?",
-        "answer": "Nej — utbildning sker på Vivacis utrustning. Inköpsstöd kan ges efter certifiering."
+        "answer": "No — training takes place on Vivaci’s equipment. Procurement support may be provided following certification."
       },
       {
-        "question": "Hur länge gäller certifikatet?",
-        "answer": "Enligt HydraFacials riktlinjer; refresher rekommenderas vart tredje år."
+        "question": "How long is the certificate valid for?",
+        "answer": "According to HydraFacial’s guidelines, a refresher treatment is recommended every three years."
       },
       {
-        "question": "Hur anmäler jag mig?",
-        "answer": "Välj ett tillfälle och klicka Anmäl nu — ange önskat datum, titel och fakturauppgifter. Vi återkommer inom två arbetsdagar."
+        "question": "How do I register?",
+        "answer": "Select a session and click ‘Register now’ — enter your preferred date, title and billing details. We’ll get back to you within two working days."
       },
       {
         "question": "Cancellation Policy",
-        "answer": "Ombokning kostnadsfritt till 14 dagar före start. Senare avbokning debiteras 50 % av avgiften."
+        "answer": "Rescheduling is free of charge up to 14 days before the start date. For cancellations made after this date, 50 per cent of the fee will be charged."
       }
     ]
   }

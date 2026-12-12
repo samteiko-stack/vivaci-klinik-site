@@ -3,9 +3,10 @@
 <head>
 <style>
 html{background-color:var(--vivaci-surface-page,#fff)}
-html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
+html.vivaci-page-loading body{opacity:1;visibility:visible}
+html.vivaci-page-ready body,html:not(.vivaci-page-loading) body{opacity:1;visibility:visible}
 </style>
-<script>(function(){var r=document.documentElement,n='vivaci-internal-nav';try{if(sessionStorage.getItem(n)){r.classList.add('vivaci-page-nav');sessionStorage.removeItem(n);}}catch(e){}r.classList.add('vivaci-page-loading');})();</script>
+<script>(function(){var r=document.documentElement,n='vivaci-internal-nav';try{if(sessionStorage.getItem(n)){r.classList.add('vivaci-page-nav');sessionStorage.removeItem(n);}}catch(e){}r.classList.add('vivaci-page-loading','vivaci-nav-enter-pending');setTimeout(function(){r.classList.remove('vivaci-nav-enter-pending');},1500);})();</script>
 <script src="/js/vivaci-image.js" defer></script>
 <script src="/js/vivaci-course-enroll.js" type="text/javascript" defer></script>
 <script src="/js/vivaci-quiz.js" type="text/javascript" defer></script>
@@ -107,8 +108,8 @@ html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
 </style>
       </div>
       <div class="w-embed w-script">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css" integrity="sha384-gAPqlBuTCdtVcYt9ocMOYWrnBZ4XSL6q+4eXqwNycOr4iFczhNKtnYhF3NEXJM51" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js" integrity="sha384-2UI1PfnXFjVMQ7/ZDEF70CR943oH3v6uZrFQGGqJYlvhh4g6z6uVktxYbOlAczav" crossorigin="anonymous" defer></script>
         <script src="js/vivaci-swiper-arrows.js" defer></script>
         <script src="js/vivaci-swiper-tuesday.js" defer></script>
       </div>
@@ -772,6 +773,7 @@ html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
             <div id="w-node-_1410c972-6f31-23be-65e8-e448831acf59-ec3ab64d" class="navbar14_button-wrapper vivaci-nav-actions" data-vivaci-nav-actions></div>
           </div>
         </nav>
+        <div class="vivaci-nav-actions-slot" data-vivaci-nav-actions-slot data-vivaci-nav-actions aria-hidden="true"></div>
         <div class="navbar14_menu-button w-nav-button">
           <div class="menu-icon2">
             <div class="menu-icon2_line-top"></div>
@@ -780,15 +782,15 @@ html.vivaci-page-loading body,html.vivaci-page-ready body{opacity:1}
             </div>
             <div class="menu-icon2_line-bottom"></div>
           </div>
-          <div data-w-id="1410c972-6f31-23be-65e8-e448831acf64" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/679bd4228fb2bc20a7594650/67e5984e79a97607f17bd571_201019_fyrberg_6408.webp" data-loop="0" data-direction="1" data-autoplay="1" data-is-ix2-target="0" data-renderer="svg" data-default-duration="0" data-duration="0" data-loading="eager"></div>
+          
         </div>
       </div>
     </div>
     <div class="div-block-343">
       <div class="code-embed w-embed w-script"><!--  GSAP Scroll-in Animation: add attribute is-div to any container to animate its immediate children.
      Children will slide up from below and blur -> sharp on enter.  -->
-        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous" defer></script>
         <script>
 document.addEventListener("DOMContentLoaded", () => {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -843,8 +845,6 @@ document.addEventListener("DOMContentLoaded", () => {
     </div>
     <div class="hide">
       <div class="w-embed w-script">
-        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
         <script>
 document.addEventListener("DOMContentLoaded", () => {
   gsap.registerPlugin(ScrollTrigger);
@@ -1159,7 +1159,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="margin-bottom margin-large">
                   <div class="max-width-medium">
                     <div class="margin-bottom margin-xsmall">
-                      <h2 class="heading-style-h4" data-vivaci-field="benefits-heading">Fördelar</h2>
+                      <h2 class="heading-style-h4" data-vivaci-field="benefits-heading" data-i18n="treatmentPage.benefits">Fördelar</h2>
                     </div>
                   </div>
                 </div>
@@ -1568,40 +1568,40 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="vivaci-trust__layout">
                   <div class="vivaci-trust__intro max-width-medium">
                     <div class="margin-bottom margin-xsmall">
-                      <h2 class="heading-style-h4 is-balanced" data-vivaci-field="trust-heading">Därför väljer patienter Vivaci</h2>
+                      <h2 class="heading-style-h4 is-balanced" data-vivaci-field="trust-heading" data-i18n="treatmentPage.trustHeading">Därför väljer patienter Vivaci</h2>
                     </div>
-                    <p class="text-size-regular text-style-muted" data-vivaci-field="trust-intro">Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård.</p>
+                    <p class="text-size-regular text-style-muted" data-vivaci-field="trust-intro" data-i18n="treatmentPage.trustIntro">Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård.</p>
                   </div>
                   <ul class="vivaci-trust__grid" data-vivaci-field="trust-list" role="list">
                     <li class="vivaci-trust__card" role="listitem">
                       <span class="vivaci-trust__index" aria-hidden="true">01</span>
-                      <h3 class="heading-style-h6">IVO-registrerad klinik</h3>
-                      <p class="text-size-small text-style-muted">Högsta standard inom patientsäkerhet och kvalitet.</p>
+                      <h3 class="heading-style-h6" data-i18n="treatmentPage.trust.0.title">IVO-registrerad klinik</h3>
+                      <p class="text-size-small text-style-muted" data-i18n="treatmentPage.trust.0.body">Högsta standard inom patientsäkerhet och kvalitet.</p>
                     </li>
                     <li class="vivaci-trust__card" role="listitem">
                       <span class="vivaci-trust__index" aria-hidden="true">02</span>
-                      <h3 class="heading-style-h6">Kvalificerade specialister</h3>
-                      <p class="text-size-small text-style-muted">Erfarna läkare och behandlare inom estetisk medicin.</p>
+                      <h3 class="heading-style-h6" data-i18n="treatmentPage.trust.1.title">Kvalificerade specialister</h3>
+                      <p class="text-size-small text-style-muted" data-i18n="treatmentPage.trust.1.body">Erfarna läkare och behandlare inom estetisk medicin.</p>
                     </li>
                     <li class="vivaci-trust__card" role="listitem">
                       <span class="vivaci-trust__index" aria-hidden="true">03</span>
-                      <h3 class="heading-style-h6">Personliga behandlingsplaner</h3>
-                      <p class="text-size-small text-style-muted">Varje plan skräddarsys efter dina unika behov.</p>
+                      <h3 class="heading-style-h6" data-i18n="treatmentPage.trust.2.title">Personliga behandlingsplaner</h3>
+                      <p class="text-size-small text-style-muted" data-i18n="treatmentPage.trust.2.body">Varje plan skräddarsys efter dina unika behov.</p>
                     </li>
                     <li class="vivaci-trust__card" role="listitem">
                       <span class="vivaci-trust__index" aria-hidden="true">04</span>
-                      <h3 class="heading-style-h6">Avancerad medicinsk teknik</h3>
-                      <p class="text-size-small text-style-muted">Ledande utrustning och evidensbaserade metoder.</p>
+                      <h3 class="heading-style-h6" data-i18n="treatmentPage.trust.3.title">Avancerad medicinsk teknik</h3>
+                      <p class="text-size-small text-style-muted" data-i18n="treatmentPage.trust.3.body">Ledande utrustning och evidensbaserade metoder.</p>
                     </li>
                     <li class="vivaci-trust__card" role="listitem">
                       <span class="vivaci-trust__index" aria-hidden="true">05</span>
-                      <h3 class="heading-style-h6">Premium produkter</h3>
-                      <p class="text-size-small text-style-muted">Vi arbetar endast med pålitliga, medicinska varumärken.</p>
+                      <h3 class="heading-style-h6" data-i18n="treatmentPage.trust.4.title">Premium produkter</h3>
+                      <p class="text-size-small text-style-muted" data-i18n="treatmentPage.trust.4.body">Vi arbetar endast med pålitliga, medicinska varumärken.</p>
                     </li>
                     <li class="vivaci-trust__card" role="listitem">
                       <span class="vivaci-trust__index" aria-hidden="true">06</span>
-                      <h3 class="heading-style-h6">Naturliga resultat</h3>
-                      <p class="text-size-small text-style-muted">Subtila förbättringar som framhäver ditt naturliga utseende.</p>
+                      <h3 class="heading-style-h6" data-i18n="treatmentPage.trust.5.title">Naturliga resultat</h3>
+                      <p class="text-size-small text-style-muted" data-i18n="treatmentPage.trust.5.body">Subtila förbättringar som framhäver ditt naturliga utseende.</p>
                     </li>
                   </ul>
                 </div>
@@ -1723,7 +1723,6 @@ document.addEventListener("DOMContentLoaded", () => {
   will-change: transform;
 }
 </style>
-                    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
                     <script>
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".faq3_list").forEach(list => {
@@ -1869,7 +1868,7 @@ document.addEventListener("DOMContentLoaded", () => {
       </div>
     </div>
     <div class="header6_background-image-wrapper">
-      <div class="image-overlay-layer"></div><img alt="" src="/images/ak/cta/cta-bottom.jpg" loading="eager" class="header6_background-image">
+      <div class="image-overlay-layer"></div><img alt="" src="/images/ak/cta/cta-bottom.jpg" loading="lazy" class="header6_background-image">
     </div>
   </header>
   <footer data-w-id="eaf596d5-08fa-abc6-50cd-8650a44560ae" class="is-section bg-dark">

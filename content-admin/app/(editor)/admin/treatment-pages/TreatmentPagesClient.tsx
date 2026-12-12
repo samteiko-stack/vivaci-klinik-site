@@ -65,7 +65,7 @@ export default function TreatmentPagesClient() {
         key={`${doc?.slug ?? "empty"}:${activeSection}`}
         className="min-h-0 flex-1"
       >
-        <div className="mr-auto flex w-full max-w-7xl flex-col gap-6 px-4 py-6 md:px-6 lg:px-8 lg:py-8">
+        <div className="mr-auto flex w-full max-w-7xl flex-col gap-6 px-4 py-6 md:px-6 lg:h-full lg:min-h-0 lg:px-8 lg:py-8">
           {loadingPage && !doc ? (
             <div className="space-y-6" aria-label="Laddar sida">
               <div className="space-y-2">
@@ -111,34 +111,33 @@ export default function TreatmentPagesClient() {
                 value={activeSection}
                 onValueChange={(value) => setActiveSection(value as SectionKey)}
                 orientation="vertical"
-                className="grid items-start gap-6 lg:grid-cols-[15rem_minmax(0,1fr)]"
+                className="grid items-start gap-6 lg:min-h-0 lg:flex-1 lg:grid-cols-[13.5rem_minmax(0,1fr)] lg:items-stretch"
               >
-                <Card className="lg:sticky lg:top-6">
-                  <CardHeader className="border-b">
-                    <CardTitle>Sektioner</CardTitle>
-                    <CardDescription>Välj vad du vill redigera.</CardDescription>
-                  </CardHeader>
-                  <CardContent>
-                    <Select
-                      value={activeSection}
-                      onValueChange={(value) => setActiveSection(value as SectionKey)}
-                    >
-                      <SelectTrigger className="w-full lg:hidden">
-                        <SelectValue>{sectionAccordionLabel(activeSection)}</SelectValue>
-                      </SelectTrigger>
-                      <SelectContent>
-                        {SECTION_ORDER.map((key) => (
-                          <SelectItem key={key} value={key}>
-                            {sectionAccordionLabel(key)}
-                          </SelectItem>
-                        ))}
-                      </SelectContent>
-                    </Select>
+                <div className="lg:flex lg:min-h-0 lg:flex-col">
+                  <div className="mb-4 px-2">
+                    <h2 className="text-sm font-semibold">Sektioner</h2>
+                    <p className="mt-1 text-xs text-muted-foreground">
+                      Välj vad du vill redigera.
+                    </p>
+                  </div>
+                  <Select
+                    value={activeSection}
+                    onValueChange={(value) => setActiveSection(value as SectionKey)}
+                  >
+                    <SelectTrigger className="w-full lg:hidden">
+                      <SelectValue>{sectionAccordionLabel(activeSection)}</SelectValue>
+                    </SelectTrigger>
+                    <SelectContent>
+                      {SECTION_ORDER.map((key) => (
+                        <SelectItem key={key} value={key}>
+                          {sectionAccordionLabel(key)}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
 
-                    <TabsList
-                      variant="line"
-                      className="hidden w-full items-stretch gap-0 lg:flex"
-                    >
+                  <div className="hidden min-h-0 flex-1 overflow-y-auto lg:block">
+                    <TabsList variant="line" className="w-full items-stretch gap-1">
                       {SECTION_ORDER.map((key) => {
                         const section = (doc.sections?.[key] ?? emptySectionDefaults(key)) as Record<
                           string,
@@ -149,7 +148,7 @@ export default function TreatmentPagesClient() {
                           <TabsTrigger
                             key={key}
                             value={key}
-                            className="min-h-9 w-full justify-between rounded-md px-2.5 text-left"
+                            className="min-h-9 w-full justify-between rounded-md px-2.5 text-left after:hidden hover:bg-background/70 data-active:bg-background! data-active:shadow-sm data-active:ring-1 data-active:ring-foreground/10"
                           >
                             <span className="truncate">{sectionAccordionLabel(key)}</span>
                             {off ? (
@@ -159,47 +158,53 @@ export default function TreatmentPagesClient() {
                         );
                       })}
                     </TabsList>
-                  </CardContent>
-                </Card>
+                  </div>
+                </div>
 
-                {SECTION_ORDER.map((key) => {
-                  const section = (doc.sections?.[key] ?? emptySectionDefaults(key)) as Record<
-                    string,
-                    unknown
-                  >;
-                  const off = section.enabled === false;
-                  return (
-                    <TabsContent key={key} value={key}>
-                      <Card>
-                        <CardHeader className="border-b bg-muted/25">
-                          <CardTitle>{sectionAccordionLabel(key)}</CardTitle>
-                          <CardDescription>
-                            {SECTION_DESCRIPTION[key] ?? "Inställningar för den här sektionen."}
-                          </CardDescription>
-                          {off ? (
-                            <CardAction>
-                              <Badge variant="outline" className="gap-1 font-normal">
-                                <EyeOff data-icon="inline-start" />
-                                Dold
-                              </Badge>
-                            </CardAction>
-                          ) : null}
-                        </CardHeader>
-                        <CardContent>
-                          <SectionForm
-                            sectionKey={key}
-                            section={section}
-                            mutateSection={mutateSection}
-                            pageTitle={doc.title}
-                            pagePath={pagePath}
-                            heroImagePath={heroImagePath}
-                            onHeroImagePathChange={key === "hero" ? setHeroImagePath : undefined}
-                          />
-                        </CardContent>
-                      </Card>
-                    </TabsContent>
-                  );
-                })}
+                <div className="min-w-0 lg:min-h-0">
+                  {SECTION_ORDER.map((key) => {
+                    const section = (doc.sections?.[key] ?? emptySectionDefaults(key)) as Record<
+                      string,
+                      unknown
+                    >;
+                    const off = section.enabled === false;
+                    return (
+                      <TabsContent
+                        key={key}
+                        value={key}
+                        className="min-w-0 lg:h-full lg:min-h-0"
+                      >
+                        <Card className="gap-0 py-0 lg:h-full lg:min-h-0">
+                          <CardHeader className="shrink-0 border-b bg-muted/25 py-4">
+                            <CardTitle>{sectionAccordionLabel(key)}</CardTitle>
+                            <CardDescription>
+                              {SECTION_DESCRIPTION[key] ?? "Inställningar för den här sektionen."}
+                            </CardDescription>
+                            {off ? (
+                              <CardAction>
+                                <Badge variant="outline" className="gap-1 font-normal">
+                                  <EyeOff data-icon="inline-start" />
+                                  Dold
+                                </Badge>
+                              </CardAction>
+                            ) : null}
+                          </CardHeader>
+                          <CardContent className="py-5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto">
+                            <SectionForm
+                              sectionKey={key}
+                              section={section}
+                              mutateSection={mutateSection}
+                              pageTitle={doc.title}
+                              pagePath={pagePath}
+                              heroImagePath={heroImagePath}
+                              onHeroImagePathChange={key === "hero" ? setHeroImagePath : undefined}
+                            />
+                          </CardContent>
+                        </Card>
+                      </TabsContent>
+                    );
+                  })}
+                </div>
               </Tabs>
             </>
           )}

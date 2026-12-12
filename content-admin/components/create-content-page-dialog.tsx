@@ -59,11 +59,15 @@ export function CreateContentPageDialog({
   const [addToHub, setAddToHub] = React.useState(true);
   const [submitting, setSubmitting] = React.useState(false);
 
-  const hubOptions = hubCategories.length
-    ? hubCategories
-    : mode === "utbildning"
-      ? ["Övrigt"]
-      : ["Nyhet"];
+  const hubOptions = React.useMemo(
+    () =>
+      hubCategories.length
+        ? hubCategories
+        : mode === "utbildning"
+          ? ["Övrigt"]
+          : ["Nyhet"],
+    [hubCategories, mode]
+  );
 
   React.useEffect(() => {
     if (!open) return;

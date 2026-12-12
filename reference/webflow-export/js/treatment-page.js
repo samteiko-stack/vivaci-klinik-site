@@ -2,7 +2,12 @@
  * Hydrates treatment-page.html from /content/treatment-pages/{category}/{slug}.json
  */
 (function () {
-  var match = window.location.pathname.match(
+  var isEnglish = /^\/en(?=\/|$)/.test(window.location.pathname);
+  var routePath =
+    window.VivaciLocaleRouting && window.VivaciLocaleRouting.stripLocalePrefix
+      ? window.VivaciLocaleRouting.stripLocalePrefix(window.location.pathname)
+      : window.location.pathname.replace(/^\/en(?=\/|$)/, "") || "/";
+  var match = routePath.match(
     /^\/(problem|behandlingar|plastikkirurgi)\/([^/]+)\/?$/
   );
   if (!match) return;
@@ -987,6 +992,9 @@
   function applyBenefits(benefits) {
     setSectionVisible("benefits", shouldShowSection("benefits", benefits || {}));
     if (!shouldShowSection("benefits", benefits || {})) return;
+    if (isEnglish) {
+      setText($('[data-vivaci-field="benefits-heading"]'), "Benefits");
+    }
     fillCards($('[data-vivaci-field="benefits-grid"]'), benefits.items, ".layout401_card-content");
   }
 
@@ -1055,6 +1063,31 @@
     "experts",
     "trust",
   ];
+  var TRUST_EN = [
+    ["IVO-registered clinic", "The highest standards in patient safety and quality."],
+    ["Qualified specialists", "Experienced doctors and practitioners in aesthetic medicine."],
+    ["Personalised treatment plans", "Each plan is tailored to your unique needs."],
+    ["Advanced medical technology", "State-of-the-art equipment and evidence-based methods."],
+    ["Premium products", "We work exclusively with trusted medical brands."],
+    ["Natural results", "Subtle enhancements that bring out your natural beauty."],
+  ];
+
+  function applyTrustLocale() {
+    if (!isEnglish) return;
+    var root = $('[data-vivaci-section="trust"]');
+    if (!root) return;
+    setText($('[data-vivaci-field="trust-heading"]', root), "Why patients choose Vivaci");
+    setText(
+      $('[data-vivaci-field="trust-intro"]', root),
+      "We combine medical expertise, advanced technology and personalised care."
+    );
+    $all(".vivaci-trust__card", root).forEach(function (card, index) {
+      var copy = TRUST_EN[index];
+      if (!copy) return;
+      setText($("h3", card), copy[0]);
+      setText($("p", card), copy[1]);
+    });
+  }
 
   function applyShellSections(sections) {
     SHELL_SECTIONS.forEach(function (key) {
@@ -1065,6 +1098,7 @@
       }
       setSectionVisible(key, true);
     });
+    applyTrustLocale();
   }
 
   function apply(data) {
@@ -1271,6 +1305,9 @@
   }
 
   function fetchTreatmentJson() {
+    if (window.__vivaciTreatmentBootstrap) {
+      return Promise.resolve(window.__vivaciTreatmentBootstrap);
+    }
     var localized = window.vivaciFetchJson
       ? window.vivaciFetchJson(url)
       : fetch(url).then(function (r) {
@@ -1310,7 +1347,10 @@
 
   function loadPage() {
     document.documentElement.classList.add("vivaci-content-pending");
-    Promise.resolve(window.__vivaciTreatmentImagesReady)
+    var imagesReady = window.__vivaciTreatmentBootstrap
+      ? Promise.resolve()
+      : Promise.resolve(window.__vivaciTreatmentImagesReady);
+    imagesReady
       .then(function () {
         return fetchTreatmentJson();
       })
@@ -1324,7 +1364,9 @@
       });
   }
 
-  if (window.vivaciOnLocaleContentReady) {
+  if (window.__vivaciTreatmentBootstrap) {
+    loadPage();
+  } else if (window.vivaciOnLocaleContentReady) {
     window.vivaciOnLocaleContentReady(loadPage);
   } else {
     loadPage();

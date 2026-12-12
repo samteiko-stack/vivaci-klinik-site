@@ -16,6 +16,18 @@
   var SKIP_SEL =
     "script, style, noscript, svg, .navbar2_component, footer.is-section.bg-dark, [data-vivaci-no-i18n]";
 
+  function siteBootstrap() {
+    if (window.__vivaciSiteBootstrap) return window.__vivaciSiteBootstrap;
+    var el = document.getElementById("vivaci-site-bootstrap");
+    if (!el || !el.textContent) return null;
+    try {
+      window.__vivaciSiteBootstrap = JSON.parse(el.textContent);
+      return window.__vivaciSiteBootstrap;
+    } catch (_) {
+      return null;
+    }
+  }
+
   function normalizeLocale(id) {
     var raw = (id || DEFAULT_LOCALE).toLowerCase().slice(0, 2);
     return SUPPORTED[raw] ? raw : DEFAULT_LOCALE;
@@ -69,8 +81,20 @@
 
   function fetchContent(path) {
     var localized = localizedContentUrl(path);
-    return fetch(localized).then(function (res) {
-      if (res.ok) return res.json();
+    var locale = getLocale();
+    var dynamicUrl =
+      "/api/site-content?path=" + encodeURIComponent(path) + "&locale=" + encodeURIComponent(locale);
+    return fetch(dynamicUrl)
+      .then(function (dynamicRes) {
+        if (dynamicRes.ok) return dynamicRes.json();
+        return fetch(localized);
+      })
+      .catch(function () {
+        return fetch(localized);
+      })
+      .then(function (res) {
+      if (res && typeof res.json === "function" && res.ok) return res.json();
+      if (res && typeof res.json !== "function") return res;
       if (localized !== path) {
         return fetch(path).then(function (fallbackRes) {
           if (!fallbackRes.ok) throw new Error(path + " " + fallbackRes.status);
@@ -191,6 +215,17 @@
   }
 
   function loadCatalog(locale) {
+    var bootstrap = siteBootstrap();
+    if (bootstrap && bootstrap.locale === locale && bootstrap.catalog) {
+      catalog = bootstrap.catalog || {};
+      replacementPairs = bootstrap.replacements || [];
+      applyAttributes(document);
+      applyStringReplacements(document);
+      document.dispatchEvent(
+        new CustomEvent("vivaci:i18n-ready", { detail: { locale: locale, t: t } })
+      );
+      return Promise.resolve(catalog);
+    }
     var url = CATALOG_BASE + locale + ".json";
     return fetch(url)
       .then(function (res) {

@@ -2,7 +2,7 @@
  * Vivaci design tokens — custom CSS source of truth.
  *
  * Beige family: exactly three steps (sync with Webflow Color scheme 1 brand-1/3/4).
- * Ink accent: --vivaci-brand-2 (#15190d) for text & strong UI — not a beige. Filled .button uses --vivaci-button-filled-bg (neutral dark).
+ * Solid text, buttons and dark surfaces share --vivaci-black.
  *
  * Rebrand: change the three hex values below + Webflow export, then run audit-design-tokens.py.
  */
@@ -13,8 +13,11 @@
   --vivaci-brand-3: var(--color-scheme-1--brand-3, #f5f2f0);
   --vivaci-brand-4: var(--color-scheme-1--brand-4, #ebe7e4);
 
-  /* Ink (olive-black) — primary text & accents; not default button fill */
-  --vivaci-brand-2: var(--color-scheme-1--brand-2, #15190d);
+  /* One solid black for text, accents, buttons and dark surfaces. */
+  --color-scheme-1--brand-2: var(--vivaci-black);
+  --_primitives---colors--neutral-darker: var(--vivaci-black);
+  --_primitives---colors--neutral-dark: var(--vivaci-black);
+  --vivaci-brand-2: var(--vivaci-black);
 
   /* Neutrals */
   --vivaci-white: var(--_primitives---colors--white, #fff);
@@ -34,7 +37,7 @@
   --vivaci-surface-deep: var(--vivaci-brand-4);
   /* Grid / inline promo tiles (e.g. treatment-finder orphan CTA) — darker than nav shell */
   --vivaci-surface-cta-tile: var(--vivaci-surface-deep);
-  --vivaci-surface-inverse: #2d2d2d;
+  --vivaci-surface-inverse: var(--vivaci-black);
   /*
    * Pairing rule — never stack adjacent beige fills (e.g. brand-1 on brand-3).
    * Cream shell (brand-1) → white callouts/fields + brand-4 border.
@@ -112,9 +115,9 @@
   --vivaci-swiper-control-border-on-dark: rgb(255 255 255 / 0.55);
   --vivaci-swiper-control-fg-on-dark: var(--vivaci-brand-2);
 
-  /* Primary button (.button) — frosted neutral dark (Webflow neutral-darkest), not brand-2 ink */
-  --vivaci-button-backdrop-blur: 5px;
-  --vivaci-button-filled-bg: color-mix(in srgb, var(--vivaci-black) 78%, transparent);
+  /* Solid primary button fill. */
+  --vivaci-button-backdrop-blur: 0px;
+  --vivaci-button-filled-bg: var(--vivaci-black);
 
   /*
    * Spacing — 4px base (Client-First–compatible steps).

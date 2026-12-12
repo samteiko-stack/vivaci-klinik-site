@@ -1,5 +1,5 @@
 {
-  "_comment": "Edit byPath values — rebuild treatment pages or run ensure_treatment_facts.py to sync.",
+  "_comment": "Edit byPath values — rebuild treatment pages or run ensure_treatment_facts.py to synchronise.",
   "defaults": {
     "behandlingar": "SEK 2,490",
     "plastikkirurgi": "SEK 45,000"

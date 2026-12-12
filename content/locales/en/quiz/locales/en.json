@@ -2,88 +2,88 @@
   "locale": "sv",
   "version": 1,
   "meta": {
-    "title": "Hitta rätt behandling",
+    "title": "Find the right treatment",
     "navUrl": "/content/from-production/nav.json"
   },
   "ui": {
     "close": "Close",
-    "back": "Tillbaka",
-    "next": "Nästa",
-    "finish": "Se mina rekommendationer",
-    "start": "Starta quizet",
-    "restart": "Gör om quizet",
-    "stepOf": "Steg {current} av {total}",
-    "selectOne": "Välj ett alternativ",
-    "selectOneAuto": "Tryck på ett alternativ för att gå vidare",
-    "selectOneVisual": "Tryck på det område som känns viktigast — du går vidare direkt.",
-    "selectMany": "Välj alla som stämmer",
-    "resultsTitle": "Dina rekommenderade behandlingar",
-    "resultsLead": "Based on your answers, we have developed treatments that may suit you. Each suggestion is based on what you have told us — a consultation always determines what is right in your case.",
-    "whyHeading": "Varför vi tror detta passar",
-    "readMore": "Läs om behandlingen",
-    "emptyResults": "Vi kunde inte matcha några behandlingar utifrån dina svar. Boka gärna en kostnadsfri konsultation så hjälper vi dig personligen.",
+    "back": "Back",
+    "next": "Next",
+    "finish": "See my recommendations",
+    "start": "Start the quiz",
+    "restart": "Take the quiz again",
+    "stepOf": "Step {current} of {total}",
+    "selectOne": "Select an option",
+    "selectOneAuto": "Tap an option to continue",
+    "selectOneVisual": "Tap the area that feels most important — you’ll move on straight away.",
+    "selectMany": "Select all that apply",
+    "resultsTitle": "Your recommended treatments",
+    "resultsLead": "Based on your answers, we have developed treatments that may be suitable for you. Each suggestion is based on the information you have provided — a consultation will always determine what is right for you.",
+    "whyHeading": "Why we think this is a good fit",
+    "readMore": "Read about the treatment",
+    "emptyResults": "We were unable to find any treatments that matched your answers. Please book a free consultation and we’ll be happy to help you personally.",
     "consultCta": "Free Consultation",
     "consultHref": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
   },
   "intro": {
     "eyebrow": "Treatment Guide",
-    "heading": "Osäker på vad du behöver?",
-    "body": "Svara på några korta frågor om dina mål och utmaningar. Vi matchar dig med behandlingar på Vivaci och förklarar varför de kan vara relevanta — utan förpliktelser.",
-    "durationHint": "Ca 2–3 minuter · 7 frågor"
+    "heading": "Not sure what you need?",
+    "body": "Answer a few short questions about your goals and challenges. We’ll match you with treatments at Vivaci and explain why they might be relevant — with no obligation.",
+    "durationHint": "Approx. 2–3 minutes · 7 questions"
   },
   "questions": [
     {
       "id": "main_goal",
       "type": "single",
       "layout": "visual",
-      "prompt": "Vad vill du främst förbättra?",
-      "subtitle": "Välj det område som känns viktigast just nu.",
+      "prompt": "What would you most like to improve?",
+      "subtitle": "Choose the area that feels most important to you right now.",
       "options": [
         {
           "id": "skin",
           "image": "/images/railway/problem-uneven-skin-tone.webp",
-          "label": "Hudton & hudproblem",
-          "hint": "Acne, Pigments, Pores, Sensitivity",
+          "label": "Skin tone &amp; skin problems",
+          "hint": "Acne, Pigmentation, Pores, Sensitivity",
           "weights": {},
           "reasons": {}
         },
         {
           "id": "aging",
           "image": "/images/railway/problem-fine-lines-wrinkles.webp",
-          "label": "Rynkor & ålder",
-          "hint": "Linjer, volym, slapp hud",
+          "label": "Wrinkles &amp; Age",
+          "hint": "Lines, volume, sagging skin",
           "weights": {},
           "reasons": {}
         },
         {
           "id": "face",
           "image": "/images/ak/treatments/dermal-fillers.png",
-          "label": "Form & uttryck",
-          "hint": "Läppar, konturer, ögon",
+          "label": "Form &amp; Expression",
+          "hint": "Lips, contours, eyes",
           "weights": {},
           "reasons": {}
         },
         {
           "id": "body",
           "image": "/images/railway/problem-body-contouring.webp",
-          "label": "Kropp & silhuett",
-          "hint": "Fett, kontur, cellulite",
+          "label": "Body &amp; silhouette",
+          "hint": "Fat, body shape, cellulite",
           "weights": {},
           "reasons": {}
         },
         {
           "id": "hair",
           "image": "/images/railway/problem-hair-loss.webp",
-          "label": "Hår & hårbotten",
-          "hint": "Håravfall, tunnare hår",
+          "label": "Hair &amp; Scalp",
+          "hint": "Hair loss, thinning hair",
           "weights": {},
           "reasons": {}
         },
         {
           "id": "surgery",
           "image": "/images/ak/treatments/liposuction.jpg",
-          "label": "Kirurgi",
-          "hint": "Permanent kirurgi",
+          "label": "Surgery",
+          "hint": "Permanent surgery",
           "weights": {},
           "reasons": {}
         }
@@ -92,21 +92,21 @@
     {
       "id": "skin_concerns",
       "type": "multi",
-      "prompt": "Vilka hudutmaningar känner du igen?",
-      "subtitle": "Välj alla som stämmer.",
+      "prompt": "Which skin problems do you recognise?",
+      "subtitle": "Select all that apply.",
       "showIf": {
         "questionId": "main_goal",
-        "optionId": "skin"
+        "optionId": "glow"
       },
       "options": [
         {
           "id": "acne",
-          "label": "Acne & breakouts",
+          "label": "Acne &amp; breakouts",
           "weights": {
             "/problem/acne": 4
           },
           "reasons": {
-            "/problem/acne": "Du beskrev acne och utbrott som ett huvudproblem."
+            "/problem/acne": "You described acne and breakouts as a major problem."
           }
         },
         {
@@ -117,72 +117,72 @@
             "/problem/scars": 2
           },
           "reasons": {
-            "/problem/acne-scars": "Du nämnde märken efter acne.",
-            "/problem/scars": "Ärrbehandling kan komplettera arbetet med hudtextur."
+            "/problem/acne-scars": "You mentioned acne scars.",
+            "/problem/scars": "Scar treatment can complement work on skin texture."
           }
         },
         {
           "id": "pigment",
-          "label": "Pigmentfläckar & ojämn hudton",
+          "label": "Pigment spots &amp; uneven skin tone",
           "weights": {
             "/problem/pigmentation": 4,
             "/problem/melasma": 3,
             "/problem/uneven-skin-tone": 3
           },
           "reasons": {
-            "/problem/pigmentation": "Du vill jämna ut pigment och fläckar.",
-            "/problem/melasma": "Melasma kräver ofta en skonsam, medicinskt anpassad plan.",
-            "/problem/uneven-skin-tone": "En mer enhetlig hudton var viktig för dig."
+            "/problem/pigmentation": "You want to even out your skin tone and reduce blemishes.",
+            "/problem/melasma": "Melasma often requires a gentle, medically tailored treatment plan.",
+            "/problem/uneven-skin-tone": "A more even skin tone was important to you."
           }
         },
         {
           "id": "pores",
-          "label": "Förstorade porer & struktur",
+          "label": "Enlarged pores &amp; skin texture",
           "weights": {
             "/problem/enlarged-pores": 4,
             "/problem/dull-skin": 2
           },
           "reasons": {
-            "/problem/enlarged-pores": "Finare porer och struktur var centralt i dina svar.",
-            "/problem/dull-skin": "Glans och lyster kan förbättras samtidigt."
+            "/problem/enlarged-pores": "Finer pores and texture were key themes in your responses.",
+            "/problem/dull-skin": "Shine and lustre can be improved at the same time."
           }
         },
         {
           "id": "redness",
-          "label": "Rodnad, känslighet & rosacea",
+          "label": "Redness, sensitivity &amp; rosacea",
           "weights": {
             "/problem/rosacea": 4,
             "/problem/sensitive-skin": 3,
             "/problem/broken-capillaries": 2
           },
           "reasons": {
-            "/problem/rosacea": "Du beskrev rodnad eller rosacea.",
-            "/problem/sensitive-skin": "Känslig hud behöver en skonsam, stabiliserande approach.",
-            "/problem/broken-capillaries": "Synliga kärl kan behandlas riktat."
+            "/problem/rosacea": "You described redness or rosacea.",
+            "/problem/sensitive-skin": "Sensitive skin needs a gentle, stabilising approach.",
+            "/problem/broken-capillaries": "Visible blood vessels can be treated in a targeted manner."
           }
         },
         {
           "id": "dry_dull",
-          "label": "Torr, tråkig eller glanslös hud",
+          "label": "Dry, dull or lacklustre skin",
           "weights": {
             "/problem/dry-skin": 4,
             "/problem/dull-skin": 4,
             "/problem/skin-quality-hydration": 3
           },
           "reasons": {
-            "/problem/dry-skin": "Du efterfrågade mer fukt och komfort.",
-            "/problem/dull-skin": "Du vill ha mer lyster i huden.",
-            "/problem/skin-quality-hydration": "Injektionsbaserad hudkvalitet kan stärka fukt och spänst."
+            "/problem/dry-skin": "You asked for more moisture and comfort.",
+            "/problem/dull-skin": "You want your skin to look more radiant.",
+            "/problem/skin-quality-hydration": "Injection-based skincare treatments can boost hydration and firmness."
           }
         },
         {
           "id": "lesions",
-          "label": "Hudförändringar jag vill ha bedömda",
+          "label": "Skin changes I would like to have assessed",
           "weights": {
             "/problem/skin-lesions": 5
           },
           "reasons": {
-            "/problem/skin-lesions": "Du vill få hudförändringar medicinskt bedömda."
+            "/problem/skin-lesions": "You would like to have skin changes assessed by a doctor."
           }
         }
       ]
@@ -190,60 +190,60 @@
     {
       "id": "aging_concerns",
       "type": "multi",
-      "prompt": "Vad stör dig mest med ålder eller rynkor?",
+      "prompt": "What bothers you most – getting older or wrinkles?",
       "showIf": {
         "questionId": "main_goal",
-        "optionId": "aging"
+        "optionId": "ageing"
       },
       "options": [
         {
           "id": "lines",
-          "label": "Fine lines & wrinkles",
+          "label": "Fine lines and wrinkles",
           "weights": {
             "/problem/fine-lines-wrinkles": 4,
             "/problem/wrinkles": 4
           },
           "reasons": {
-            "/problem/fine-lines-wrinkles": "Du fokuserade på linjer och rynkor.",
-            "/problem/wrinkles": "Rynkor i rörelse kan mjukt behandlas med injektioner."
+            "/problem/fine-lines-wrinkles": "You focused on lines and wrinkles.",
+            "/problem/wrinkles": "Dynamic wrinkles can be gently treated with injections."
           }
         },
         {
           "id": "volume",
-          "label": "Volymförlust & hängande konturer",
+          "label": "Loss of volume &amp; sagging contours",
           "weights": {
             "/problem/volume-loss": 4,
             "/problem/loose-skin": 3
           },
           "reasons": {
-            "/problem/volume-loss": "Volymförlust var central i dina svar.",
-            "/problem/loose-skin": "Slapp hud kan förbättras med stramande behandlingar."
+            "/problem/volume-loss": "Loss of volume was a key theme in your answers.",
+            "/problem/loose-skin": "Sagging skin can be improved with firming treatments."
           }
         },
         {
           "id": "eyes",
-          "label": "Ögonområdet — ringar, påsar, linjer",
+          "label": "The eye area — dark circles, puffiness, fine lines",
           "weights": {
             "/problem/dark-circles": 3,
             "/problem/eye-bags": 3,
             "/plastikkirurgi/eyelid-surgery": 2
           },
           "reasons": {
-            "/problem/dark-circles": "Mörka ringar nämnde du som concern.",
-            "/problem/eye-bags": "Påsar under ögonen var viktigt för dig.",
-            "/plastikkirurgi/eyelid-surgery": "Vid mer permanent påverkan kan ögonlocksplastik vara aktuellt."
+            "/problem/dark-circles": "You mentioned dark circles as a concern.",
+            "/problem/eye-bags": "Bags under the eyes were important to you.",
+            "/plastikkirurgi/eyelid-surgery": "In cases of more permanent damage, eyelid surgery may be an option."
           }
         },
         {
           "id": "quality",
-          "label": "Huden känns tunnare eller trött",
+          "label": "The skin feels thinner or tired",
           "weights": {
             "/problem/skin-quality-hydration": 4,
             "/problem/dull-skin": 2
           },
           "reasons": {
-            "/problem/skin-quality-hydration": "Du vill förbättra hudkvalitet och spänst.",
-            "/problem/dull-skin": "Mer lyster kan kombineras i samma plan."
+            "/problem/skin-quality-hydration": "You want to improve your skin’s quality and elasticity.",
+            "/problem/dull-skin": "More luster can be combined in the same plan."
           }
         }
       ]
@@ -251,7 +251,7 @@
     {
       "id": "face_concerns",
       "type": "multi",
-      "prompt": "Vad vill du justera i ansiktet?",
+      "prompt": "What would you like to change about your face?",
       "showIf": {
         "questionId": "main_goal",
         "optionId": "face"
@@ -259,26 +259,26 @@
       "options": [
         {
           "id": "lips",
-          "label": "Läppar & leende",
+          "label": "Lips &amp; Smiles",
           "weights": {
             "/problem/lip-enhancement": 4,
             "/problem/gummy-smile": 3
           },
           "reasons": {
-            "/problem/lip-enhancement": "Du vill forma eller ge volym åt läpparna.",
-            "/problem/gummy-smile": "Du nämnde att tandköttet syns när du ler."
+            "/problem/lip-enhancement": "You want to shape your lips or add volume to them.",
+            "/problem/gummy-smile": "You mentioned that your gums show when you smile."
           }
         },
         {
           "id": "contour",
-          "label": "Kindben, haka & konturer",
+          "label": "Cheekbones, chin &amp; contours",
           "weights": {
             "/problem/facial-contouring": 5,
             "/problem/double-chin": 3
           },
           "reasons": {
-            "/problem/facial-contouring": "Face contouring matches your definition goals.",
-            "/problem/double-chin": "Dubbelhaka kan definieras utan kirurgi i många fall."
+            "/problem/facial-contouring": "Face contouring helps you achieve your body-shaping goals.",
+            "/problem/double-chin": "In many cases, a double chin can be corrected without surgery."
           }
         },
         {
@@ -288,19 +288,19 @@
             "/problem/excessive-sweating": 5
           },
           "reasons": {
-            "/problem/excessive-sweating": "Du beskrev svett som ett problem vi kan behandla medicinskt."
+            "/problem/excessive-sweating": "You described sweating as a problem that we can treat medically."
           }
         },
         {
           "id": "skin_glow",
-          "label": "Fräschare hud överlag",
+          "label": "Overall fresher-looking skin",
           "weights": {
             "/problem/skin-quality-hydration": 3,
             "/problem/dull-skin": 3
           },
           "reasons": {
-            "/problem/skin-quality-hydration": "Hudkvalitet och hydrering stämmer med ditt önskade uttryck.",
-            "/problem/dull-skin": "Du vill ha ett piggare, mer utvilat intryck."
+            "/problem/skin-quality-hydration": "Your skin’s condition and hydration levels match your desired look.",
+            "/problem/dull-skin": "You want to look more alert and well-rested."
           }
         }
       ]
@@ -308,7 +308,7 @@
     {
       "id": "body_concerns",
       "type": "multi",
-      "prompt": "Vad vill du förbättra kring kroppen?",
+      "prompt": "What would you like to improve about your body?",
       "showIf": {
         "questionId": "main_goal",
         "optionId": "body"
@@ -316,58 +316,58 @@
       "options": [
         {
           "id": "fat",
-          "label": "Envis fett & lokala fettdepåer",
+          "label": "Stubborn fat &amp; localised fat deposits",
           "weights": {
             "/problem/stubborn-fat": 4,
             "/problem/body-contouring": 3,
             "/plastikkirurgi/liposuction": 2
           },
           "reasons": {
-            "/problem/stubborn-fat": "Envis fett var centralt i dina svar.",
-            "/problem/body-contouring": "Kroppsskulptering kan forma silhuett och kontur.",
-            "/plastikkirurgi/liposuction": "Vid större behov av reduktion kan fettsugning vara aktuellt."
+            "/problem/stubborn-fat": "Stubborn fat was a key theme in your answers.",
+            "/problem/body-contouring": "Body sculpting can shape your silhouette and contours.",
+            "/plastikkirurgi/liposuction": "If a greater degree of reduction is required, liposuction may be an option."
           }
         },
         {
           "id": "cellulite",
-          "label": "Cellulite & ojämn yta",
+          "label": "Cellulite &amp; uneven skin texture",
           "weights": {
             "/problem/cellulite": 5
           },
           "reasons": {
-            "/problem/cellulite": "Du nämnde cellulite eller gropig hud."
+            "/problem/cellulite": "You mentioned cellulite or dimpled skin."
           }
         },
         {
           "id": "loose",
-          "label": "Slapp hud efter vikt eller ålder",
+          "label": "Sagging skin due to weight loss or ageing",
           "weights": {
             "/problem/loose-skin-body": 4,
             "/problem/stretch-marks-body": 2
           },
           "reasons": {
-            "/problem/loose-skin-body": "Stramare hud på kroppen var viktigt för dig.",
-            "/problem/stretch-marks-body": "Stretchmärken kan dämpas med rätt protokoll."
+            "/problem/loose-skin-body": "Having firmer skin on your body was important to you.",
+            "/problem/stretch-marks-body": "Stretch marks can be reduced with the right treatment plan."
           }
         },
         {
           "id": "weight",
-          "label": "Vikt & livsstil",
+          "label": "Weight &amp; Lifestyle",
           "weights": {
             "/problem/overweight-weight-loss": 5
           },
           "reasons": {
-            "/problem/overweight-weight-loss": "Du sökte medicinskt stöd kring vikt."
+            "/problem/overweight-weight-loss": "You sought medical advice regarding your weight."
           }
         },
         {
           "id": "swelling",
-          "label": "Svullnad & vätskeansamling",
+          "label": "Swelling &amp; fluid retention",
           "weights": {
             "/problem/swelling-lymphatic-drainage": 4
           },
           "reasons": {
-            "/problem/swelling-lymphatic-drainage": "Lymfdränage kan minska svullnad och stödja återhämtning."
+            "/problem/swelling-lymphatic-drainage": "Lymphatic drainage can reduce swelling and aid recovery."
           }
         }
       ]
@@ -375,7 +375,7 @@
     {
       "id": "hair_concerns",
       "type": "multi",
-      "prompt": "Vad beskriver ditt hår eller hårbotten bäst?",
+      "prompt": "Which of the following best describes your hair or scalp?",
       "showIf": {
         "questionId": "main_goal",
         "optionId": "hair"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "loss",
-          "label": "Håravfall eller tunnare hår",
+          "label": "Hair loss or thinning hair",
           "weights": {
             "/problem/hair-loss": 4,
             "/problem/thinning-hair": 4,
@@ -391,20 +391,20 @@
             "/plastikkirurgi/hair-transplant": 2
           },
           "reasons": {
-            "/problem/hair-loss": "Håravfall var ditt huvudspår.",
-            "/problem/thinning-hair": "Tunnare hår kan stärkas med riktade behandlingar.",
-            "/problem/alopecia": "Fläckvis eller autoimmun håravfall kräver individuell plan.",
-            "/plastikkirurgi/hair-transplant": "Vid permanent återuppbyggnad kan transplantation vara aktuellt."
+            "/problem/hair-loss": "Hair loss was your main line of enquiry.",
+            "/problem/thinning-hair": "Thinner hair can be strengthened with targeted treatments.",
+            "/problem/alopecia": "Patchy or autoimmune hair loss requires a personalised treatment plan.",
+            "/plastikkirurgi/hair-transplant": "In cases of permanent reconstruction, a transplant may be an option."
           }
         },
         {
           "id": "unwanted",
-          "label": "Oönskat hår på kroppen",
+          "label": "Unwanted body hair",
           "weights": {
             "/problem/unwanted-hair": 5
           },
           "reasons": {
-            "/problem/unwanted-hair": "Permanent hårminskning matchar ditt mål."
+            "/problem/unwanted-hair": "Permanent hair reduction is tailored to your goals."
           }
         }
       ]
@@ -412,7 +412,7 @@
     {
       "id": "surgery_interest",
       "type": "multi",
-      "prompt": "Vilket kirurgiskt område är du nyfiken på?",
+      "prompt": "Which area of surgery are you interested in?",
       "showIf": {
         "questionId": "main_goal",
         "optionId": "surgery"
@@ -420,14 +420,14 @@
       "options": [
         {
           "id": "body_surgery",
-          "label": "Kropp — fettsugning, bukfett",
+          "label": "Body — liposuction, abdominal fat",
           "weights": {
             "/plastikkirurgi/liposuction": 4,
             "/plastikkirurgi/buccal-fat-removal": 3
           },
           "reasons": {
-            "/plastikkirurgi/liposuction": "Du utforskade kirurgisk kroppskontur.",
-            "/plastikkirurgi/buccal-fat-removal": "Kind-/bukfett kan formas kirurgiskt."
+            "/plastikkirurgi/liposuction": "You explored surgical body contouring.",
+            "/plastikkirurgi/buccal-fat-removal": "Cheek and abdominal fat can be reshaped surgically."
           }
         },
         {
@@ -438,22 +438,22 @@
             "/plastikkirurgi/eyebrow-lift": 3
           },
           "reasons": {
-            "/plastikkirurgi/eyelid-surgery": "Ögonlocksplastik passar ditt kirurgiska fokus.",
-            "/plastikkirurgi/eyebrow-lift": "Ett lyft av ögonbryn kan ge ett piggare uttryck."
+            "/plastikkirurgi/eyelid-surgery": "Eyelid surgery is in line with your surgical focus.",
+            "/plastikkirurgi/eyebrow-lift": "Raising your eyebrows can give you a more alert look."
           }
         },
         {
           "id": "other_surgery",
-          "label": "Öron, kindgropar, hårtransplantation",
+          "label": "Ears, dimples, hair transplants",
           "weights": {
             "/plastikkirurgi/otoplasty": 3,
             "/plastikkirurgi/dimples": 3,
             "/plastikkirurgi/hair-transplant": 3
           },
           "reasons": {
-            "/plastikkirurgi/otoplasty": "Öronkorrigering kan balansera profilen.",
-            "/plastikkirurgi/dimples": "Kindgropar skapas permanent med ett mindre ingrepp.",
-            "/plastikkirurgi/hair-transplant": "Hårtransplantation kan återställa hårlinjen."
+            "/plastikkirurgi/otoplasty": "Ear correction can balance the profile.",
+            "/plastikkirurgi/dimples": "Dimples can be created permanently with a minor procedure.",
+            "/plastikkirurgi/hair-transplant": "A hair transplant can restore the hairline."
           }
         }
       ]
@@ -461,13 +461,13 @@
     {
       "id": "approach",
       "type": "single",
-      "prompt": "Hur vill du helst nå ditt mål?",
-      "subtitle": "Det här hjälper oss prioritera skonsamma vs mer ingripande alternativ.",
+      "prompt": "How would you prefer to achieve your goal?",
+      "subtitle": "This helps us to prioritise less invasive options over more invasive ones.",
       "options": [
         {
           "id": "gentle",
-          "label": "Skonsamt & gradvis",
-          "hint": "Minimal downtime, bygga resultat över tid",
+          "label": "Gentle &amp; gradual",
+          "hint": "Minimal downtime, building results over time",
           "weights": {
             "/problem/skin-quality-hydration": 1,
             "/problem/dull-skin": 1
@@ -476,15 +476,15 @@
         },
         {
           "id": "balanced",
-          "label": "Balance — clear effect but everyday friendly",
-          "hint": "Kombinationer när det behövs",
+          "label": "Balance — a clean look, yet suitable for everyday wear",
+          "hint": "Combinations when needed",
           "weights": {},
           "reasons": {}
         },
         {
           "id": "definitive",
-          "label": "Tydlig förändring, även kirurgi om det passar",
-          "hint": "Jag vill överväga alla alternativ",
+          "label": "A noticeable change, including surgery if appropriate",
+          "hint": "I want to consider all the options",
           "weights": {
             "/plastikkirurgi/liposuction": 1,
             "/plastikkirurgi/eyelid-surgery": 1
@@ -493,7 +493,7 @@
         },
         {
           "id": "unsure",
-          "label": "Jag vet inte än — vill ha vägledning",
+          "label": "I don’t know yet — I’d like some advice",
           "weights": {},
           "reasons": {}
         }

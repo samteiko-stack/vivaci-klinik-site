@@ -3,67 +3,67 @@
   "slug": "cellulite",
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/problem/cellulite",
   "name": "Cellulite",
-  "heroIntro": "Här förklarar vi vad cellulite är, varför det uppstår och hur vi kan hjälpa till att förbättra hudens utseende. Du får också veta mer om olika typer av cellulite, bidragande faktorer och tillgängliga behandlingsalternativ för slätare, fastare hud.",
-  "whatIsIt": "Cellulite är ett mycket vanligt hudproblem som får huden att se ojämn eller gropig ut. Det drabbar oftast lår, rumpa, höfter och mage, men kan förekomma på andra kroppsdelar.\n\nDet uppstår när fett under huden trycker mot bindväven och skapar det karakteristiska \"apelsinhud\"-utseendet. Cellulite är helt normalt och påverkar personer i alla kroppsformer, även de som tränar regelbundet och har normal vikt.\n\nÄven om cellulite inte är ett medicinskt tillstånd väljer många att behandla det av estetiska skäl för att förbättra hudens utseende och struktur.",
-  "symptoms": "Du kan ha cellulite om du märker: gropig eller ojämn hudstruktur, apelsinhud, små fördjupningar i huden, mindre slät hud på vissa områden, förändringar på lår, rumpa, höfter eller mage.",
-  "causes": "Cellulite utvecklas till följd av flera faktorer snarare än en enda orsak.\n\nGenetik: dina gener påverkar hudtjocklek, bindvävsstruktur och fettfördelning.\n\nHormoner: hormonella förändringar, särskilt östrogen, kan påverka fettlagring och cirkulation.\n\nÅldrande: minskad kollagen och elastin gör huden tunnare och cellulite mer synlig.\n\nBindväv: strukturen och styrkan i bindväven under huden spelar stor roll.\n\nLivsstil: aktivitet, kroppssammansättning och cirkulation kan påverka, men är sällan den enda orsaken.",
-  "assessment": "Varje behandling börjar med en professionell konsultation.\n\nVi bedömer: cellulitens grad, hudkvalitet och elasticitet, kroppssammansättning, områden du vill förbättra, tidigare behandlingar och dina mål.\n\nVid behov kan vi rekommendera kroppssammansättningsanalys eller klinisk fotografering för att följa dina resultat.",
+  "heroIntro": "Here, we explain what cellulite is, why it occurs and how we can help improve the appearance of the skin. You’ll also find out more about the different types of cellulite, contributing factors and the treatment options available for smoother, firmer skin.",
+  "whatIsIt": "Cellulite is a very common skin condition that makes the skin look uneven or dimpled. It most commonly affects the thighs, bottom, hips and stomach, but can occur on other parts of the body.\n\nIt occurs when fat beneath the skin presses against the connective tissue, creating the characteristic ‘orange peel’ appearance. Cellulite is completely normal and affects people of all body shapes, even those who exercise regularly and are of a healthy weight.\n\nAlthough cellulite is not a medical condition, many people choose to treat it for aesthetic reasons to improve the appearance and texture of their skin.",
+  "symptoms": "You may have cellulite if you notice: a dimpled or uneven skin texture, orange-peel skin, small indentations in the skin, skin that is less smooth in certain areas, or changes to your thighs, bottom, hips or tummy.",
+  "causes": "Cellulite develops as a result of several factors rather than a single cause.\n\nGenetics: your genes influence skin thickness, connective tissue structure and fat distribution.\n\nHormones: hormonal changes, particularly oestrogen, can affect fat storage and circulation.\n\nAgeing: a reduction in collagen and elastin makes the skin thinner and cellulite more visible.\n\nConnective tissue: the structure and strength of the connective tissue beneath the skin play a major role.\n\nLifestyle: activity levels, body composition and circulation can all have an impact, but are rarely the sole cause.",
+  "assessment": "Every treatment begins with a professional consultation.\n\nWe assess: the severity of cellulite, skin quality and elasticity, body composition, the areas you wish to improve, previous treatments and your goals.\n\nIf necessary, we can recommend a body composition analysis or clinical photography to monitor your results.",
   "recommendedTreatments": [
     {
       "slug": "lpg-alliance",
-      "name": "kropp LPG Alliance LPG Alliance är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certi",
+      "name": "Body LPG Alliance LPG Alliance is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified",
       "url": "/behandlingar/lpg-alliance"
     },
     {
       "slug": "emtone",
-      "name": "kropp EMTONE EMTONE är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade expe",
+      "name": "Body EMTONE EMTONE is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified experts",
       "url": "/behandlingar/emtone"
     },
     {
       "slug": "carboxy-therapy-body",
-      "name": "kropp Carboxy Therapy Carboxy Therapy är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av",
+      "name": "Body Carboxy Therapy Carboxy Therapy is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by",
       "url": "/behandlingar/carboxy-therapy-body"
     },
     {
       "slug": "subcision",
-      "name": "kropp Subcision Subcision är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierad",
+      "name": "Body Subcision Subcision is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by a certified",
       "url": "/behandlingar/subcision"
     }
   ],
   "faqs": [
     {
-      "question": "Kan cellulite tas bort helt?",
-      "answer": "Cellulite kan inte alltid elimineras helt, men moderna behandlingar kan förbättra utseendet avsevärt."
+      "question": "Can cellulite be completely removed?",
+      "answer": "Cellulite cannot always be completely eliminated, but modern treatments can significantly improve its appearance."
     },
     {
-      "question": "Hur många behandlingar behöver jag?",
+      "question": "How many sessions will I need?",
       "answer": "The number of sessions depends on the degree of cellulitis and the treatment plan recommended at the consultation."
     },
     {
-      "question": "Vilken behandling är mest effektiv?",
-      "answer": "Den bästa behandlingen varierar. I många fall ger kombinationer av behandlingar mest märkbara resultat."
+      "question": "Which treatment is most effective?",
+      "answer": "The best treatment varies. In many cases, a combination of treatments produces the most noticeable results."
     },
     {
-      "question": "Finns det någon återhämtningstid?",
-      "answer": "De flesta cellulitebehandlingar har minimal downtime, men det varierar beroende på vald metod."
+      "question": "Is there a recovery period?",
+      "answer": "Most cellulite treatments involve minimal downtime, but this varies depending on the method chosen."
     },
     {
-      "question": "Kan cellulite komma tillbaka?",
-      "answer": "Cellulite kan bli mer synlig över tid på grund av åldrande och hormonella förändringar. Underhållsbehandlingar kan hjälpa."
+      "question": "Can cellulite come back?",
+      "answer": "Cellulite can become more visible over time due to ageing and hormonal changes. Maintenance treatments can help."
     }
   ],
   "rawSectionHeadings": [
-    "Vad är det?",
-    "Tecken & symtom",
-    "Orsaker",
-    "Hur vi bedömer det",
-    "Rekommenderade behandlingar",
-    "Vilken behandling passar mig?",
-    "Före & Efter",
-    "Möt våra experter",
+    "What’s that?",
+    "Signs and symptoms",
+    "Causes",
+    "Our assessment",
+    "Recommended treatments",
+    "Which treatment is right for me?",
+    "Before & After",
+    "Meet our experts",
     "Advanced diagnostics. Personal treatments. Better results.",
-    "Därför väljer patienter Vivaci",
-    "Vanliga frågor",
+    "That is why patients choose Vivaci",
+    "Frequently asked questions",
     "Book your free consultation"
   ]
 }

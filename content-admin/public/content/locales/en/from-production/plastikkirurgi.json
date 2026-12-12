@@ -1,6 +1,6 @@
 [
   {
-    "type": "plastikkirurgi",
+    "type": "cosmetic surgery",
     "path": "/plastikkirurgi/buccal-fat-removal",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/buccal-fat-removal",
     "title": "Buccal fat removal",
@@ -9,26 +9,26 @@
       "Om ingreppet": {
         "paragraphs": [
           "Abdominal fat removal means that the fat pads on the inside of the cheeks (buccal fat pads) are removed via a small incision in the oral cavity.",
-          "Målet är att skapa en mer definierad kindkontur och ett slankare ansiktsuttryck utan att påverka hudens yta utifrån.",
-          "Ingreppet utförs ofta under lokal bedövning och tar vanligtvis cirka 30–45 minuter."
+          "The aim is to create a more defined cheek contour and a slimmer facial appearance without affecting the surface of the skin from the outside.",
+          "The procedure is often carried out under local anaesthetic and usually takes around 30–45 minutes."
         ],
         "items": [],
         "children": {}
       },
       "Lämpliga kandidater": {
         "paragraphs": [
-          "Ingreppet kan passa dig som upplever rundare, fullare kinder och önskar en slankare ansiktskontur.",
-          "Du bör vara i god allmän hälsa, ha realistiska förväntningar och förstå att resultatet utvecklas över tid när svullnaden lägger sig.",
-          "Vid konsultationen bedömer kirurgen din ansiktsanatomi och om bukfettborttagning är rätt val för dig."
+          "This procedure may be suitable for you if you find your cheeks look rounder and fuller and would like a slimmer facial contour.",
+          "You should be in good general health, have realistic expectations and understand that the results will become apparent over time as the swelling subsides.",
+          "During the consultation, the surgeon will assess your facial anatomy and determine whether abdominal fat removal is the right choice for you."
         ],
         "items": [],
         "children": {}
       },
       "Konsultation": {
         "paragraphs": [
-          "Konsultationen börjar med en noggrann bedömning av ditt ansikte, kindvolym och hudkvalitet.",
-          "Vi går igenom dina mål, medicinsk historik, tidigare ingrepp och eventuella mediciner.",
-          "Du får tydlig information om förväntade resultat, risker, återhämtning och kostnad innan du fattar beslut."
+          "The consultation begins with a thorough assessment of your face, cheek volume and skin quality.",
+          "We will go through your goals, medical history, previous procedures and any medication you are taking.",
+          "You will be given clear information about expected outcomes, risks, recovery and costs before you make a decision."
         ],
         "items": [],
         "children": {}
@@ -46,71 +46,71 @@
       },
       "Återhämtning": {
         "paragraphs": [
-          "Svullnad och ömhet i kinderna är normalt de första dagarna.",
-          "De flesta återgår till vardagliga aktiviteter inom några dagar, men undvik intensiv fysisk aktivitet enligt kirurgens instruktioner.",
-          "Slutresultatet syns gradvis när svullnaden avtar — ofta inom 4–8 veckor, med fortsatt förfining upp till några månader."
+          "Swelling and tenderness in the cheeks are normal during the first few days.",
+          "Most people return to their normal daily activities within a few days, but you should avoid strenuous physical activity in accordance with your surgeon’s instructions.",
+          "The final result becomes apparent gradually as the swelling subsides — often within 4–8 weeks, with further refinement continuing for up to a few months."
         ],
         "items": [],
         "children": {}
       },
       "Före behandling": {
         "paragraphs": [
-          "Sluta röka minst 4 veckor före ingreppet (rökning försämrar läkning).",
-          "Informera oss om alla mediciner och kosttillskott — vissa kan behöva pausas.",
-          "Ät lätt före besöket om du får lokal bedövning, och planera för transport hem efteråt."
+          "Stop smoking at least 4 weeks before the procedure (smoking impairs healing).",
+          "Please let us know about any medicines and dietary supplements you are taking — you may need to stop taking some of them.",
+          "Eat a light meal before your appointment if you are having a local anaesthetic, and make arrangements for transport home afterwards."
         ],
         "items": [],
         "children": {}
       },
       "Efter behandling": {
         "paragraphs": [
-          "Följ munhygieninstruktioner noggrant och använd eventuellt munskölj enligt anvisning.",
-          "Ät mjukt kost de första dagarna och undvik intensivt tuggande.",
-          "Ta ordinerade läkemedel vid behov och kom till planerade kontroller.",
-          "Kontakta kliniken vid kraftig smärta, feber eller tecken på infektion.",
-          "Omdömen"
+          "Follow oral hygiene instructions carefully and, if necessary, use mouthwash as directed.",
+          "Eat soft foods for the first few days and avoid chewing too vigorously.",
+          "Take your prescribed medicines as and when required and attend your scheduled check-ups.",
+          "Please contact the clinic if you experience severe pain, a fever or signs of infection.",
+          "Reviews"
         ],
         "items": [],
         "children": {}
       },
       "Patientrecensioner": {
         "paragraphs": [
-          "Vad våra patienter säger",
-          "“ Fantastisk upplevelse från start till slut. Professionellt team och vackra resultat. ”",
-          "“ Mycket nöjd med min behandling. Kliniken känns exklusiv och trygg. ”",
-          "“ Bästa beslutet jag gjort. Naturliga resultat och otroligt trevlig personal. ”",
-          "Teamet"
+          "What our patients say",
+          "“ A fantastic experience from start to finish. A professional team and beautiful results. ”",
+          "“ I’m very happy with my treatment. The clinic feels exclusive and reassuring. ”",
+          "“The best decision I’ve ever made. Natural-looking results and incredibly friendly staff.”",
+          "The team"
         ],
         "items": [],
         "children": {}
       },
       "Möt våra experter": {
         "paragraphs": [
-          "Erfarna specialister inom estetisk medicin"
+          "Experienced specialists in aesthetic medicine"
         ],
         "items": [],
         "children": {
           "Dr. Anna Lindström": {
             "paragraphs": [
-              "Medicinsk direktör"
+              "Medical Director"
             ],
             "items": []
           },
           "Dr. Erik Johansson": {
             "paragraphs": [
-              "Plastikkirurg"
+              "Plastic surgeon"
             ],
             "items": []
           },
           "Sofia Bergman": {
             "paragraphs": [
-              "Hudterapeut"
+              "Skin therapist"
             ],
             "items": []
           },
           "Maria Ekström": {
             "paragraphs": [
-              "Sjuksköterska",
+              "Nurse",
               "Our method"
             ],
             "items": []
@@ -120,25 +120,25 @@
       "Avancerad diagnostik. Personliga behandlingar. Bättre resultat.": {
         "paragraphs": [
           "At Vivaci every journey starts with a consultation. We take time to understand your concerns, assess your needs and find the most suitable approach for you.",
-          "Varje resa börjar med en personlig konsultation.",
-          "Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt.",
-          "Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp.",
-          "Din behandling väljs och anpassas specifikt för dig.",
+          "Every journey begins with a personal consultation.",
+          "We listen to your concerns, discuss your goals and assess the area to be treated. Where appropriate, we use advanced diagnostic techniques and clinical photography to gain a deeper understanding and establish a clear starting point.",
+          "This enables us to identify not only what is visible, but also underlying factors that may affect your skin, hair, face or body.",
+          "Your treatment is selected and tailored specifically for you.",
           "Based on consultation and assessment, our specialists select the most appropriate treatment, technology and protocol for your individual needs. Each treatment is performed with a strong focus on safety, precision, comfort and natural results.",
-          "De bästa resultaten kommer ofta från att kombinera rätt behandlingar.",
-          "Vivaci erbjuder ett brett utbud av avancerad teknik, medicinska behandlingar och specialistkompetens. Det gör att vi kan skapa noggrant planerade kombinationsbehandlingar som adresserar olika aspekter av samma problematik.",
-          "Vi följer din utveckling och justerar behandlingsplanen vid behov för att hjälpa dig nå bästa möjliga resultat.",
-          "Långsiktiga resultat kräver rätt uppföljning och underhåll.",
-          "Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd.",
-          "Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid.",
-          "Varför Vivaci"
+          "The best results often come from combining the right treatments.",
+          "Vivaci offers a wide range of advanced technology, medical treatments and specialist expertise. This enables us to create carefully planned combination treatments that address different aspects of the same condition.",
+          "We’ll monitor your progress and adjust your treatment plan as necessary to help you achieve the best possible results.",
+          "Long-term results require proper monitoring and maintenance.",
+          "Following your treatment, we’ll provide personalised recommendations based on your needs and progress. These may include follow-up appointments, maintenance treatments, professional skincare or lifestyle advice.",
+          "Our aim is not only to improve your current situation, but also to help you maintain and build on your progress over time.",
+          "Why Vivaci"
         ],
         "items": [],
         "children": {}
       },
       "Därför väljer patienter Vivaci": {
         "paragraphs": [
-          "Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård."
+          "We combine medical expertise, advanced technology and personalised care."
         ],
         "items": [
           "01 IVO registered clinic Highest standards in patient safety and quality."
@@ -146,7 +146,7 @@
         "children": {
           "IVO-registrerad klinik": {
             "paragraphs": [
-              "Högsta standard inom patientsäkerhet och kvalitet."
+              "The highest standards in patient safety and quality."
             ],
             "items": [
               "02 Qualified specialists Experienced doctors and practitioners in the field of aesthetic medicine."
@@ -154,7 +154,7 @@
           },
           "Kvalificerade specialister": {
             "paragraphs": [
-              "Erfarna läkare och behandlare inom estetisk medicin."
+              "Experienced doctors and practitioners in the field of aesthetic medicine."
             ],
             "items": [
               "03 Personalized treatment plans Each plan is tailored to your unique needs."
@@ -162,7 +162,7 @@
           },
           "Personliga behandlingsplaner": {
             "paragraphs": [
-              "Varje plan skräddarsys efter dina unika behov."
+              "Each plan is tailored to your unique needs."
             ],
             "items": [
               "04 Advanced Medical Technology Leading-edge equipment and evidence-based methods."
@@ -170,7 +170,7 @@
           },
           "Avancerad medicinsk teknik": {
             "paragraphs": [
-              "Ledande utrustning och evidensbaserade metoder."
+              "State-of-the-art equipment and evidence-based methods."
             ],
             "items": [
               "05 Premium Products We only work with trusted medical brands."
@@ -178,7 +178,7 @@
           },
           "Premium produkter": {
             "paragraphs": [
-              "Vi arbetar endast med pålitliga, medicinska varumärken."
+              "We work exclusively with reliable, medical brands."
             ],
             "items": [
               "06 Natural Results Subtle enhancements that enhance your natural appearance."
@@ -186,7 +186,7 @@
           },
           "Naturliga resultat": {
             "paragraphs": [
-              "Subtila förbättringar som framhäver ditt naturliga utseende.",
+              "Subtle enhancements that bring out your natural beauty.",
               "FAQ"
             ],
             "items": []
@@ -195,18 +195,18 @@
       },
       "Vanliga frågor": {
         "paragraphs": [
-          "Det är ett kirurgiskt ingrepp där fettkuddarna på insidan av kinderna avlägsnas för att skapa en slankare, mer konturerad ansiktsform.",
-          "Den borttagna fettvävnaden kommer inte tillbaka. Viktförändringar och naturligt åldrande kan dock påverka ansiktets utseende över tid.",
-          "Incisionen görs på insidan av munnen, så inga synliga ärr syns utvändigt på ansiktet.",
-          "De flesta kan återgå till vardagen inom några dagar. Svullnad kan kvarstå i 1–2 veckor, och slutresultatet utvecklas gradvis över flera veckor.",
-          "Ja, det kan ofta kombineras med till exempel fettsugning eller ansiktskonturering. Vi planerar detta individuellt vid konsultation."
+          "It is a surgical procedure in which the fat pads on the inside of the cheeks are removed to create a slimmer, more contoured facial shape.",
+          "The removed fat tissue will not return. However, changes in weight and natural ageing can affect the appearance of the face over time.",
+          "The incision is made inside the mouth, so there are no visible scars on the outside of the face.",
+          "Most people can return to their normal routine within a few days. Swelling may persist for 1–2 weeks, and the final result develops gradually over several weeks.",
+          "Yes, it can often be combined with, for example, liposuction or facial contouring. We plan this on an individual basis during the consultation."
         ],
         "items": [],
         "children": {}
       },
       "Boka din kostnadsfria konsultation": {
         "paragraphs": [
-          "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna."
+          "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna."
         ],
         "items": [],
         "children": {}
@@ -216,73 +216,73 @@
     "factsSummary": "",
     "faqs": [
       {
-        "question": "Vad är bukfettborttagning?",
-        "answer": "Det är ett kirurgiskt ingrepp där fettkuddarna på insidan av kinderna avlägsnas för att skapa en slankare, mer konturerad ansiktsform."
+        "question": "What is abdominal fat removal?",
+        "answer": "It is a surgical procedure in which the fat pads on the inside of the cheeks are removed to create a slimmer, more contoured facial shape."
       },
       {
-        "question": "Är resultatet permanent?",
-        "answer": "Den borttagna fettvävnaden kommer inte tillbaka. Viktförändringar och naturligt åldrande kan dock påverka ansiktets utseende över tid."
+        "question": "Are the results permanent?",
+        "answer": "The removed fat tissue will not return. However, changes in weight and natural ageing can affect the appearance of the face over time."
       },
       {
-        "question": "Syns det ärr efter ingreppet?",
-        "answer": "Incisionen görs på insidan av munnen, så inga synliga ärr syns utvändigt på ansiktet."
+        "question": "Will there be any scars after the procedure?",
+        "answer": "The incision is made inside the mouth, so there are no visible scars on the outside of the face."
       },
       {
-        "question": "Hur lång är återhämtningen?",
-        "answer": "De flesta kan återgå till vardagen inom några dagar. Svullnad kan kvarstå i 1–2 veckor, och slutresultatet utvecklas gradvis över flera veckor."
+        "question": "How long does recovery take?",
+        "answer": "Most people can return to their normal routine within a few days. Swelling may persist for 1–2 weeks, and the final result develops gradually over several weeks."
       },
       {
-        "question": "Kan bukfettborttagning kombineras med andra ingrepp?",
-        "answer": "Ja, det kan ofta kombineras med till exempel fettsugning eller ansiktskonturering. Vi planerar detta individuellt vid konsultation."
+        "question": "Can abdominal fat removal be combined with other procedures?",
+        "answer": "Yes, it can often be combined with, for example, liposuction or facial contouring. We plan this on an individual basis during the consultation."
       }
     ],
     "related": [],
     "rawSectionHeadings": [
-      "Om ingreppet",
-      "Lämpliga kandidater",
-      "Konsultation",
-      "Ingreppssteg",
-      "Återhämtning",
-      "Före behandling",
-      "Efter behandling",
-      "Patientrecensioner",
-      "Möt våra experter",
+      "About the procedure",
+      "Suitable candidates",
+      "Consultation",
+      "Intervention steps",
+      "Recovery",
+      "Before treatment",
+      "After treatment",
+      "Patient reviews",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
   {
-    "type": "plastikkirurgi",
+    "type": "cosmetic surgery",
     "path": "/plastikkirurgi/dimples",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/dimples",
     "title": "Dimple creation",
-    "heroIntro": "Gropbildning är ett kirurgiskt ingrepp som skapar naturliga kindergropar för ett leende med mer karaktär och symmetri. På Vivaci Klinik i Solna planeras varje ingrepp individuellt för att passa ditt ansikte.",
+    "heroIntro": "Dimple creation is a surgical procedure that creates natural dimples on the cheeks for a smile with more character and symmetry. At Vivaci Clinic in Solna, every procedure is planned individually to suit your face.",
     "sections": {
       "Om ingreppet": {
         "paragraphs": [
-          "Kindergropar skapas genom att kirurgen formar en liten förbindelse mellan huden och kindmuskeln.",
-          "När du ler dras huden försiktigt inåt och en naturlig grop uppstår.",
-          "Ingreppet utförs vanligtvis under lokal bedövning och tar cirka 20–30 minuter."
+          "Cheek dimples are created by the surgeon forming a small connection between the skin and the cheek muscle.",
+          "When you smile, the skin is gently pulled inwards and a natural dimple appears.",
+          "The procedure is usually carried out under local anaesthetic and takes around 20–30 minutes."
         ],
         "items": [],
         "children": {}
       },
       "Lämpliga kandidater": {
         "paragraphs": [
-          "Ingreppet passar dig som önskar permanenta, naturliga kindergropar och har realistiska förväntningar på resultatet.",
-          "Du bör vara i god hälsa och förstå att gropar syns tydligast när du ler eller rör ansiktsmusklerna.",
-          "Vid konsultationen bedömer kirurgen ansiktsanatomi, hudkvalitet och var gropar bäst placeras."
+          "This procedure is suitable for anyone who wants permanent, natural-looking dimples and has realistic expectations of the results.",
+          "You should be in good health and understand that dimples are most visible when you smile or move your facial muscles.",
+          "During the consultation, the surgeon assesses the facial anatomy, skin quality and the best places to position the dimples."
         ],
         "items": [],
         "children": {}
       },
       "Konsultation": {
         "paragraphs": [
-          "Vi diskuterar önskad gropform, placering och symmetri utifrån ditt ansikte.",
-          "Kirurgen förklarar hur ingreppet utförs, förväntad läkning och vilka resultat som är realistiska.",
-          "Du får information om risker, eftervård och kostnad innan du bestämmer dig."
+          "We’ll discuss the desired shape, placement and symmetry of the dimple, taking your face into account.",
+          "The surgeon explains how the procedure is carried out, the expected recovery and what results are realistic.",
+          "You will be given information about the risks, aftercare and costs before you make your decision."
         ],
         "items": [],
         "children": {}
@@ -300,71 +300,71 @@
       },
       "Återhämtning": {
         "paragraphs": [
-          "Lätt svullnad och ömhet kan förekomma de första dagarna.",
-          "De flesta återgår till vardagen inom 1–2 dagar.",
-          "Gropar kan initialt synas även i vila men blir mer naturliga när svullnad lagt sig — slutresultatet bedöms ofta efter några veckor."
+          "Mild swelling and tenderness may occur during the first few days.",
+          "Most people return to their normal routine within 1–2 days.",
+          "Indentations may initially be visible even at rest, but they become more natural as the swelling subsides — the final result is often assessed after a few weeks."
         ],
         "items": [],
         "children": {}
       },
       "Före behandling": {
         "paragraphs": [
-          "Informera oss om mediciner, allergier och tidigare ingrepp i ansiktet.",
-          "Undvik blodförtunnande preparat enligt instruktion från kirurgen.",
-          "Kom utan smink på behandlingsområdet."
+          "Please let us know about any medication you are taking, any allergies you have and any previous facial procedures.",
+          "Avoid taking blood-thinning medication as instructed by your surgeon.",
+          "Please arrive with no make-up on the treatment area."
         ],
         "items": [],
         "children": {}
       },
       "Efter behandling": {
         "paragraphs": [
-          "Håll området rent och följ munhygieninstruktioner.",
-          "Undvik intensiv fysisk aktivitet och tryck mot kinderna de första dagarna.",
-          "Ät mjukt kost och undvik att röra området i onödan.",
-          "Kontakta kliniken vid ovanlig smärta, rodnad eller tecken på infektion.",
-          "Omdömen"
+          "Keep the area clean and follow the oral hygiene instructions.",
+          "Avoid strenuous physical activity and pressure on your cheeks for the first few days.",
+          "Eat soft foods and avoid touching the area unnecessarily.",
+          "Please contact the clinic if you experience unusual pain, redness or signs of infection.",
+          "Reviews"
         ],
         "items": [],
         "children": {}
       },
       "Patientrecensioner": {
         "paragraphs": [
-          "Vad våra patienter säger",
-          "“ Fantastisk upplevelse från start till slut. Professionellt team och vackra resultat. ”",
-          "“ Mycket nöjd med min behandling. Kliniken känns exklusiv och trygg. ”",
-          "“ Bästa beslutet jag gjort. Naturliga resultat och otroligt trevlig personal. ”",
-          "Teamet"
+          "What our patients say",
+          "“ A fantastic experience from start to finish. A professional team and beautiful results. ”",
+          "“ I’m very happy with my treatment. The clinic feels exclusive and reassuring. ”",
+          "“The best decision I’ve ever made. Natural-looking results and incredibly friendly staff.”",
+          "The team"
         ],
         "items": [],
         "children": {}
       },
       "Möt våra experter": {
         "paragraphs": [
-          "Erfarna specialister inom estetisk medicin"
+          "Experienced specialists in aesthetic medicine"
         ],
         "items": [],
         "children": {
           "Dr. Anna Lindström": {
             "paragraphs": [
-              "Medicinsk direktör"
+              "Medical Director"
             ],
             "items": []
           },
           "Dr. Erik Johansson": {
             "paragraphs": [
-              "Plastikkirurg"
+              "Plastic surgeon"
             ],
             "items": []
           },
           "Sofia Bergman": {
             "paragraphs": [
-              "Hudterapeut"
+              "Skin therapist"
             ],
             "items": []
           },
           "Maria Ekström": {
             "paragraphs": [
-              "Sjuksköterska",
+              "Nurse",
               "Our method"
             ],
             "items": []
@@ -374,25 +374,25 @@
       "Avancerad diagnostik. Personliga behandlingar. Bättre resultat.": {
         "paragraphs": [
           "At Vivaci every journey starts with a consultation. We take time to understand your concerns, assess your needs and find the most suitable approach for you.",
-          "Varje resa börjar med en personlig konsultation.",
-          "Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt.",
-          "Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp.",
-          "Din behandling väljs och anpassas specifikt för dig.",
+          "Every journey begins with a personal consultation.",
+          "We listen to your concerns, discuss your goals and assess the area to be treated. Where appropriate, we use advanced diagnostic techniques and clinical photography to gain a deeper understanding and establish a clear starting point.",
+          "This enables us to identify not only what is visible, but also underlying factors that may affect your skin, hair, face or body.",
+          "Your treatment is selected and tailored specifically for you.",
           "Based on consultation and assessment, our specialists select the most appropriate treatment, technology and protocol for your individual needs. Each treatment is performed with a strong focus on safety, precision, comfort and natural results.",
-          "De bästa resultaten kommer ofta från att kombinera rätt behandlingar.",
-          "Vivaci erbjuder ett brett utbud av avancerad teknik, medicinska behandlingar och specialistkompetens. Det gör att vi kan skapa noggrant planerade kombinationsbehandlingar som adresserar olika aspekter av samma problematik.",
-          "Vi följer din utveckling och justerar behandlingsplanen vid behov för att hjälpa dig nå bästa möjliga resultat.",
-          "Långsiktiga resultat kräver rätt uppföljning och underhåll.",
-          "Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd.",
-          "Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid.",
-          "Varför Vivaci"
+          "The best results often come from combining the right treatments.",
+          "Vivaci offers a wide range of advanced technology, medical treatments and specialist expertise. This enables us to create carefully planned combination treatments that address different aspects of the same condition.",
+          "We’ll monitor your progress and adjust your treatment plan as necessary to help you achieve the best possible results.",
+          "Long-term results require proper monitoring and maintenance.",
+          "Following your treatment, we’ll provide personalised recommendations based on your needs and progress. These may include follow-up appointments, maintenance treatments, professional skincare or lifestyle advice.",
+          "Our aim is not only to improve your current situation, but also to help you maintain and build on your progress over time.",
+          "Why Vivaci"
         ],
         "items": [],
         "children": {}
       },
       "Därför väljer patienter Vivaci": {
         "paragraphs": [
-          "Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård."
+          "We combine medical expertise, advanced technology and personalised care."
         ],
         "items": [
           "01 IVO registered clinic Highest standards in patient safety and quality."
@@ -400,7 +400,7 @@
         "children": {
           "IVO-registrerad klinik": {
             "paragraphs": [
-              "Högsta standard inom patientsäkerhet och kvalitet."
+              "The highest standards in patient safety and quality."
             ],
             "items": [
               "02 Qualified specialists Experienced doctors and practitioners in the field of aesthetic medicine."
@@ -408,7 +408,7 @@
           },
           "Kvalificerade specialister": {
             "paragraphs": [
-              "Erfarna läkare och behandlare inom estetisk medicin."
+              "Experienced doctors and practitioners in the field of aesthetic medicine."
             ],
             "items": [
               "03 Personalized treatment plans Each plan is tailored to your unique needs."
@@ -416,7 +416,7 @@
           },
           "Personliga behandlingsplaner": {
             "paragraphs": [
-              "Varje plan skräddarsys efter dina unika behov."
+              "Each plan is tailored to your unique needs."
             ],
             "items": [
               "04 Advanced Medical Technology Leading-edge equipment and evidence-based methods."
@@ -424,7 +424,7 @@
           },
           "Avancerad medicinsk teknik": {
             "paragraphs": [
-              "Ledande utrustning och evidensbaserade metoder."
+              "State-of-the-art equipment and evidence-based methods."
             ],
             "items": [
               "05 Premium Products We only work with trusted medical brands."
@@ -432,7 +432,7 @@
           },
           "Premium produkter": {
             "paragraphs": [
-              "Vi arbetar endast med pålitliga, medicinska varumärken."
+              "We work exclusively with reliable, medical brands."
             ],
             "items": [
               "06 Natural Results Subtle enhancements that enhance your natural appearance."
@@ -440,7 +440,7 @@
           },
           "Naturliga resultat": {
             "paragraphs": [
-              "Subtila förbättringar som framhäver ditt naturliga utseende.",
+              "Subtle enhancements that bring out your natural beauty.",
               "FAQ"
             ],
             "items": []
@@ -449,18 +449,18 @@
       },
       "Vanliga frågor": {
         "paragraphs": [
-          "Ja, gropbildning skapar en permanent förbindelse. Gropar syns tydligast när du ler, vilket efterliknar naturliga kindergropar.",
-          "Gropar är oftast mest synliga när du ler eller rör ansiktsmusklerna. I vila kan de vara subtila eller knappt synliga, beroende på anatomi.",
-          "Ingreppet utförs under lokal bedövning, så du ska inte känna smärta under proceduren. Lätt ömhet efteråt är normalt.",
-          "Ja, placering planeras tillsammans med kirurgen vid konsultation utifrån ditt ansikte och önskade utseende.",
-          "De flesta återgår till vardagen inom 1–2 dagar. Svullnad lägger sig vanligtvis inom en vecka."
+          "Yes, dimpling creates a permanent connection. Dimples are most visible when you smile, mimicking natural dimples on the cheeks.",
+          "Dimples are usually most visible when you smile or move your facial muscles. At rest, they may be subtle or barely visible, depending on your anatomy.",
+          "The procedure is carried out under local anaesthetic, so you shouldn’t feel any pain during the procedure. A slight tenderness afterwards is normal.",
+          "Yes, the placement is planned in consultation with the surgeon, based on your face and your desired appearance.",
+          "Most people return to their normal routine within 1–2 days. The swelling usually subsides within a week."
         ],
         "items": [],
         "children": {}
       },
       "Boka din kostnadsfria konsultation": {
         "paragraphs": [
-          "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna."
+          "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna."
         ],
         "items": [],
         "children": {}
@@ -470,138 +470,138 @@
     "factsSummary": "",
     "faqs": [
       {
-        "question": "Är kindergropar permanenta?",
-        "answer": "Ja, gropbildning skapar en permanent förbindelse. Gropar syns tydligast när du ler, vilket efterliknar naturliga kindergropar."
+        "question": "Are dimples permanent?",
+        "answer": "Yes, dimpling creates a permanent connection. Dimples are most visible when you smile, mimicking natural dimples on the cheeks."
       },
       {
-        "question": "Syns gropar hela tiden?",
-        "answer": "Gropar är oftast mest synliga när du ler eller rör ansiktsmusklerna. I vila kan de vara subtila eller knappt synliga, beroende på anatomi."
+        "question": "Are there potholes all the time?",
+        "answer": "Dimples are usually most visible when you smile or move your facial muscles. At rest, they may be subtle or barely visible, depending on your anatomy."
       },
       {
-        "question": "Gör ingreppet ont?",
-        "answer": "Ingreppet utförs under lokal bedövning, så du ska inte känna smärta under proceduren. Lätt ömhet efteråt är normalt."
+        "question": "Does the procedure hurt?",
+        "answer": "The procedure is carried out under local anaesthetic, so you shouldn’t feel any pain during the procedure. A slight tenderness afterwards is normal."
       },
       {
-        "question": "Kan jag välja var gropar placeras?",
-        "answer": "Ja, placering planeras tillsammans med kirurgen vid konsultation utifrån ditt ansikte och önskade utseende."
+        "question": "Can I choose where the potholes are placed?",
+        "answer": "Yes, the placement is planned in consultation with the surgeon, based on your face and your desired appearance."
       },
       {
-        "question": "Hur lång är återhämtningen?",
-        "answer": "De flesta återgår till vardagen inom 1–2 dagar. Svullnad lägger sig vanligtvis inom en vecka."
+        "question": "How long does recovery take?",
+        "answer": "Most people return to their normal routine within 1–2 days. The swelling usually subsides within a week."
       }
     ],
     "related": [],
     "rawSectionHeadings": [
-      "Om ingreppet",
-      "Lämpliga kandidater",
-      "Konsultation",
-      "Ingreppssteg",
-      "Återhämtning",
-      "Före behandling",
-      "Efter behandling",
-      "Patientrecensioner",
-      "Möt våra experter",
+      "About the procedure",
+      "Suitable candidates",
+      "Consultation",
+      "Intervention steps",
+      "Recovery",
+      "Before treatment",
+      "After treatment",
+      "Patient reviews",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
-      "Vanliga frågor",
+      "That is why patients choose Vivaci",
+      "Frequently asked questions",
       "Book your free consultation"
     ]
   },
   {
-    "type": "plastikkirurgi",
+    "type": "cosmetic surgery",
     "path": "/plastikkirurgi/eyebrow-lift",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/eyebrow-lift",
     "title": "Brow lift",
-    "heroIntro": "Ögonbrynslyft utförs av erfarna kirurger på Vivaci Klinik i Solna.",
+    "heroIntro": "Eyebrow lifts are performed by experienced surgeons at Vivaci Clinic in Solna.",
     "sections": {
       "Om ingreppet": {
         "paragraphs": [
-          "Ögonbrynslyft utförs i vår moderna klinikmiljö med högsta säkerhetsstandard."
+          "Eyebrow lifts are carried out in our modern clinic, which meets the highest safety standards."
         ],
         "items": [],
         "children": {}
       },
       "Lämpliga kandidater": {
         "paragraphs": [
-          "Friska vuxna med realistiska förväntningar."
+          "Healthy adults with realistic expectations."
         ],
         "items": [],
         "children": {}
       },
       "Konsultation": {
         "paragraphs": [
-          "Vi går igenom mål, medicinsk historik och förväntade resultat."
+          "We go through the objectives, medical history and expected outcomes."
         ],
         "items": [],
         "children": {}
       },
       "Ingreppssteg": {
         "paragraphs": [
-          "Ingrippe planeras individuellt vid konsultation."
+          "Treatment is planned on an individual basis during a consultation."
         ],
         "items": [],
         "children": {}
       },
       "Återhämtning": {
         "paragraphs": [
-          "Du får detaljerade instruktioner för optimal läkning."
+          "You will receive detailed instructions to ensure optimal healing."
         ],
         "items": [],
         "children": {}
       },
       "Före behandling": {
         "paragraphs": [
-          "Medicinsk kontroll och specifika instruktioner inför ingreppet."
+          "A medical check-up and specific instructions prior to the procedure."
         ],
         "items": [],
         "children": {}
       },
       "Efter behandling": {
         "paragraphs": [
-          "Regelbundna kontroller och support under återhämtningen.",
-          "Omdömen"
+          "Regular check-ups and support during recovery.",
+          "Reviews"
         ],
         "items": [],
         "children": {}
       },
       "Patientrecensioner": {
         "paragraphs": [
-          "Vad våra patienter säger",
-          "“ Fantastisk upplevelse från start till slut. Professionellt team och vackra resultat. ”",
-          "“ Mycket nöjd med min behandling. Kliniken känns exklusiv och trygg. ”",
-          "“ Bästa beslutet jag gjort. Naturliga resultat och otroligt trevlig personal. ”",
-          "Teamet"
+          "What our patients say",
+          "“ A fantastic experience from start to finish. A professional team and beautiful results. ”",
+          "“ I’m very happy with my treatment. The clinic feels exclusive and reassuring. ”",
+          "“The best decision I’ve ever made. Natural-looking results and incredibly friendly staff.”",
+          "The team"
         ],
         "items": [],
         "children": {}
       },
       "Möt våra experter": {
         "paragraphs": [
-          "Erfarna specialister inom estetisk medicin"
+          "Experienced specialists in aesthetic medicine"
         ],
         "items": [],
         "children": {
           "Dr. Anna Lindström": {
             "paragraphs": [
-              "Medicinsk direktör"
+              "Medical Director"
             ],
             "items": []
           },
           "Dr. Erik Johansson": {
             "paragraphs": [
-              "Plastikkirurg"
+              "Plastic surgeon"
             ],
             "items": []
           },
           "Sofia Bergman": {
             "paragraphs": [
-              "Hudterapeut"
+              "Skin therapist"
             ],
             "items": []
           },
           "Maria Ekström": {
             "paragraphs": [
-              "Sjuksköterska",
+              "Nurse",
               "Our method"
             ],
             "items": []
@@ -611,25 +611,25 @@
       "Avancerad diagnostik. Personliga behandlingar. Bättre resultat.": {
         "paragraphs": [
           "At Vivaci every journey starts with a consultation. We take time to understand your concerns, assess your needs and find the most suitable approach for you.",
-          "Varje resa börjar med en personlig konsultation.",
-          "Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt.",
-          "Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp.",
-          "Din behandling väljs och anpassas specifikt för dig.",
+          "Every journey begins with a personal consultation.",
+          "We listen to your concerns, discuss your goals and assess the area to be treated. Where appropriate, we use advanced diagnostic techniques and clinical photography to gain a deeper understanding and establish a clear starting point.",
+          "This enables us to identify not only what is visible, but also underlying factors that may affect your skin, hair, face or body.",
+          "Your treatment is selected and tailored specifically for you.",
           "Based on consultation and assessment, our specialists select the most appropriate treatment, technology and protocol for your individual needs. Each treatment is performed with a strong focus on safety, precision, comfort and natural results.",
-          "De bästa resultaten kommer ofta från att kombinera rätt behandlingar.",
-          "Vivaci erbjuder ett brett utbud av avancerad teknik, medicinska behandlingar och specialistkompetens. Det gör att vi kan skapa noggrant planerade kombinationsbehandlingar som adresserar olika aspekter av samma problematik.",
-          "Vi följer din utveckling och justerar behandlingsplanen vid behov för att hjälpa dig nå bästa möjliga resultat.",
-          "Långsiktiga resultat kräver rätt uppföljning och underhåll.",
-          "Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd.",
-          "Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid.",
-          "Varför Vivaci"
+          "The best results often come from combining the right treatments.",
+          "Vivaci offers a wide range of advanced technology, medical treatments and specialist expertise. This enables us to create carefully planned combination treatments that address different aspects of the same condition.",
+          "We’ll monitor your progress and adjust your treatment plan as necessary to help you achieve the best possible results.",
+          "Long-term results require proper monitoring and maintenance.",
+          "Following your treatment, we’ll provide personalised recommendations based on your needs and progress. These may include follow-up appointments, maintenance treatments, professional skincare or lifestyle advice.",
+          "Our aim is not only to improve your current situation, but also to help you maintain and build on your progress over time.",
+          "Why Vivaci"
         ],
         "items": [],
         "children": {}
       },
       "Därför väljer patienter Vivaci": {
         "paragraphs": [
-          "Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård."
+          "We combine medical expertise, advanced technology and personalised care."
         ],
         "items": [
           "01 IVO registered clinic Highest standards in patient safety and quality."
@@ -637,7 +637,7 @@
         "children": {
           "IVO-registrerad klinik": {
             "paragraphs": [
-              "Högsta standard inom patientsäkerhet och kvalitet."
+              "The highest standards in patient safety and quality."
             ],
             "items": [
               "02 Qualified specialists Experienced doctors and practitioners in the field of aesthetic medicine."
@@ -645,7 +645,7 @@
           },
           "Kvalificerade specialister": {
             "paragraphs": [
-              "Erfarna läkare och behandlare inom estetisk medicin."
+              "Experienced doctors and practitioners in the field of aesthetic medicine."
             ],
             "items": [
               "03 Personalized treatment plans Each plan is tailored to your unique needs."
@@ -653,7 +653,7 @@
           },
           "Personliga behandlingsplaner": {
             "paragraphs": [
-              "Varje plan skräddarsys efter dina unika behov."
+              "Each plan is tailored to your unique needs."
             ],
             "items": [
               "04 Advanced Medical Technology Leading-edge equipment and evidence-based methods."
@@ -661,7 +661,7 @@
           },
           "Avancerad medicinsk teknik": {
             "paragraphs": [
-              "Ledande utrustning och evidensbaserade metoder."
+              "State-of-the-art equipment and evidence-based methods."
             ],
             "items": [
               "05 Premium Products We only work with trusted medical brands."
@@ -669,7 +669,7 @@
           },
           "Premium produkter": {
             "paragraphs": [
-              "Vi arbetar endast med pålitliga, medicinska varumärken."
+              "We work exclusively with reliable, medical brands."
             ],
             "items": [
               "06 Natural Results Subtle enhancements that enhance your natural appearance."
@@ -677,7 +677,7 @@
           },
           "Naturliga resultat": {
             "paragraphs": [
-              "Subtila förbättringar som framhäver ditt naturliga utseende."
+              "Subtle enhancements that bring out your natural beauty."
             ],
             "items": []
           }
@@ -685,7 +685,7 @@
       },
       "Boka din kostnadsfria konsultation": {
         "paragraphs": [
-          "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna."
+          "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna."
         ],
         "items": [],
         "children": {}
@@ -696,115 +696,115 @@
     "faqs": [],
     "related": [],
     "rawSectionHeadings": [
-      "Om ingreppet",
-      "Lämpliga kandidater",
-      "Konsultation",
-      "Ingreppssteg",
-      "Återhämtning",
-      "Före behandling",
-      "Efter behandling",
-      "Patientrecensioner",
-      "Möt våra experter",
+      "About the procedure",
+      "Suitable candidates",
+      "Consultation",
+      "Intervention steps",
+      "Recovery",
+      "Before treatment",
+      "After treatment",
+      "Patient reviews",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
+      "That is why patients choose Vivaci",
       "Book your free consultation"
     ]
   },
   {
-    "type": "plastikkirurgi",
+    "type": "cosmetic surgery",
     "path": "/plastikkirurgi/eyelid-surgery",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/eyelid-surgery",
     "title": "Eyelid surgery",
-    "heroIntro": "Ögonlocksplastik utförs av erfarna kirurger på Vivaci Klinik i Solna.",
+    "heroIntro": "Eyelid surgery is carried out by experienced surgeons at Vivaci Clinic in Solna.",
     "sections": {
       "Om ingreppet": {
         "paragraphs": [
-          "Ögonlocksplastik utförs i vår moderna klinikmiljö med högsta säkerhetsstandard."
+          "Eyelid surgery is carried out in our modern clinic, which meets the highest safety standards."
         ],
         "items": [],
         "children": {}
       },
       "Lämpliga kandidater": {
         "paragraphs": [
-          "Friska vuxna med realistiska förväntningar."
+          "Healthy adults with realistic expectations."
         ],
         "items": [],
         "children": {}
       },
       "Konsultation": {
         "paragraphs": [
-          "Vi går igenom mål, medicinsk historik och förväntade resultat."
+          "We go through the objectives, medical history and expected outcomes."
         ],
         "items": [],
         "children": {}
       },
       "Ingreppssteg": {
         "paragraphs": [
-          "Ingrippe planeras individuellt vid konsultation."
+          "Treatment is planned on an individual basis during a consultation."
         ],
         "items": [],
         "children": {}
       },
       "Återhämtning": {
         "paragraphs": [
-          "Du får detaljerade instruktioner för optimal läkning."
+          "You will receive detailed instructions to ensure optimal healing."
         ],
         "items": [],
         "children": {}
       },
       "Före behandling": {
         "paragraphs": [
-          "Medicinsk kontroll och specifika instruktioner inför ingreppet."
+          "A medical check-up and specific instructions prior to the procedure."
         ],
         "items": [],
         "children": {}
       },
       "Efter behandling": {
         "paragraphs": [
-          "Regelbundna kontroller och support under återhämtningen.",
-          "Omdömen"
+          "Regular check-ups and support during recovery.",
+          "Reviews"
         ],
         "items": [],
         "children": {}
       },
       "Patientrecensioner": {
         "paragraphs": [
-          "Vad våra patienter säger",
-          "“ Fantastisk upplevelse från start till slut. Professionellt team och vackra resultat. ”",
-          "“ Mycket nöjd med min behandling. Kliniken känns exklusiv och trygg. ”",
-          "“ Bästa beslutet jag gjort. Naturliga resultat och otroligt trevlig personal. ”",
-          "Teamet"
+          "What our patients say",
+          "“ A fantastic experience from start to finish. A professional team and beautiful results. ”",
+          "“ I’m very happy with my treatment. The clinic feels exclusive and reassuring. ”",
+          "“The best decision I’ve ever made. Natural-looking results and incredibly friendly staff.”",
+          "The team"
         ],
         "items": [],
         "children": {}
       },
       "Möt våra experter": {
         "paragraphs": [
-          "Erfarna specialister inom estetisk medicin"
+          "Experienced specialists in aesthetic medicine"
         ],
         "items": [],
         "children": {
           "Dr. Anna Lindström": {
             "paragraphs": [
-              "Medicinsk direktör"
+              "Medical Director"
             ],
             "items": []
           },
           "Dr. Erik Johansson": {
             "paragraphs": [
-              "Plastikkirurg"
+              "Plastic surgeon"
             ],
             "items": []
           },
           "Sofia Bergman": {
             "paragraphs": [
-              "Hudterapeut"
+              "Skin therapist"
             ],
             "items": []
           },
           "Maria Ekström": {
             "paragraphs": [
-              "Sjuksköterska",
+              "Nurse",
               "Our method"
             ],
             "items": []
@@ -814,25 +814,25 @@
       "Avancerad diagnostik. Personliga behandlingar. Bättre resultat.": {
         "paragraphs": [
           "At Vivaci every journey starts with a consultation. We take time to understand your concerns, assess your needs and find the most suitable approach for you.",
-          "Varje resa börjar med en personlig konsultation.",
-          "Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt.",
-          "Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp.",
-          "Din behandling väljs och anpassas specifikt för dig.",
+          "Every journey begins with a personal consultation.",
+          "We listen to your concerns, discuss your goals and assess the area to be treated. Where appropriate, we use advanced diagnostic techniques and clinical photography to gain a deeper understanding and establish a clear starting point.",
+          "This enables us to identify not only what is visible, but also underlying factors that may affect your skin, hair, face or body.",
+          "Your treatment is selected and tailored specifically for you.",
           "Based on consultation and assessment, our specialists select the most appropriate treatment, technology and protocol for your individual needs. Each treatment is performed with a strong focus on safety, precision, comfort and natural results.",
-          "De bästa resultaten kommer ofta från att kombinera rätt behandlingar.",
-          "Vivaci erbjuder ett brett utbud av avancerad teknik, medicinska behandlingar och specialistkompetens. Det gör att vi kan skapa noggrant planerade kombinationsbehandlingar som adresserar olika aspekter av samma problematik.",
-          "Vi följer din utveckling och justerar behandlingsplanen vid behov för att hjälpa dig nå bästa möjliga resultat.",
-          "Långsiktiga resultat kräver rätt uppföljning och underhåll.",
-          "Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd.",
-          "Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid.",
-          "Varför Vivaci"
+          "The best results often come from combining the right treatments.",
+          "Vivaci offers a wide range of advanced technology, medical treatments and specialist expertise. This enables us to create carefully planned combination treatments that address different aspects of the same condition.",
+          "We’ll monitor your progress and adjust your treatment plan as necessary to help you achieve the best possible results.",
+          "Long-term results require proper monitoring and maintenance.",
+          "Following your treatment, we’ll provide personalised recommendations based on your needs and progress. These may include follow-up appointments, maintenance treatments, professional skincare or lifestyle advice.",
+          "Our aim is not only to improve your current situation, but also to help you maintain and build on your progress over time.",
+          "Why Vivaci"
         ],
         "items": [],
         "children": {}
       },
       "Därför väljer patienter Vivaci": {
         "paragraphs": [
-          "Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård."
+          "We combine medical expertise, advanced technology and personalised care."
         ],
         "items": [
           "01 IVO registered clinic Highest standards in patient safety and quality."
@@ -840,7 +840,7 @@
         "children": {
           "IVO-registrerad klinik": {
             "paragraphs": [
-              "Högsta standard inom patientsäkerhet och kvalitet."
+              "The highest standards in patient safety and quality."
             ],
             "items": [
               "02 Qualified specialists Experienced doctors and practitioners in the field of aesthetic medicine."
@@ -848,7 +848,7 @@
           },
           "Kvalificerade specialister": {
             "paragraphs": [
-              "Erfarna läkare och behandlare inom estetisk medicin."
+              "Experienced doctors and practitioners in the field of aesthetic medicine."
             ],
             "items": [
               "03 Personalized treatment plans Each plan is tailored to your unique needs."
@@ -856,7 +856,7 @@
           },
           "Personliga behandlingsplaner": {
             "paragraphs": [
-              "Varje plan skräddarsys efter dina unika behov."
+              "Each plan is tailored to your unique needs."
             ],
             "items": [
               "04 Advanced Medical Technology Leading-edge equipment and evidence-based methods."
@@ -864,7 +864,7 @@
           },
           "Avancerad medicinsk teknik": {
             "paragraphs": [
-              "Ledande utrustning och evidensbaserade metoder."
+              "State-of-the-art equipment and evidence-based methods."
             ],
             "items": [
               "05 Premium Products We only work with trusted medical brands."
@@ -872,7 +872,7 @@
           },
           "Premium produkter": {
             "paragraphs": [
-              "Vi arbetar endast med pålitliga, medicinska varumärken."
+              "We work exclusively with reliable, medical brands."
             ],
             "items": [
               "06 Natural Results Subtle enhancements that enhance your natural appearance."
@@ -880,7 +880,7 @@
           },
           "Naturliga resultat": {
             "paragraphs": [
-              "Subtila förbättringar som framhäver ditt naturliga utseende."
+              "Subtle enhancements that bring out your natural beauty."
             ],
             "items": []
           }
@@ -888,7 +888,7 @@
       },
       "Boka din kostnadsfria konsultation": {
         "paragraphs": [
-          "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna."
+          "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna."
         ],
         "items": [],
         "children": {}
@@ -899,115 +899,115 @@
     "faqs": [],
     "related": [],
     "rawSectionHeadings": [
-      "Om ingreppet",
-      "Lämpliga kandidater",
-      "Konsultation",
-      "Ingreppssteg",
-      "Återhämtning",
-      "Före behandling",
-      "Efter behandling",
-      "Patientrecensioner",
-      "Möt våra experter",
+      "About the procedure",
+      "Suitable candidates",
+      "Consultation",
+      "Intervention steps",
+      "Recovery",
+      "Before treatment",
+      "After treatment",
+      "Patient reviews",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
+      "That is why patients choose Vivaci",
       "Book your free consultation"
     ]
   },
   {
-    "type": "plastikkirurgi",
+    "type": "cosmetic surgery",
     "path": "/plastikkirurgi/hair-transplant",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/hair-transplant",
     "title": "Hair transplant",
-    "heroIntro": "Hårtransplantation utförs av erfarna kirurger på Vivaci Klinik i Solna.",
+    "heroIntro": "Hair transplants are carried out by experienced surgeons at Vivaci Clinic in Solna.",
     "sections": {
       "Om ingreppet": {
         "paragraphs": [
-          "Hårtransplantation utförs i vår moderna klinikmiljö med högsta säkerhetsstandard."
+          "Hair transplants are carried out in our modern clinic, which meets the highest safety standards."
         ],
         "items": [],
         "children": {}
       },
       "Lämpliga kandidater": {
         "paragraphs": [
-          "Friska vuxna med realistiska förväntningar."
+          "Healthy adults with realistic expectations."
         ],
         "items": [],
         "children": {}
       },
       "Konsultation": {
         "paragraphs": [
-          "Vi går igenom mål, medicinsk historik och förväntade resultat."
+          "We go through the objectives, medical history and expected outcomes."
         ],
         "items": [],
         "children": {}
       },
       "Ingreppssteg": {
         "paragraphs": [
-          "Ingrippe planeras individuellt vid konsultation."
+          "Treatment is planned on an individual basis during a consultation."
         ],
         "items": [],
         "children": {}
       },
       "Återhämtning": {
         "paragraphs": [
-          "Du får detaljerade instruktioner för optimal läkning."
+          "You will receive detailed instructions to ensure optimal healing."
         ],
         "items": [],
         "children": {}
       },
       "Före behandling": {
         "paragraphs": [
-          "Medicinsk kontroll och specifika instruktioner inför ingreppet."
+          "A medical check-up and specific instructions prior to the procedure."
         ],
         "items": [],
         "children": {}
       },
       "Efter behandling": {
         "paragraphs": [
-          "Regelbundna kontroller och support under återhämtningen.",
-          "Omdömen"
+          "Regular check-ups and support during recovery.",
+          "Reviews"
         ],
         "items": [],
         "children": {}
       },
       "Patientrecensioner": {
         "paragraphs": [
-          "Vad våra patienter säger",
-          "“ Fantastisk upplevelse från start till slut. Professionellt team och vackra resultat. ”",
-          "“ Mycket nöjd med min behandling. Kliniken känns exklusiv och trygg. ”",
-          "“ Bästa beslutet jag gjort. Naturliga resultat och otroligt trevlig personal. ”",
-          "Teamet"
+          "What our patients say",
+          "“ A fantastic experience from start to finish. A professional team and beautiful results. ”",
+          "“ I’m very happy with my treatment. The clinic feels exclusive and reassuring. ”",
+          "“The best decision I’ve ever made. Natural-looking results and incredibly friendly staff.”",
+          "The team"
         ],
         "items": [],
         "children": {}
       },
       "Möt våra experter": {
         "paragraphs": [
-          "Erfarna specialister inom estetisk medicin"
+          "Experienced specialists in aesthetic medicine"
         ],
         "items": [],
         "children": {
           "Dr. Anna Lindström": {
             "paragraphs": [
-              "Medicinsk direktör"
+              "Medical Director"
             ],
             "items": []
           },
           "Dr. Erik Johansson": {
             "paragraphs": [
-              "Plastikkirurg"
+              "Plastic surgeon"
             ],
             "items": []
           },
           "Sofia Bergman": {
             "paragraphs": [
-              "Hudterapeut"
+              "Skin therapist"
             ],
             "items": []
           },
           "Maria Ekström": {
             "paragraphs": [
-              "Sjuksköterska",
+              "Nurse",
               "Our method"
             ],
             "items": []
@@ -1017,25 +1017,25 @@
       "Avancerad diagnostik. Personliga behandlingar. Bättre resultat.": {
         "paragraphs": [
           "At Vivaci every journey starts with a consultation. We take time to understand your concerns, assess your needs and find the most suitable approach for you.",
-          "Varje resa börjar med en personlig konsultation.",
-          "Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt.",
-          "Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp.",
-          "Din behandling väljs och anpassas specifikt för dig.",
+          "Every journey begins with a personal consultation.",
+          "We listen to your concerns, discuss your goals and assess the area to be treated. Where appropriate, we use advanced diagnostic techniques and clinical photography to gain a deeper understanding and establish a clear starting point.",
+          "This enables us to identify not only what is visible, but also underlying factors that may affect your skin, hair, face or body.",
+          "Your treatment is selected and tailored specifically for you.",
           "Based on consultation and assessment, our specialists select the most appropriate treatment, technology and protocol for your individual needs. Each treatment is performed with a strong focus on safety, precision, comfort and natural results.",
-          "De bästa resultaten kommer ofta från att kombinera rätt behandlingar.",
-          "Vivaci erbjuder ett brett utbud av avancerad teknik, medicinska behandlingar och specialistkompetens. Det gör att vi kan skapa noggrant planerade kombinationsbehandlingar som adresserar olika aspekter av samma problematik.",
-          "Vi följer din utveckling och justerar behandlingsplanen vid behov för att hjälpa dig nå bästa möjliga resultat.",
-          "Långsiktiga resultat kräver rätt uppföljning och underhåll.",
-          "Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd.",
-          "Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid.",
-          "Varför Vivaci"
+          "The best results often come from combining the right treatments.",
+          "Vivaci offers a wide range of advanced technology, medical treatments and specialist expertise. This enables us to create carefully planned combination treatments that address different aspects of the same condition.",
+          "We’ll monitor your progress and adjust your treatment plan as necessary to help you achieve the best possible results.",
+          "Long-term results require proper monitoring and maintenance.",
+          "Following your treatment, we’ll provide personalised recommendations based on your needs and progress. These may include follow-up appointments, maintenance treatments, professional skincare or lifestyle advice.",
+          "Our aim is not only to improve your current situation, but also to help you maintain and build on your progress over time.",
+          "Why Vivaci"
         ],
         "items": [],
         "children": {}
       },
       "Därför väljer patienter Vivaci": {
         "paragraphs": [
-          "Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård."
+          "We combine medical expertise, advanced technology and personalised care."
         ],
         "items": [
           "01 IVO registered clinic Highest standards in patient safety and quality."
@@ -1043,7 +1043,7 @@
         "children": {
           "IVO-registrerad klinik": {
             "paragraphs": [
-              "Högsta standard inom patientsäkerhet och kvalitet."
+              "The highest standards in patient safety and quality."
             ],
             "items": [
               "02 Qualified specialists Experienced doctors and practitioners in the field of aesthetic medicine."
@@ -1051,7 +1051,7 @@
           },
           "Kvalificerade specialister": {
             "paragraphs": [
-              "Erfarna läkare och behandlare inom estetisk medicin."
+              "Experienced doctors and practitioners in the field of aesthetic medicine."
             ],
             "items": [
               "03 Personalized treatment plans Each plan is tailored to your unique needs."
@@ -1059,7 +1059,7 @@
           },
           "Personliga behandlingsplaner": {
             "paragraphs": [
-              "Varje plan skräddarsys efter dina unika behov."
+              "Each plan is tailored to your unique needs."
             ],
             "items": [
               "04 Advanced Medical Technology Leading-edge equipment and evidence-based methods."
@@ -1067,7 +1067,7 @@
           },
           "Avancerad medicinsk teknik": {
             "paragraphs": [
-              "Ledande utrustning och evidensbaserade metoder."
+              "State-of-the-art equipment and evidence-based methods."
             ],
             "items": [
               "05 Premium Products We only work with trusted medical brands."
@@ -1075,7 +1075,7 @@
           },
           "Premium produkter": {
             "paragraphs": [
-              "Vi arbetar endast med pålitliga, medicinska varumärken."
+              "We work exclusively with reliable, medical brands."
             ],
             "items": [
               "06 Natural Results Subtle enhancements that enhance your natural appearance."
@@ -1083,7 +1083,7 @@
           },
           "Naturliga resultat": {
             "paragraphs": [
-              "Subtila förbättringar som framhäver ditt naturliga utseende."
+              "Subtle enhancements that bring out your natural beauty."
             ],
             "items": []
           }
@@ -1091,7 +1091,7 @@
       },
       "Boka din kostnadsfria konsultation": {
         "paragraphs": [
-          "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna."
+          "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna."
         ],
         "items": [],
         "children": {}
@@ -1102,115 +1102,115 @@
     "faqs": [],
     "related": [],
     "rawSectionHeadings": [
-      "Om ingreppet",
-      "Lämpliga kandidater",
-      "Konsultation",
-      "Ingreppssteg",
-      "Återhämtning",
-      "Före behandling",
-      "Efter behandling",
-      "Patientrecensioner",
-      "Möt våra experter",
+      "About the procedure",
+      "Suitable candidates",
+      "Consultation",
+      "Intervention steps",
+      "Recovery",
+      "Before treatment",
+      "After treatment",
+      "Patient reviews",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
+      "That is why patients choose Vivaci",
       "Book your free consultation"
     ]
   },
   {
-    "type": "plastikkirurgi",
+    "type": "cosmetic surgery",
     "path": "/plastikkirurgi/liposuction",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/liposuction",
     "title": "Liposuction",
-    "heroIntro": "Fettsugning utförs av erfarna kirurger på Vivaci Klinik i Solna.",
+    "heroIntro": "Liposuction is carried out by experienced surgeons at Vivaci Clinic in Solna.",
     "sections": {
       "Om ingreppet": {
         "paragraphs": [
-          "Fettsugning utförs i vår moderna klinikmiljö med högsta säkerhetsstandard."
+          "Liposuction is carried out in our modern clinic, which meets the highest safety standards."
         ],
         "items": [],
         "children": {}
       },
       "Lämpliga kandidater": {
         "paragraphs": [
-          "Friska vuxna med realistiska förväntningar."
+          "Healthy adults with realistic expectations."
         ],
         "items": [],
         "children": {}
       },
       "Konsultation": {
         "paragraphs": [
-          "Vi går igenom mål, medicinsk historik och förväntade resultat."
+          "We go through the objectives, medical history and expected outcomes."
         ],
         "items": [],
         "children": {}
       },
       "Ingreppssteg": {
         "paragraphs": [
-          "Ingrippe planeras individuellt vid konsultation."
+          "Treatment is planned on an individual basis during a consultation."
         ],
         "items": [],
         "children": {}
       },
       "Återhämtning": {
         "paragraphs": [
-          "Du får detaljerade instruktioner för optimal läkning."
+          "You will receive detailed instructions to ensure optimal healing."
         ],
         "items": [],
         "children": {}
       },
       "Före behandling": {
         "paragraphs": [
-          "Medicinsk kontroll och specifika instruktioner inför ingreppet."
+          "A medical check-up and specific instructions prior to the procedure."
         ],
         "items": [],
         "children": {}
       },
       "Efter behandling": {
         "paragraphs": [
-          "Regelbundna kontroller och support under återhämtningen.",
-          "Omdömen"
+          "Regular check-ups and support during recovery.",
+          "Reviews"
         ],
         "items": [],
         "children": {}
       },
       "Patientrecensioner": {
         "paragraphs": [
-          "Vad våra patienter säger",
-          "“ Fantastisk upplevelse från start till slut. Professionellt team och vackra resultat. ”",
-          "“ Mycket nöjd med min behandling. Kliniken känns exklusiv och trygg. ”",
-          "“ Bästa beslutet jag gjort. Naturliga resultat och otroligt trevlig personal. ”",
-          "Teamet"
+          "What our patients say",
+          "“ A fantastic experience from start to finish. A professional team and beautiful results. ”",
+          "“ I’m very happy with my treatment. The clinic feels exclusive and reassuring. ”",
+          "“The best decision I’ve ever made. Natural-looking results and incredibly friendly staff.”",
+          "The team"
         ],
         "items": [],
         "children": {}
       },
       "Möt våra experter": {
         "paragraphs": [
-          "Erfarna specialister inom estetisk medicin"
+          "Experienced specialists in aesthetic medicine"
         ],
         "items": [],
         "children": {
           "Dr. Anna Lindström": {
             "paragraphs": [
-              "Medicinsk direktör"
+              "Medical Director"
             ],
             "items": []
           },
           "Dr. Erik Johansson": {
             "paragraphs": [
-              "Plastikkirurg"
+              "Plastic surgeon"
             ],
             "items": []
           },
           "Sofia Bergman": {
             "paragraphs": [
-              "Hudterapeut"
+              "Skin therapist"
             ],
             "items": []
           },
           "Maria Ekström": {
             "paragraphs": [
-              "Sjuksköterska",
+              "Nurse",
               "Our method"
             ],
             "items": []
@@ -1220,25 +1220,25 @@
       "Avancerad diagnostik. Personliga behandlingar. Bättre resultat.": {
         "paragraphs": [
           "At Vivaci every journey starts with a consultation. We take time to understand your concerns, assess your needs and find the most suitable approach for you.",
-          "Varje resa börjar med en personlig konsultation.",
-          "Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt.",
-          "Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp.",
-          "Din behandling väljs och anpassas specifikt för dig.",
+          "Every journey begins with a personal consultation.",
+          "We listen to your concerns, discuss your goals and assess the area to be treated. Where appropriate, we use advanced diagnostic techniques and clinical photography to gain a deeper understanding and establish a clear starting point.",
+          "This enables us to identify not only what is visible, but also underlying factors that may affect your skin, hair, face or body.",
+          "Your treatment is selected and tailored specifically for you.",
           "Based on consultation and assessment, our specialists select the most appropriate treatment, technology and protocol for your individual needs. Each treatment is performed with a strong focus on safety, precision, comfort and natural results.",
-          "De bästa resultaten kommer ofta från att kombinera rätt behandlingar.",
-          "Vivaci erbjuder ett brett utbud av avancerad teknik, medicinska behandlingar och specialistkompetens. Det gör att vi kan skapa noggrant planerade kombinationsbehandlingar som adresserar olika aspekter av samma problematik.",
-          "Vi följer din utveckling och justerar behandlingsplanen vid behov för att hjälpa dig nå bästa möjliga resultat.",
-          "Långsiktiga resultat kräver rätt uppföljning och underhåll.",
-          "Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd.",
-          "Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid.",
-          "Varför Vivaci"
+          "The best results often come from combining the right treatments.",
+          "Vivaci offers a wide range of advanced technology, medical treatments and specialist expertise. This enables us to create carefully planned combination treatments that address different aspects of the same condition.",
+          "We’ll monitor your progress and adjust your treatment plan as necessary to help you achieve the best possible results.",
+          "Long-term results require proper monitoring and maintenance.",
+          "Following your treatment, we’ll provide personalised recommendations based on your needs and progress. These may include follow-up appointments, maintenance treatments, professional skincare or lifestyle advice.",
+          "Our aim is not only to improve your current situation, but also to help you maintain and build on your progress over time.",
+          "Why Vivaci"
         ],
         "items": [],
         "children": {}
       },
       "Därför väljer patienter Vivaci": {
         "paragraphs": [
-          "Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård."
+          "We combine medical expertise, advanced technology and personalised care."
         ],
         "items": [
           "01 IVO registered clinic Highest standards in patient safety and quality."
@@ -1246,7 +1246,7 @@
         "children": {
           "IVO-registrerad klinik": {
             "paragraphs": [
-              "Högsta standard inom patientsäkerhet och kvalitet."
+              "The highest standards in patient safety and quality."
             ],
             "items": [
               "02 Qualified specialists Experienced doctors and practitioners in the field of aesthetic medicine."
@@ -1254,7 +1254,7 @@
           },
           "Kvalificerade specialister": {
             "paragraphs": [
-              "Erfarna läkare och behandlare inom estetisk medicin."
+              "Experienced doctors and practitioners in the field of aesthetic medicine."
             ],
             "items": [
               "03 Personalized treatment plans Each plan is tailored to your unique needs."
@@ -1262,7 +1262,7 @@
           },
           "Personliga behandlingsplaner": {
             "paragraphs": [
-              "Varje plan skräddarsys efter dina unika behov."
+              "Each plan is tailored to your unique needs."
             ],
             "items": [
               "04 Advanced Medical Technology Leading-edge equipment and evidence-based methods."
@@ -1270,7 +1270,7 @@
           },
           "Avancerad medicinsk teknik": {
             "paragraphs": [
-              "Ledande utrustning och evidensbaserade metoder."
+              "State-of-the-art equipment and evidence-based methods."
             ],
             "items": [
               "05 Premium Products We only work with trusted medical brands."
@@ -1278,7 +1278,7 @@
           },
           "Premium produkter": {
             "paragraphs": [
-              "Vi arbetar endast med pålitliga, medicinska varumärken."
+              "We work exclusively with reliable, medical brands."
             ],
             "items": [
               "06 Natural Results Subtle enhancements that enhance your natural appearance."
@@ -1286,7 +1286,7 @@
           },
           "Naturliga resultat": {
             "paragraphs": [
-              "Subtila förbättringar som framhäver ditt naturliga utseende."
+              "Subtle enhancements that bring out your natural beauty."
             ],
             "items": []
           }
@@ -1294,7 +1294,7 @@
       },
       "Boka din kostnadsfria konsultation": {
         "paragraphs": [
-          "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna."
+          "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna."
         ],
         "items": [],
         "children": {}
@@ -1305,115 +1305,115 @@
     "faqs": [],
     "related": [],
     "rawSectionHeadings": [
-      "Om ingreppet",
-      "Lämpliga kandidater",
-      "Konsultation",
-      "Ingreppssteg",
-      "Återhämtning",
-      "Före behandling",
-      "Efter behandling",
-      "Patientrecensioner",
-      "Möt våra experter",
+      "About the procedure",
+      "Suitable candidates",
+      "Consultation",
+      "Intervention steps",
+      "Recovery",
+      "Before treatment",
+      "After treatment",
+      "Patient reviews",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
+      "That is why patients choose Vivaci",
       "Book your free consultation"
     ]
   },
   {
-    "type": "plastikkirurgi",
+    "type": "cosmetic surgery",
     "path": "/plastikkirurgi/otoplasty",
     "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/otoplasty",
     "title": "Otoplasty (ear correction)",
-    "heroIntro": "Otoplastik (öronkorrigering) utförs av erfarna kirurger på Vivaci Klinik i Solna.",
+    "heroIntro": "Otoplasty (ear correction) is carried out by experienced surgeons at Vivaci Clinic in Solna.",
     "sections": {
       "Om ingreppet": {
         "paragraphs": [
-          "Otoplastik (öronkorrigering) utförs i vår moderna klinikmiljö med högsta säkerhetsstandard."
+          "Otoplasty (ear correction) is carried out in our modern clinic, which meets the highest safety standards."
         ],
         "items": [],
         "children": {}
       },
       "Lämpliga kandidater": {
         "paragraphs": [
-          "Friska vuxna med realistiska förväntningar."
+          "Healthy adults with realistic expectations."
         ],
         "items": [],
         "children": {}
       },
       "Konsultation": {
         "paragraphs": [
-          "Vi går igenom mål, medicinsk historik och förväntade resultat."
+          "We go through the objectives, medical history and expected outcomes."
         ],
         "items": [],
         "children": {}
       },
       "Ingreppssteg": {
         "paragraphs": [
-          "Ingrippe planeras individuellt vid konsultation."
+          "Treatment is planned on an individual basis during a consultation."
         ],
         "items": [],
         "children": {}
       },
       "Återhämtning": {
         "paragraphs": [
-          "Du får detaljerade instruktioner för optimal läkning."
+          "You will receive detailed instructions to ensure optimal healing."
         ],
         "items": [],
         "children": {}
       },
       "Före behandling": {
         "paragraphs": [
-          "Medicinsk kontroll och specifika instruktioner inför ingreppet."
+          "A medical check-up and specific instructions prior to the procedure."
         ],
         "items": [],
         "children": {}
       },
       "Efter behandling": {
         "paragraphs": [
-          "Regelbundna kontroller och support under återhämtningen.",
-          "Omdömen"
+          "Regular check-ups and support during recovery.",
+          "Reviews"
         ],
         "items": [],
         "children": {}
       },
       "Patientrecensioner": {
         "paragraphs": [
-          "Vad våra patienter säger",
-          "“ Fantastisk upplevelse från start till slut. Professionellt team och vackra resultat. ”",
-          "“ Mycket nöjd med min behandling. Kliniken känns exklusiv och trygg. ”",
-          "“ Bästa beslutet jag gjort. Naturliga resultat och otroligt trevlig personal. ”",
-          "Teamet"
+          "What our patients say",
+          "“ A fantastic experience from start to finish. A professional team and beautiful results. ”",
+          "“ I’m very happy with my treatment. The clinic feels exclusive and reassuring. ”",
+          "“The best decision I’ve ever made. Natural-looking results and incredibly friendly staff.”",
+          "The team"
         ],
         "items": [],
         "children": {}
       },
       "Möt våra experter": {
         "paragraphs": [
-          "Erfarna specialister inom estetisk medicin"
+          "Experienced specialists in aesthetic medicine"
         ],
         "items": [],
         "children": {
           "Dr. Anna Lindström": {
             "paragraphs": [
-              "Medicinsk direktör"
+              "Medical Director"
             ],
             "items": []
           },
           "Dr. Erik Johansson": {
             "paragraphs": [
-              "Plastikkirurg"
+              "Plastic surgeon"
             ],
             "items": []
           },
           "Sofia Bergman": {
             "paragraphs": [
-              "Hudterapeut"
+              "Skin therapist"
             ],
             "items": []
           },
           "Maria Ekström": {
             "paragraphs": [
-              "Sjuksköterska",
+              "Nurse",
               "Our method"
             ],
             "items": []
@@ -1423,25 +1423,25 @@
       "Avancerad diagnostik. Personliga behandlingar. Bättre resultat.": {
         "paragraphs": [
           "At Vivaci every journey starts with a consultation. We take time to understand your concerns, assess your needs and find the most suitable approach for you.",
-          "Varje resa börjar med en personlig konsultation.",
-          "Vi lyssnar på dina funderingar, går igenom dina mål och bedömer det aktuella behandlingsområdet. När det är lämpligt använder vi avancerad diagnostisk teknik och klinisk fotografering för att få en djupare förståelse och etablera en tydlig utgångspunkt.",
-          "Det gör att vi kan identifiera inte bara det som syns, utan även underliggande faktorer som kan påverka din hud, ditt hår, ditt ansikte eller din kropp.",
-          "Din behandling väljs och anpassas specifikt för dig.",
+          "Every journey begins with a personal consultation.",
+          "We listen to your concerns, discuss your goals and assess the area to be treated. Where appropriate, we use advanced diagnostic techniques and clinical photography to gain a deeper understanding and establish a clear starting point.",
+          "This enables us to identify not only what is visible, but also underlying factors that may affect your skin, hair, face or body.",
+          "Your treatment is selected and tailored specifically for you.",
           "Based on consultation and assessment, our specialists select the most appropriate treatment, technology and protocol for your individual needs. Each treatment is performed with a strong focus on safety, precision, comfort and natural results.",
-          "De bästa resultaten kommer ofta från att kombinera rätt behandlingar.",
-          "Vivaci erbjuder ett brett utbud av avancerad teknik, medicinska behandlingar och specialistkompetens. Det gör att vi kan skapa noggrant planerade kombinationsbehandlingar som adresserar olika aspekter av samma problematik.",
-          "Vi följer din utveckling och justerar behandlingsplanen vid behov för att hjälpa dig nå bästa möjliga resultat.",
-          "Långsiktiga resultat kräver rätt uppföljning och underhåll.",
-          "Efter din behandling ger vi personliga rekommendationer baserat på dina behov och din utveckling. Det kan inkludera uppföljande besök, underhållsbehandlingar, professionell hudvård eller livsstilsråd.",
-          "Vårt mål är inte bara att förbättra din problematik idag, utan också att hjälpa dig bevara och stödja dina resultat över tid.",
-          "Varför Vivaci"
+          "The best results often come from combining the right treatments.",
+          "Vivaci offers a wide range of advanced technology, medical treatments and specialist expertise. This enables us to create carefully planned combination treatments that address different aspects of the same condition.",
+          "We’ll monitor your progress and adjust your treatment plan as necessary to help you achieve the best possible results.",
+          "Long-term results require proper monitoring and maintenance.",
+          "Following your treatment, we’ll provide personalised recommendations based on your needs and progress. These may include follow-up appointments, maintenance treatments, professional skincare or lifestyle advice.",
+          "Our aim is not only to improve your current situation, but also to help you maintain and build on your progress over time.",
+          "Why Vivaci"
         ],
         "items": [],
         "children": {}
       },
       "Därför väljer patienter Vivaci": {
         "paragraphs": [
-          "Vi kombinerar medicinsk expertis, avancerad teknik och personlig vård."
+          "We combine medical expertise, advanced technology and personalised care."
         ],
         "items": [
           "01 IVO registered clinic Highest standards in patient safety and quality."
@@ -1449,7 +1449,7 @@
         "children": {
           "IVO-registrerad klinik": {
             "paragraphs": [
-              "Högsta standard inom patientsäkerhet och kvalitet."
+              "The highest standards in patient safety and quality."
             ],
             "items": [
               "02 Qualified specialists Experienced doctors and practitioners in the field of aesthetic medicine."
@@ -1457,7 +1457,7 @@
           },
           "Kvalificerade specialister": {
             "paragraphs": [
-              "Erfarna läkare och behandlare inom estetisk medicin."
+              "Experienced doctors and practitioners in the field of aesthetic medicine."
             ],
             "items": [
               "03 Personalized treatment plans Each plan is tailored to your unique needs."
@@ -1465,7 +1465,7 @@
           },
           "Personliga behandlingsplaner": {
             "paragraphs": [
-              "Varje plan skräddarsys efter dina unika behov."
+              "Each plan is tailored to your unique needs."
             ],
             "items": [
               "04 Advanced Medical Technology Leading-edge equipment and evidence-based methods."
@@ -1473,7 +1473,7 @@
           },
           "Avancerad medicinsk teknik": {
             "paragraphs": [
-              "Ledande utrustning och evidensbaserade metoder."
+              "State-of-the-art equipment and evidence-based methods."
             ],
             "items": [
               "05 Premium Products We only work with trusted medical brands."
@@ -1481,7 +1481,7 @@
           },
           "Premium produkter": {
             "paragraphs": [
-              "Vi arbetar endast med pålitliga, medicinska varumärken."
+              "We work exclusively with reliable, medical brands."
             ],
             "items": [
               "06 Natural Results Subtle enhancements that enhance your natural appearance."
@@ -1489,7 +1489,7 @@
           },
           "Naturliga resultat": {
             "paragraphs": [
-              "Subtila förbättringar som framhäver ditt naturliga utseende."
+              "Subtle enhancements that bring out your natural beauty."
             ],
             "items": []
           }
@@ -1497,7 +1497,7 @@
       },
       "Boka din kostnadsfria konsultation": {
         "paragraphs": [
-          "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna."
+          "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna."
         ],
         "items": [],
         "children": {}
@@ -1508,17 +1508,17 @@
     "faqs": [],
     "related": [],
     "rawSectionHeadings": [
-      "Om ingreppet",
-      "Lämpliga kandidater",
-      "Konsultation",
-      "Ingreppssteg",
-      "Återhämtning",
-      "Före behandling",
-      "Efter behandling",
-      "Patientrecensioner",
-      "Möt våra experter",
+      "About the procedure",
+      "Suitable candidates",
+      "Consultation",
+      "Intervention steps",
+      "Recovery",
+      "Before treatment",
+      "After treatment",
+      "Patient reviews",
+      "Meet our experts",
       "Advanced diagnostics. Personal treatments. Better results.",
-      "Därför väljer patienter Vivaci",
+      "That is why patients choose Vivaci",
       "Book your free consultation"
     ]
   }

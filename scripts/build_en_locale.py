@@ -16,6 +16,9 @@ CONTENT_ADMIN_URL = json.loads(SITE_URLS.read_text(encoding="utf-8")).get(
 )
 
 LABELS = {
+    "/ deltagare exkl. moms": "/ participant excl. VAT",
+    "Alla produkter": "All products",
+    "Av": "By",
     "Acne": "Acne",
     "Acnärr": "Acne scars",
     "All plastikkirurgi": "All plastic surgery",
@@ -46,6 +49,7 @@ LABELS = {
     "Känslig hud": "Sensitive skin",
     "Läppförstoring": "Lip enhancement",
     "Melasma": "Melasma",
+    "Mer": "More",
     "Mörka ringar": "Dark circles",
     "Ojämn hudton": "Uneven skin tone",
     "Om oss": "About us",
@@ -296,6 +300,8 @@ def main() -> None:
             "searchEmpty": "No results.",
             "close": "Close",
             "cart": "Cart",
+            "products": "Products",
+            "education": "Education",
             "popularTreatments": "Popular treatments",
         },
         "cart": {
@@ -307,9 +313,19 @@ def main() -> None:
             "continueShopping": "Continue shopping",
             "decrease": "Decrease quantity",
             "increase": "Increase quantity",
+            "remove": "Remove",
             "payments": "Payment options",
         },
         "footer": {"contact": "Contact"},
+        "finder": {
+            "searchPlaceholder": "Search treatments",
+            "emptySearch": "No treatments match your search.",
+            "emptyCategory": "No treatments in this category.",
+            "readMore": "Read more",
+            "registerInterest": "Register your interest",
+            "guidance": "Need guidance?",
+            "bookConsultation": "Book a consultation",
+        },
         "page404": {
             "title": "Page not found",
             "lead": "The page you are looking for does not exist or has moved.",

@@ -12,9 +12,13 @@ import {
 } from "@/components/ui/command";
 import {
   sidebarCommandClassName,
-  sidebarCommandInputClassName,
+  sidebarCommandGroupClassName,
   sidebarCommandItemActiveClassName,
+  sidebarCommandInputClassName,
   sidebarCommandListClassName,
+  sidebarCommandMutedClassName,
+  sidebarCommandScrollHintClassName,
+  type PagePickerSurface,
 } from "@/lib/sidebar-command-styles";
 import { cn } from "@/lib/utils";
 
@@ -32,6 +36,7 @@ type Props = {
   onSelect: (id: string) => void;
   searchPlaceholder?: string;
   emptyLabel?: string;
+  surface?: PagePickerSurface;
   className?: string;
 };
 
@@ -43,6 +48,7 @@ export function SidebarPagePicker({
   onSelect,
   searchPlaceholder = "Sök…",
   emptyLabel = "Ingen träff.",
+  surface = "sidebar",
   className,
 }: Props) {
   const listRef = useRef<HTMLDivElement>(null);
@@ -82,25 +88,41 @@ export function SidebarPagePicker({
     updateScrollHint();
   }, [pages, query, updateScrollHint]);
 
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      const activeItem = listRef.current?.querySelector<HTMLElement>(
+        '[aria-current="page"]'
+      );
+      activeItem?.scrollIntoView({ block: "center" });
+      updateScrollHint();
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [activeId, updateScrollHint]);
+
   return (
-    <Command shouldFilter={false} className={sidebarCommandClassName(className)}>
+    <Command
+      shouldFilter={false}
+      className={sidebarCommandClassName(className, surface)}
+    >
       <CommandInput
         placeholder={searchPlaceholder}
         value={query}
         onValueChange={onQueryChange}
-        className={sidebarCommandInputClassName}
+        className={sidebarCommandInputClassName(surface)}
       />
       <CommandList
         ref={listRef}
         onScroll={updateScrollHint}
-        className={sidebarCommandListClassName}
+        className={sidebarCommandListClassName(surface)}
       >
-        <CommandEmpty className="text-sidebar-foreground/60">{emptyLabel}</CommandEmpty>
+        <CommandEmpty className={sidebarCommandMutedClassName(surface)}>
+          {emptyLabel}
+        </CommandEmpty>
         {filtered.map((group) => (
           <CommandGroup
             key={group.key}
             heading={group.key}
-            className="text-sidebar-foreground **:[[cmdk-group-heading]]:text-sidebar-foreground/50"
+            className={sidebarCommandGroupClassName(surface)}
           >
             {group.items.map((page) => {
               const active = page.id === activeId;
@@ -110,7 +132,7 @@ export function SidebarPagePicker({
                   value={page.id}
                   aria-current={active ? "page" : undefined}
                   onSelect={() => onSelect(page.id)}
-                  className={cn(sidebarCommandItemActiveClassName(active))}
+                  className={cn(sidebarCommandItemActiveClassName(active, surface))}
                 >
                   <span className="truncate font-medium">{page.title}</span>
                 </CommandItem>
@@ -122,7 +144,10 @@ export function SidebarPagePicker({
       {hasMoreBelow ? (
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-x-1 bottom-0 flex h-10 items-end justify-center gap-1 bg-gradient-to-t from-sidebar via-sidebar/90 to-transparent pb-1 text-[0.65rem] text-sidebar-foreground/55"
+          className={cn(
+            "pointer-events-none absolute inset-x-1 bottom-0 flex h-10 items-end justify-center gap-1 bg-gradient-to-t to-transparent pb-1 text-[0.65rem]",
+            sidebarCommandScrollHintClassName(surface)
+          )}
         >
           <ChevronDown className="size-3" />
           <span>Scrolla för fler</span>

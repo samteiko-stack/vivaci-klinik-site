@@ -3,29 +3,41 @@
     "language": "Language",
     "search": "Search",
     "searchTitle": "Search",
-    "searchPlaceholder": "Search treatments or pages",
+    "searchPlaceholder": "Search for treatments or pages",
     "searchEmpty": "No results.",
     "close": "Close",
     "cart": "Cart",
+    "products": "Products",
+    "education": "Education",
     "popularTreatments": "Popular treatments"
   },
   "cart": {
     "title": "Cart",
-    "empty": "Your cart is empty.",
-    "shippingNote": "Shipping is calculated at checkout.",
+    "empty": "Your basket is empty.",
+    "shippingNote": "Delivery charges are calculated at checkout.",
     "subtotal": "Subtotal",
     "checkout": "Checkout",
     "continueShopping": "Continue shopping",
-    "decrease": "Decrease quantity",
+    "decrease": "Reduce quantity",
     "increase": "Increase quantity",
+    "remove": "Remove",
     "payments": "Payment options"
   },
   "footer": {
     "contact": "Contact"
   },
+  "finder": {
+    "searchPlaceholder": "Search treatments",
+    "emptySearch": "No treatments match your search.",
+    "emptyCategory": "No treatments in this category.",
+    "readMore": "Read more",
+    "registerInterest": "Register your interest",
+    "guidance": "Need guidance?",
+    "bookConsultation": "Book a consultation"
+  },
   "page404": {
     "title": "Page not found",
-    "lead": "The page you are looking for does not exist or has moved.",
+    "lead": "The page you are looking for does not exist or has been moved.",
     "homeCta": "Back to home"
   }
 }

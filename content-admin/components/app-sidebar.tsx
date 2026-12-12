@@ -2,32 +2,27 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import * as React from "react";
+import type { ComponentProps } from "react";
+import { usePathname } from "next/navigation";
 import {
   BookOpen,
-  ChevronRight,
   ExternalLink,
   FileText,
   GraduationCap,
   LogOut,
   Scale,
+  Megaphone,
 } from "lucide-react";
 import { logoutAction } from "@/app/actions/auth";
-import { CreateContentSidebarButton } from "@/components/create-content-ui";
-import { SidebarPagePicker } from "@/components/sidebar-page-picker";
-import { TreatmentPagePickerCommand } from "@/components/TreatmentPagePicker";
-import { useTreatmentPages } from "@/components/treatment-pages-context";
 import {
   ADMIN_BLOGG,
   ADMIN_LEGAL,
   ADMIN_TREATMENTS,
   ADMIN_UTBILDNING,
 } from "@/lib/admin-routes";
-import type { SimpleContentMeta } from "@/lib/simple-json-store-types";
 import { vivaciLogoForDarkBgAdminUrl } from "@/lib/site-image-url";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
+import { Button } from "@/components/ui/button";
 import {
   Sidebar,
   SidebarContent,
@@ -39,9 +34,6 @@ import {
   SidebarMenu,
   SidebarMenuButton,
   SidebarMenuItem,
-  SidebarMenuSub,
-  SidebarMenuSubButton,
-  SidebarMenuSubItem,
   SidebarRail,
   SidebarSeparator,
 } from "@/components/ui/sidebar";
@@ -49,10 +41,11 @@ import {
 const PREVIEW_SITE_URL = "/";
 
 const WORKSPACES = [
+  { key: "campaigns", href: "/admin/kampanjer", label: "Kampanjer", icon: Megaphone },
   {
     key: "treatments",
     href: ADMIN_TREATMENTS,
-    label: "Behandlingssidor",
+    label: "Behandlingar",
     icon: FileText,
   },
   {
@@ -75,90 +68,11 @@ const WORKSPACES = [
   },
 ] as const;
 
-export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
+export function AppSidebar({ ...props }: ComponentProps<typeof Sidebar>) {
   const pathname = usePathname();
-  const router = useRouter();
-  const searchParams = useSearchParams();
-  const onTreatments = pathname.startsWith(ADMIN_TREATMENTS);
-  const onUtbildning = pathname.startsWith(ADMIN_UTBILDNING);
-  const onBlogg = pathname.startsWith(ADMIN_BLOGG);
-  const onLegal = pathname.startsWith(ADMIN_LEGAL);
-  const {
-    filteredPages,
-    pages,
-    query,
-    setQuery,
-    activePageId,
-    requestPageSelect,
-  } = useTreatmentPages();
-
-  const [simplePages, setSimplePages] = React.useState<SimpleContentMeta[]>([]);
-  const [simpleQuery, setSimpleQuery] = React.useState("");
-  const simpleListApi = onUtbildning
-    ? "/api/utbildning"
-    : onBlogg
-      ? "/api/nyheter"
-      : onLegal
-        ? "/api/legal"
-        : null;
-  const simpleRoute = onUtbildning
-    ? ADMIN_UTBILDNING
-    : onBlogg
-      ? ADMIN_BLOGG
-      : onLegal
-        ? ADMIN_LEGAL
-        : null;
-  const activeSlug = searchParams.get("slug") ?? "";
-
-  const workspaceLabel = onUtbildning
-    ? "Utbildning"
-    : onBlogg
-      ? "Blogg"
-      : onLegal
-        ? "Juridik"
-        : onTreatments
-          ? "Behandlingssidor"
-          : "Innehåll";
-
-  const refreshSimpleList = React.useCallback(() => {
-    if (!simpleListApi) return;
-    fetch(simpleListApi, { credentials: "same-origin" })
-      .then((res) => (res.ok ? res.json() : Promise.reject()))
-      .then((data: { pages: SimpleContentMeta[] }) => {
-        setSimplePages(data.pages ?? []);
-      })
-      .catch(() => {
-        setSimplePages([]);
-      });
-  }, [simpleListApi]);
-
-  React.useEffect(() => {
-    if (!simpleListApi) {
-      setSimplePages([]);
-      return;
-    }
-    refreshSimpleList();
-  }, [simpleListApi, refreshSimpleList]);
-
-  React.useEffect(() => {
-    const onPagesChanged = () => refreshSimpleList();
-    window.addEventListener("vivaci:admin-pages-changed", onPagesChanged);
-    return () =>
-      window.removeEventListener("vivaci:admin-pages-changed", onPagesChanged);
-  }, [refreshSimpleList]);
-
-  const simplePickerPages = React.useMemo(
-    () =>
-      simplePages.map((p) => ({
-        id: p.slug,
-        title: p.title,
-        group: p.group,
-      })),
-    [simplePages]
-  );
 
   return (
-    <Sidebar variant="inset" collapsible="offcanvas" {...props}>
+    <Sidebar variant="sidebar" collapsible="offcanvas" {...props}>
       <SidebarHeader className="border-b border-sidebar-border">
         <SidebarMenu>
           <SidebarMenuItem>
@@ -181,75 +95,27 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
       </SidebarHeader>
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel>Vad vill du redigera?</SidebarGroupLabel>
+          <SidebarGroupLabel>Innehåll</SidebarGroupLabel>
           <SidebarGroupContent>
-            <SidebarMenu>
-              <Collapsible defaultOpen className="group/collapsible">
-                <SidebarMenuItem>
-                  <CollapsibleTrigger
-                    render={
-                      <SidebarMenuButton className="hover:bg-sidebar-accent/80" />
-                    }
-                  >
-                    <ChevronRight className="transition-transform group-data-[state=open]/collapsible:rotate-90" />
-                    <span>Innehåll på webbplatsen</span>
-                  </CollapsibleTrigger>
-                  <CollapsibleContent>
-                    <SidebarMenuSub>
-                      {WORKSPACES.map((ws) => {
-                        const active = pathname.startsWith(ws.href);
-                        const Icon = ws.icon;
-                        return (
-                          <SidebarMenuSubItem key={ws.key}>
-                            <SidebarMenuSubButton
-                              isActive={active}
-                              render={<Link href={ws.href} />}
-                            >
-                              <Icon aria-hidden className="size-4" />
-                              <span>{ws.label}</span>
-                            </SidebarMenuSubButton>
-                          </SidebarMenuSubItem>
-                        );
-                      })}
-                    </SidebarMenuSub>
-                  </CollapsibleContent>
-                </SidebarMenuItem>
-              </Collapsible>
+            <SidebarMenu className="gap-1">
+              {WORKSPACES.map((ws) => {
+                const active = pathname.startsWith(ws.href);
+                const Icon = ws.icon;
+                return (
+                  <SidebarMenuItem key={ws.key}>
+                    <SidebarMenuButton
+                      isActive={active}
+                      tooltip={ws.label}
+                      className="h-9 px-2.5 text-sidebar-foreground/75 data-active:bg-sidebar-primary data-active:text-sidebar-primary-foreground data-active:hover:bg-sidebar-primary data-active:hover:text-sidebar-primary-foreground"
+                      render={<Link href={ws.href} />}
+                    >
+                      <Icon aria-hidden />
+                      <span>{ws.label}</span>
+                    </SidebarMenuButton>
+                  </SidebarMenuItem>
+                );
+              })}
             </SidebarMenu>
-          </SidebarGroupContent>
-        </SidebarGroup>
-
-        <SidebarGroup className="flex min-h-0 flex-1 flex-col pt-0">
-          <SidebarGroupLabel>Sidor — {workspaceLabel}</SidebarGroupLabel>
-          <SidebarGroupContent className="flex min-h-0 flex-1 flex-col">
-            <CreateContentSidebarButton />
-            {onTreatments ? (
-              <TreatmentPagePickerCommand
-                pages={filteredPages}
-                query={query}
-                onQueryChange={setQuery}
-                activePageId={activePageId}
-                onSelect={requestPageSelect}
-                className="min-h-0 flex-1 bg-transparent"
-              />
-            ) : simpleRoute ? (
-              <SidebarPagePicker
-                pages={simplePickerPages}
-                query={simpleQuery}
-                onQueryChange={setSimpleQuery}
-                activeId={activeSlug}
-                onSelect={(slug) =>
-                  router.push(`${simpleRoute}?slug=${encodeURIComponent(slug)}`)
-                }
-                searchPlaceholder="Sök utbildning eller artikel…"
-                emptyLabel="Ingen sida matchar."
-                className="min-h-0 flex-1"
-              />
-            ) : (
-              <p className="px-2 text-xs text-sidebar-foreground/60">
-                Välj Behandlingssidor, Utbildning eller Blogg ovan.
-              </p>
-            )}
           </SidebarGroupContent>
         </SidebarGroup>
       </SidebarContent>
@@ -267,7 +133,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
           </SidebarMenuItem>
         </SidebarMenu>
         <SidebarSeparator className="mx-0" />
-        <div className="flex min-w-0 items-center gap-2 px-2 py-1">
+        <div className="flex min-w-0 items-center gap-2 px-2 py-1.5">
           <Avatar size="sm">
             <AvatarFallback className="bg-sidebar-primary text-[0.65rem] font-semibold text-sidebar-primary-foreground">
               VA
@@ -277,20 +143,20 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
             <p className="truncate text-sm font-medium">Vivaci Admin</p>
             <p className="truncate text-xs text-sidebar-foreground/50">Inloggad</p>
           </div>
-        </div>
-        <form action={logoutAction}>
-          <SidebarMenu>
-            <SidebarMenuItem>
-              <SidebarMenuButton
+          <form action={logoutAction} className="shrink-0">
+            <Button
                 type="submit"
-                className="text-sidebar-foreground/70 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground"
+                variant="ghost"
+                size="icon-sm"
+                className="text-sidebar-foreground/60 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground"
+                aria-label="Logga ut"
+                title="Logga ut"
               >
-                <LogOut aria-hidden />
-                <span>Logga ut</span>
-              </SidebarMenuButton>
-            </SidebarMenuItem>
-          </SidebarMenu>
-        </form>
+              <LogOut aria-hidden />
+              <span className="sr-only">Logga ut</span>
+            </Button>
+          </form>
+        </div>
       </SidebarFooter>
       <SidebarRail />
     </Sidebar>

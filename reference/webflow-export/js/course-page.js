@@ -10,7 +10,11 @@
     signalCourseReady();
     return;
   }
-  var match = window.location.pathname.match(/^\/utbildning\/([^/]+)\/?$/);
+  var routePath =
+    window.VivaciLocaleRouting && window.VivaciLocaleRouting.stripLocalePrefix
+      ? window.VivaciLocaleRouting.stripLocalePrefix(window.location.pathname)
+      : window.location.pathname.replace(/^\/en(?=\/|$)/, "") || "/";
+  var match = routePath.match(/^\/utbildning\/([^/]+)\/?$/);
   if (!match) return;
 
   var slug = match[1];
@@ -80,7 +84,7 @@
         var img = node.querySelector(".team8_image");
         if (img && person.image) {
           img.src = person.image;
-          img.alt = person.name ? person.name + " — instruktör" : "";
+          img.alt = person.name || "";
           img.removeAttribute("srcset");
           img.removeAttribute("sizes");
         }
@@ -209,15 +213,20 @@
       }
     }
 
-    var bottom = data.bottomCta || {
-      heading: "Redo att anmäla dig?",
-      body: "Välj ett tillfälle i listan och skicka anmälan med valt datum.",
-      label: "Se tillgängliga datum",
-      contactLabel: "Frågor om behörighet? Kontakta oss",
-      contactHref: "/kontakt",
-    };
     var bottomSec = $('[data-vivaci-section="course-bottom-cta"]');
     if (bottomSec) {
+      var currentHeading = $('[data-vivaci-field="course-bottom-heading"]', bottomSec);
+      var currentBody = $('[data-vivaci-field="course-bottom-body"]', bottomSec);
+      var currentLink = $('[data-vivaci-field="course-bottom-link"]', bottomSec);
+      var currentLinkLabel = currentLink && currentLink.querySelector("div");
+      var currentContact = $('[data-vivaci-field="course-bottom-contact"]', bottomSec);
+      var bottom = data.bottomCta || {
+        heading: currentHeading && currentHeading.textContent,
+        body: currentBody && currentBody.textContent,
+        label: currentLinkLabel && currentLinkLabel.textContent,
+        contactLabel: currentContact && currentContact.textContent,
+        contactHref: currentContact && currentContact.getAttribute("href"),
+      };
       setText($('[data-vivaci-field="course-bottom-heading"]', bottomSec), bottom.heading || "");
       setText($('[data-vivaci-field="course-bottom-body"]', bottomSec), bottom.body || "");
       var bottomLink = $('[data-vivaci-field="course-bottom-link"]', bottomSec);

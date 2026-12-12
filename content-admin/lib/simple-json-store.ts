@@ -5,10 +5,18 @@ import {
   accessContentPath,
   joinContentPath,
   readContentFile,
-  renameContentFile,
   resolveContentPath,
-  writeContentFile,
+  withContentFileLock,
+  writeContentFileAtomically,
 } from "./fs-path";
+import { assertContentWritesAvailable } from "./content-write-guard";
+import { ContentConflictError, contentRevision } from "./content-revision";
+import {
+  getContentDocument,
+  isContentDatabaseConfigured,
+  listContentDocuments,
+  upsertContentDocument,
+} from "./content-db";
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -141,6 +149,17 @@ export async function listSimpleContent(
   const dir = contentDir(kind);
   const pages: SimpleContentMeta[] =
     kind === "utbildning" || kind === "nyheter" ? [HUB_PAGES[kind]] : [];
+  const known = new Set(pages.map((page) => page.slug));
+  for (const doc of await listContentDocuments(kind)) {
+    if (known.has(doc.slug)) continue;
+    known.add(doc.slug);
+    pages.push({
+      slug: doc.slug,
+      title: typeof doc.data.title === "string" ? doc.data.title : doc.slug.replace(/-/g, " "),
+      path: pathForMeta(kind, doc.slug, doc.data),
+      group: "Sidor",
+    });
+  }
 
   let files: string[];
   try {
@@ -149,28 +168,43 @@ export async function listSimpleContent(
     return mergeFromHubJson(kind, pages);
   }
 
-  for (const file of files.filter((f) => f.endsWith(".json") && !EXCLUDE.has(f))) {
-    const slug = file.replace(/\.json$/, "");
-    const raw = await readContentFile(joinContentPath(dir, file));
-    const data = JSON.parse(raw) as Record<string, unknown>;
-    const title =
-      (typeof data.title === "string" && data.title) ||
-      slug.replace(/-/g, " ");
-    pages.push({
-      slug,
-      title,
-      path: pathForMeta(kind, slug, data),
-      group: "Sidor",
-    });
+  const filePages = await Promise.all(
+    files
+      .filter((file) => file.endsWith(".json") && !EXCLUDE.has(file))
+      .map(async (file) => {
+        const slug = file.replace(/\.json$/, "");
+        const raw = await readContentFile(joinContentPath(dir, file));
+        const data = JSON.parse(raw) as Record<string, unknown>;
+        const title =
+          (typeof data.title === "string" && data.title) ||
+          slug.replace(/-/g, " ");
+        return known.has(slug) ? null : {
+          slug,
+          title,
+          path: pathForMeta(kind, slug, data),
+          group: "Sidor",
+        };
+      })
+  );
+  for (const page of filePages) {
+    if (page) pages.push(page);
   }
 
   return mergeFromHubJson(kind, pages);
 }
 
 export async function readSimpleContent(kind: SimpleContentKind, slug: string) {
+  fileFor(kind, slug);
+  const stored = await getContentDocument(kind, "", slug, "sv");
+  if (stored) return stored.data;
   const file = fileFor(kind, slug);
   const raw = await readContentFile(file);
   return JSON.parse(raw) as Record<string, unknown>;
+}
+
+export async function readSimpleContentWithRevision(kind: SimpleContentKind, slug: string) {
+  const data = await readSimpleContent(kind, slug);
+  return { data, revision: contentRevision(data) };
 }
 
 const RESERVED_SIMPLE_SLUGS = new Set(["index", "listing", "blogg-layout"]);
@@ -179,6 +213,8 @@ export async function simpleContentExists(
   kind: SimpleContentKind,
   slug: string
 ): Promise<boolean> {
+  fileFor(kind, slug);
+  if (await getContentDocument(kind, "", slug, "sv")) return true;
   try {
     const file = fileFor(kind, slug);
     await accessContentPath(file);
@@ -199,21 +235,46 @@ export async function createSimpleContent(
   if (await simpleContentExists(kind, slug)) {
     throw new Error("Page already exists");
   }
-  await writeSimpleContent(kind, slug, data);
+  return writeSimpleContent(kind, slug, data);
 }
 
 export async function writeSimpleContent(
   kind: SimpleContentKind,
   slug: string,
-  data: Record<string, unknown>
+  data: Record<string, unknown>,
+  expectedRevision?: string | null
 ) {
+  assertContentWritesAvailable();
   const file = fileFor(kind, slug);
   const json = `${JSON.stringify(data, null, 2)}\n`;
-  const tmp = `${file}.tmp`;
-  await writeContentFile(tmp, json);
-  await renameContentFile(tmp, file);
   const rel = SPECIAL_SLUG_FILE[slug]
     ? joinContentPath(kind, SPECIAL_SLUG_FILE[slug]!)
     : joinContentPath(kind, `${slug}.json`);
-  await mirrorPublicContentJson(rel, json);
+  if (isContentDatabaseConfigured()) {
+    const current = await getContentDocument(kind, "", slug, "sv");
+    if (expectedRevision && current && current.revision !== expectedRevision) {
+      throw new ContentConflictError();
+    }
+    const revision = contentRevision(data);
+    await upsertContentDocument({
+      kind,
+      category: "",
+      slug,
+      locale: "sv",
+      data,
+      revision,
+      sourceRevision: null,
+      translationStatus: "ready",
+    });
+    if (process.env.VERCEL === "1") return revision;
+  }
+  return withContentFileLock(file, async () => {
+    if (expectedRevision) {
+      const current = JSON.parse(await readContentFile(file));
+      if (contentRevision(current) !== expectedRevision) throw new ContentConflictError();
+    }
+    await writeContentFileAtomically(file, json);
+    await mirrorPublicContentJson(rel, json);
+    return contentRevision(data);
+  });
 }

@@ -1,22 +1,22 @@
 {
-  "title": "Mina sidor — vår nya digitala kommunikationsportal",
-  "metaDescription": "Påminnelser, eftervårdsråd och enkel kontakt med kliniken via Vivacis digitala portal.",
-  "category": "Nyhet",
-  "excerpt": "Få påminnelser, eftervårdsråd och enkel kontakt med kliniken via vår nya digitala portal.",
+  "title": "My Pages — our new digital communication portal",
+  "metaDescription": "Reminders, aftercare advice and easy contact with the clinic via Vivaci’s digital portal.",
+  "category": "News",
+  "excerpt": "Receive reminders, aftercare advice and easy access to the clinic via our new digital portal.",
   "date": "Jan 15, 2026",
   "readTime": "3 min read",
   "author": {
     "name": "Maria Ekström",
-    "role": "Sjuksköterska, Vivaci Klinik",
+    "role": "Nurse, Vivaci Clinic",
     "image": "/images/pexels/blog-author.jpg",
-    "bio": "Maria arbetar nära patienter inför och efter behandling och sammanfattar praktiska råd från klinikens team."
+    "bio": "Maria works closely with patients before and after treatment and summarises practical advice from the clinic’s team."
   },
   "heroImage": "/images/pexels/blog-3.jpg",
   "tags": [
-    "Mina sidor",
-    "Digitalt",
+    "My Pages",
+    "Digital",
     "Patient"
   ],
-  "bodyHtml": "<p>Vi har lanserat Mina sidor — en trygg digital yta där du som patient kan följa bokningar, ta del av information efter besök och kommunicera med kliniken på ett mer strukturerat sätt.</p><p>Portalen är tänkt att komplettera, inte ersätta, det personliga mötet. Känsliga medicinska frågor hanteras fortsatt enligt våra rutiner och journalsäkerhet.</p><p>Du får inloggningsuppgifter i samband med ditt besök eller via den e-postadress du registrerat hos oss. Har du frågor om aktivering hjälper receptionen dig gärna.</p><p>Målet är enklare vardag för dig och bättre uppföljning för oss — så att din behandlingsresa blir tydlig från första kontakt till eftervård.</p>",
+  "bodyHtml": "<p>We have launched ‘My Pages’ — a secure digital platform where, as a patient, you can track your appointments, access information following your visits and communicate with the clinic in a more structured way.</p><p>The portal is intended to complement, not replace, face-to-face consultations. Sensitive medical matters will continue to be handled in accordance with our procedures and medical records security policies.</p><p>You will receive your login details during your visit or via the email address you have registered with us. If you have any questions about activating your account, the reception team will be happy to help.</p><p>The aim is to make your day-to-day life easier and to enable us to provide better follow-up care — so that your treatment journey is clear from the first point of contact right through to aftercare.</p>",
   "slug": "mina-sidor-digital-portal"
 }

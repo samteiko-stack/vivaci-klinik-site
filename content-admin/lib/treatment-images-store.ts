@@ -6,9 +6,16 @@ import {
   accessContentPath,
   joinContentPath,
   readContentFile,
-  renameContentFile,
-  writeContentFile,
+  withContentFileLock,
+  writeContentFileAtomically,
 } from "@/lib/fs-path";
+import { assertContentWritesAvailable } from "@/lib/content-write-guard";
+import {
+  getContentDocument,
+  isContentDatabaseConfigured,
+  upsertContentDocument,
+} from "@/lib/content-db";
+import { contentRevision } from "@/lib/content-revision";
 
 type TreatmentImagesCatalog = {
   byHref?: Record<string, string>;
@@ -45,16 +52,13 @@ function publicMirrorPath(sourcePath: string): string | null {
 }
 
 async function writeCatalog(filePath: string, data: TreatmentImagesCatalog): Promise<void> {
+  assertContentWritesAvailable();
   const json = `${JSON.stringify(data, null, 2)}\n`;
-  const tmp = `${filePath}.tmp`;
-  await writeContentFile(tmp, json);
-  await renameContentFile(tmp, filePath);
+  await writeContentFileAtomically(filePath, json);
 
   const mirror = publicMirrorPath(filePath);
   if (mirror) {
-    const mirrorTmp = `${mirror}.tmp`;
-    await writeContentFile(mirrorTmp, json);
-    await renameContentFile(mirrorTmp, mirror);
+    await writeContentFileAtomically(mirror, json);
   }
 }
 
@@ -65,23 +69,43 @@ export async function readTreatmentImagesCatalog(): Promise<TreatmentImagesCatal
 }
 
 export async function getHeroImageForHref(href: string): Promise<string> {
+  const stored = await getContentDocument("treatment-images", "", href.trim(), "sv");
+  if (stored) return typeof stored.data.imagePath === "string" ? stored.data.imagePath : "";
   const catalog = await readTreatmentImagesCatalog();
   const key = href.trim();
   return catalog.byHref?.[key] ?? "";
 }
 
 export async function setHeroImageForHref(href: string, imagePath: string): Promise<void> {
-  const filePath = await resolveCatalogPath();
-  const raw = await readContentFile(filePath);
-  const catalog = JSON.parse(raw) as TreatmentImagesCatalog;
-  const byHref = { ...(catalog.byHref ?? {}) };
-  const key = href.trim();
-  const value = imagePath.trim();
-  if (value) {
-    byHref[key] = value;
-  } else {
-    delete byHref[key];
+  assertContentWritesAvailable();
+  if (isContentDatabaseConfigured()) {
+    const key = href.trim();
+    const data = { imagePath: imagePath.trim() };
+    await upsertContentDocument({
+      kind: "treatment-images",
+      category: "",
+      slug: key,
+      locale: "sv",
+      data,
+      revision: contentRevision(data),
+      sourceRevision: null,
+      translationStatus: "ready",
+    });
+    if (process.env.VERCEL === "1") return;
   }
-  catalog.byHref = byHref;
-  await writeCatalog(filePath, catalog);
+  const filePath = await resolveCatalogPath();
+  await withContentFileLock(filePath, async () => {
+    const raw = await readContentFile(filePath);
+    const catalog = JSON.parse(raw) as TreatmentImagesCatalog;
+    const byHref = { ...(catalog.byHref ?? {}) };
+    const key = href.trim();
+    const value = imagePath.trim();
+    if (value) {
+      byHref[key] = value;
+    } else {
+      delete byHref[key];
+    }
+    catalog.byHref = byHref;
+    await writeCatalog(filePath, catalog);
+  });
 }

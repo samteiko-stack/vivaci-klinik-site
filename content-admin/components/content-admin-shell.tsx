@@ -1,11 +1,11 @@
 "use client";
 
 import type { CSSProperties, ReactNode } from "react";
-import { Suspense } from "react";
+import { Suspense, useState } from "react";
 import { usePathname } from "next/navigation";
-import { ExternalLink, Save } from "lucide-react";
+import { ExternalLink, Files, Save } from "lucide-react";
 import { AppSidebar } from "@/components/app-sidebar";
-import { CreateContentHeaderButton } from "@/components/create-content-ui";
+import { ContentLibraryPanel } from "@/components/content-library-panel";
 import {
   ADMIN_BLOGG,
   ADMIN_LEGAL,
@@ -93,7 +93,7 @@ function EditorBreadcrumbs() {
   );
 }
 
-function EditorHeader() {
+function EditorHeader({ onOpenLibrary }: { onOpenLibrary: () => void }) {
   const pathname = usePathname();
   const onTreatments = pathname.startsWith(ADMIN_TREATMENTS);
   const treatments = useTreatmentPages();
@@ -117,15 +117,24 @@ function EditorHeader() {
     <header className="flex h-14 shrink-0 items-center justify-between gap-3 border-b bg-background/95 px-3 backdrop-blur supports-backdrop-filter:bg-background/80 md:px-4">
       <div className="flex min-w-0 items-center gap-2">
         <SidebarTrigger className="-ml-1" />
+        <Button
+          type="button"
+          variant="outline"
+          size="sm"
+          className="lg:hidden"
+          onClick={onOpenLibrary}
+        >
+          <Files data-icon="inline-start" aria-hidden />
+          Sidor
+        </Button>
         <Separator
           orientation="vertical"
-          className="mr-1 data-[orientation=vertical]:h-4"
+          className="mr-1 hidden data-[orientation=vertical]:h-4 sm:block"
         />
         <EditorBreadcrumbs />
       </div>
 
       <div className="flex shrink-0 items-center gap-2">
-        <CreateContentHeaderButton />
         {canSave ? (
           <Badge
             variant={dirty ? "secondary" : "outline"}
@@ -166,21 +175,30 @@ function EditorHeader() {
 }
 
 export default function ContentAdminShell({ children }: Props) {
+  const [libraryOpen, setLibraryOpen] = useState(false);
+  const campaigns = usePathname().startsWith("/admin/kampanjer");
+
   return (
     <SidebarProvider
       defaultOpen
       className="content-admin-shell h-svh overflow-hidden"
       style={
         {
-          "--sidebar-width": "16rem",
+          "--sidebar-width": "13.5rem",
         } as CSSProperties
       }
     >
       <Suspense fallback={null}>
         <AppSidebar />
       </Suspense>
+      {!campaigns && <Suspense fallback={null}>
+        <ContentLibraryPanel
+          mobileOpen={libraryOpen}
+          onMobileOpenChange={setLibraryOpen}
+        />
+      </Suspense>}
       <SidebarInset className="min-w-0 overflow-hidden bg-background">
-        <EditorHeader />
+        {campaigns ? <header className="flex h-14 shrink-0 items-center gap-3 border-b px-4"><SidebarTrigger /><Separator orientation="vertical" className="h-4" /><span className="text-sm">Innehåll / Kampanjer</span></header> : <EditorHeader onOpenLibrary={() => setLibraryOpen(true)} />}
         <main className="flex min-h-0 flex-1 flex-col overflow-hidden">{children}</main>
       </SidebarInset>
     </SidebarProvider>

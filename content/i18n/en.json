@@ -7,6 +7,8 @@
     "searchEmpty": "No results.",
     "close": "Close",
     "cart": "Cart",
+    "products": "Products",
+    "education": "Education",
     "popularTreatments": "Popular treatments"
   },
   "cart": {
@@ -18,10 +20,20 @@
     "continueShopping": "Continue shopping",
     "decrease": "Decrease quantity",
     "increase": "Increase quantity",
+    "remove": "Remove",
     "payments": "Payment options"
   },
   "footer": {
     "contact": "Contact"
+  },
+  "finder": {
+    "searchPlaceholder": "Search treatments",
+    "emptySearch": "No treatments match your search.",
+    "emptyCategory": "No treatments in this category.",
+    "readMore": "Read more",
+    "registerInterest": "Register your interest",
+    "guidance": "Need guidance?",
+    "bookConsultation": "Book a consultation"
   },
   "page404": {
     "title": "Page not found",

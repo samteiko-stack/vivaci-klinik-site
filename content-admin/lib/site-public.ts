@@ -8,6 +8,7 @@ import {
   joinContentPath,
   resolveContentPath,
 } from "@/lib/fs-path";
+import { listStoredImages } from "@/lib/object-storage";
 
 const IMAGE_EXTENSIONS = new Set([
   ".jpg",
@@ -119,6 +120,17 @@ export async function listSiteImages(options: {
   }
 
   await walk(root);
+  for (const item of await listStoredImages()) {
+    if (
+      query &&
+      !item.path.toLowerCase().includes(query) &&
+      !item.name.toLowerCase().includes(query)
+    ) {
+      continue;
+    }
+    collected.push(item);
+  }
+  collected.sort((a, b) => a.name.localeCompare(b.name, "sv"));
   const total = collected.length;
   const items = collected.slice(offset, offset + limit);
   return { items, total };
