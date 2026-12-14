@@ -64,17 +64,19 @@
 
   function fillRecommendedSlide(slide, product) {
     if (!slide || !product) return;
+    slide.setAttribute("data-product-handle", product.handle);
     var card = slide.querySelector(".product4_item");
     if (!card) return;
-    var link = card.querySelector(".product4_item-link") || card;
-    link.classList.add("is-clickable");
-    if (!link.dataset.vivaciRecBound) {
-      link.dataset.vivaciRecBound = "1";
-      link.addEventListener("click", function (e) {
-        if (e.target.closest("button, .button")) return;
-        window.location.href = product.href;
-      });
-    }
+    card.querySelectorAll(".product4_image-wrapper, .product4_title-wrapper").forEach(function (element) {
+      var link = element;
+      if (element.tagName !== "A") {
+        link = document.createElement("a");
+        link.className = element.className;
+        while (element.firstChild) link.appendChild(element.firstChild);
+        element.replaceWith(link);
+      }
+      link.href = window.VivaciLocaleRouting ? window.VivaciLocaleRouting.localizeHref(product.href) : product.href;
+    });
     var img = card.querySelector(".product4_image");
     if (img && product.image) {
       if (window.VivaciImage) {
@@ -124,6 +126,13 @@
     }
     var wrapper = section.querySelector('[data-vivaci-field="product-rec-slides"]');
     var swiperEl = section.querySelector('[data-vivaci-field="product-rec-swiper"]');
+    if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering && wrapper) {
+      items.forEach(function (product) {
+        var slide = Array.from(wrapper.querySelectorAll("[data-product-handle]")).find(function (node) { return node.getAttribute("data-product-handle") === product.handle; });
+        if (slide) fillRecommendedSlide(slide, product);
+      });
+      return;
+    }
     var template = section.querySelector("[data-vivaci-product-rec-slide-template]");
     if (!wrapper || !swiperEl || !template) return;
     var templateHtml = template.outerHTML;
@@ -188,9 +197,10 @@
   }
 
   function initStaticAccordions(root) {
-    root.querySelectorAll(".product-header1_accordion").forEach(function (acc) {
+    root.querySelectorAll(".product-header1_accordion").forEach(function (acc, index) {
       var heading = acc.querySelector(".product-header1_heading");
-      if (!heading || heading.hasAttribute("data-w-id")) return;
+      if (!heading) return;
+      heading.removeAttribute("data-w-id");
       if (heading.getAttribute("data-vivaci-accordion-bound") === "true") return;
       var details = acc.querySelector(".product-header1_details");
       if (!details) return;
@@ -198,12 +208,16 @@
       heading.setAttribute("data-vivaci-accordion-bound", "true");
       heading.setAttribute("role", "button");
       heading.setAttribute("tabindex", "0");
-      heading.setAttribute("aria-expanded", "false");
+      heading.setAttribute("aria-expanded", String(index === 0));
+      details.style.height = index === 0 ? "auto" : "0px";
+      details.style.overflow = "hidden";
+      acc.classList.toggle("is-open", index === 0);
 
       function toggle() {
         var closed =
           !details.style.height || details.style.height === "0px";
-        details.style.height = closed ? "auto" : "0px";
+        if (window.gsap && !(window.VivaciMotion && window.VivaciMotion.prefersReducedMotion())) window.gsap.to(details, {height:closed ? "auto" : 0,duration:0.25,overwrite:true});
+        else details.style.height = closed ? "auto" : "0px";
         heading.setAttribute("aria-expanded", closed ? "true" : "false");
         acc.classList.toggle("is-open", closed);
       }
@@ -305,6 +319,10 @@
           }
         }
 
+        var lightbox = root.querySelector(".w-lightbox .w-json");
+        if (lightbox && product.image) lightbox.textContent = JSON.stringify({items:[{type:"image",url:product.image,caption:product.title}],group:""}).replace(/</g,"\\u003c");
+        var imageLink = root.querySelector(".w-lightbox");
+        if (imageLink) imageLink.setAttribute("aria-label", uiLabel("Förstora produktbild", "Enlarge product image"));
         var crumbBar = root.querySelector(".breadcrumb_component");
         var crumbs = root.querySelectorAll(".breadcrumb-link div");
         if (crumbs[0]) crumbs[0].textContent = uiLabel("Alla produkter", "All products");

@@ -12,6 +12,7 @@ import {
   LogOut,
   Scale,
   Megaphone,
+  Inbox,
 } from "lucide-react";
 import { logoutAction } from "@/app/actions/auth";
 import {
@@ -41,6 +42,7 @@ import {
 const PREVIEW_SITE_URL = "/";
 
 const WORKSPACES = [
+  { key: "inbox", href: "/admin/inkorg", label: "Inkorg", icon: Inbox },
   { key: "campaigns", href: "/admin/kampanjer", label: "Kampanjer", icon: Megaphone },
   {
     key: "treatments",

@@ -1,5 +1,6 @@
 "use client";
 
+import { courseDateIso, courseDateLabel } from "@/lib/course-dates";
 import type { EditorSectionDef } from "@/components/sectioned-page-editor";
 import {
   FieldGroup,
@@ -79,8 +80,9 @@ export function renderBlogPostSection(
           <div className="grid gap-4 sm:grid-cols-2">
             <FieldGroup label="Datum">
               <Input
-                value={String(doc.date ?? "")}
-                onChange={(e) => onChange(patchObject(doc, "date", e.target.value))}
+                type="date"
+                value={courseDateIso(doc.date)}
+                onChange={(e) => onChange(patchObject(doc, "date", courseDateLabel(e.target.value)))}
               />
             </FieldGroup>
             <FieldGroup label="Lästid">

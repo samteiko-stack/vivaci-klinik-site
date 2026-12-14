@@ -82,15 +82,44 @@
       swiperEl.insertAdjacentElement("afterend", controls);
     }
 
-    var ANIMATION_SPEED = 600;
+    var gestureIndex = null;
+    var gestureMoved = false;
+    var gestureX = 0;
+    function pointerX(event) {
+      var touch = event.changedTouches && event.changedTouches[0];
+      return touch ? touch.clientX : event.clientX;
+    }
+    var gestureEvents = {
+      touchStart: function (sw, event) {
+        gestureIndex = sw.activeIndex;
+        gestureX = pointerX(event);
+        gestureMoved = false;
+      },
+      sliderFirstMove: function () { gestureMoved = true; },
+      touchEnd: function (sw, event) {
+        if (gestureIndex === null) return;
+        var index = gestureIndex;
+        gestureIndex = null;
+        if (!gestureMoved) return;
+        if (Math.abs(pointerX(event) - gestureX) >= 12) {
+          index += sw.swipeDirection === "next" ? 1 : -1;
+        }
+        sw.slideTo(Math.max(0, Math.min(sw.slides.length - 1, index)));
+      },
+    };
+    var ANIMATION_SPEED = 200;
     var EASING = "cubic-bezier(.22, 1, .36, 1)";
     var MIN_SCALE = 0.72;
     var MAX_BLUR = 3;
     var isProductRec =
       swiperEl.getAttribute("data-vivaci-field") === "product-rec-swiper";
     var isTreatmentCards = isTreatmentCardSwiper(swiperEl);
-    var useCarouselFx = !isProductRec && !isTreatmentCards;
-    var useLoop = useCarouselFx && slideCount >= 3;
+    var isExperts = swiperEl.classList.contains("is-vivaci-experts");
+    var expertColumns = Number(swiperEl.getAttribute("data-expert-slides")) === 4 ? 4 : 3;
+    var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var isMirrored = swiperEl.getAttribute("dir") === "rtl";
+    var useCarouselFx = !isProductRec && !isTreatmentCards && !isExperts;
+    var useLoop = false;
     if (isTreatmentCards) {
       swiperEl.classList.add("is-vivaci-treatment-cards");
     }
@@ -108,18 +137,20 @@
     function updateCards(swiper) {
       if (!useCarouselFx) return;
       if (!swiper || swiper.destroyed) return;
-      var translate = swiper.translate || 0;
+      var translate = (swiper.rtlTranslate ? -swiper.translate : swiper.translate) || 0;
       var gap = Number(swiper.params.spaceBetween) || 0;
       swiper.slides.forEach(function (slide) {
         var card = slide.firstElementChild;
         if (!card) return;
         var distance = slide.swiperSlideSize + gap;
         if (!distance || !Number.isFinite(distance)) return;
-        var position = slide.swiperSlideOffset + translate;
+        var position = isMirrored
+          ? swiper.width - slide.swiperSlideSize - slide.swiperSlideOffset + translate
+          : slide.swiperSlideOffset + translate;
         if (position < 0 && position >= -distance) {
           var progress = clamp(-position / distance, 0, 1);
           var scale = 1 - (1 - MIN_SCALE) * progress;
-          var offset = -position;
+          var offset = -position * (isMirrored ? -1 : 1);
           card.style.transform = "translate3d(" + offset + "px, 0, 0) scale(" + scale + ")";
           card.style.opacity = String(1 - progress);
           card.style.filter = "blur(" + MAX_BLUR * progress + "px)";
@@ -164,14 +195,24 @@
     };
 
     var swiper = new Swiper(swiperEl, {
-      slidesPerView: isTreatmentCards
+      slidesPerView: isExperts ? Math.min(1.15, slideCount) : isTreatmentCards
         ? "auto"
         : isProductRec
           ? Math.min(1.2, slideCount)
           : effectiveSlidesPerView(slideCount, 1.25),
       slidesPerGroup: 1,
+      slidesPerGroupAuto: false,
+      simulateTouch: true,
+      allowTouchMove: true,
+      longSwipes: false,
+      shortSwipes: false,
+      threshold: 8,
+      preventClicks: true,
+      preventClicksPropagation: true,
+      preventInteractionOnTransition: false,
       spaceBetween: isTreatmentCards ? 20 : 16,
-      speed: isTreatmentCards ? 450 : ANIMATION_SPEED,
+      speed: reducedMotion ? 0 : ANIMATION_SPEED,
+      keyboard: isExperts ? { enabled: true, onlyInViewport: true } : false,
       grabCursor: true,
       loop: useLoop,
       loopAdditionalSlides: useLoop ? Math.min(slideCount, 6) : 0,
@@ -181,7 +222,9 @@
       observeParents: isTreatmentCards,
       updateOnWindowResize: true,
       resizeObserver: true,
-      breakpoints: isTreatmentCards
+      breakpoints: isExperts
+        ? { 768: { slidesPerView: Math.min(2, slideCount), spaceBetween: 16 }, 992: { slidesPerView: Math.min(expertColumns, slideCount), spaceBetween: 16 } }
+        : isTreatmentCards
         ? {
             768: { spaceBetween: 24 },
           }
@@ -193,14 +236,7 @@
                 spaceBetween: 24,
               },
             },
-      autoplay:
-        !isTreatmentCards && slideCount >= 2
-          ? {
-              delay: 3000,
-              disableOnInteraction: false,
-              pauseOnMouseEnter: true,
-            }
-          : false,
+      autoplay: false,
       navigation: {
         nextEl: controls.querySelector(".swiper-tuesday-next"),
         prevEl: controls.querySelector(".swiper-tuesday-prev"),
@@ -209,7 +245,7 @@
         el: controls.querySelector(".swiper-tuesday-pagination"),
         clickable: true,
       },
-      on: useCarouselFx
+      on: Object.assign(gestureEvents, useCarouselFx
         ? {
             init: function (sw) {
               updateTransitions(sw, 0);
@@ -238,12 +274,15 @@
             },
           }
         : {
+            lock: function () { if (isExperts) controls.hidden = true; },
+            unlock: function () { if (isExperts) controls.hidden = false; },
             init: function (sw) {
+              if (isExperts) controls.hidden = sw.isLocked;
               requestAnimationFrame(function () {
                 if (!sw.destroyed) sw.update();
               });
             },
-          },
+          }),
     });
 
     requestAnimationFrame(function () {

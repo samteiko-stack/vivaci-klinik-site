@@ -60,8 +60,9 @@
     var navLinks = Array.prototype.slice.call(
       root.querySelectorAll(".left-treatment-nav-link")
     );
+    var preserveInitialGrid = document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering;
     var grid = root.querySelector(".treatment-grid");
-    if (grid) grid.classList.add("is-loading-treatments");
+    if (grid && !preserveInitialGrid) grid.classList.add("is-loading-treatments");
     var searchInput = root.querySelector(".filters5_keyword-search input");
 
     var gridOnly = root.hasAttribute("data-finder-grid-only");
@@ -108,7 +109,10 @@
       if (gridOrphanUseQuiz) {
         btn.setAttribute("href", "#");
         btn.setAttribute("data-vivaci-quiz-trigger", "");
-        btn.setAttribute("data-vivaci-quiz-locale", "sv");
+        btn.setAttribute(
+          "data-vivaci-quiz-locale",
+          document.documentElement.getAttribute("data-vivaci-locale") || "sv"
+        );
       } else {
         btn.setAttribute("href", gridOrphanHref);
       }
@@ -385,6 +389,7 @@
     }
 
     function renderGrid(animate) {
+      if (preserveInitialGrid && animate === false) { preserveInitialGrid = false; return; }
       if (!cardTemplate) return;
       if (!gridOnly && !activeCategory) return;
 
@@ -484,22 +489,46 @@
     captureTemplate();
     if (!gridOnly) {
       syncNavLabels();
-      setNavEnabled(false);
+      if (!preserveInitialGrid) setNavEnabled(false);
       wireNav();
-      wireSearch();
     }
+    wireSearch();
 
     function applyFinderUiStrings() {
       if (window.VivaciI18n && window.VivaciI18n.t) {
-        searchPlaceholder = window.VivaciI18n.t(
+        searchPlaceholder = root.getAttribute("data-search-label") || window.VivaciI18n.t(
           "finder.searchPlaceholder",
           null,
           searchPlaceholder
         );
         emptySearch = window.VivaciI18n.t("finder.emptySearch", null, emptySearch);
         emptyCategory = window.VivaciI18n.t("finder.emptyCategory", null, emptyCategory);
+        ctaLabel = window.VivaciI18n.t("finder.readMore", null, ctaLabel);
+        ctaPrimaryLabel = window.VivaciI18n.t(
+          "finder.registerInterest",
+          null,
+          ctaPrimaryLabel
+        );
+        ctaSecondaryLabel = window.VivaciI18n.t(
+          "finder.readMore",
+          null,
+          ctaSecondaryLabel
+        );
+        gridOrphanKicker = window.VivaciI18n.t(
+          "finder.guidance",
+          null,
+          gridOrphanKicker
+        );
+        gridOrphanLabel = window.VivaciI18n.t(
+          "finder.bookConsultation",
+          null,
+          gridOrphanLabel
+        );
       }
-      if (searchInput) searchInput.placeholder = searchPlaceholder;
+      if (searchInput) {
+        searchInput.placeholder = searchPlaceholder;
+        searchInput.setAttribute("aria-label", searchPlaceholder);
+      }
     }
 
     function startFinder() {
@@ -513,7 +542,7 @@
             if (!r.ok) throw new Error(navUrl + " " + r.status);
             return r.json();
           });
-      req
+      return req
         .then(function (data) {
           (data.categories || []).forEach(function (cat) {
             categoriesByLabel[cat.label] = cat.items || [];
@@ -542,7 +571,7 @@
         });
     }
 
-    Promise.resolve(window.__vivaciTreatmentImagesReady).then(startFinder);
+    window.__vivaciFinderReady = Promise.resolve(window.__vivaciFinderReady).then(function () { return window.__vivaciTreatmentImagesReady; }).then(startFinder);
     document.addEventListener("vivaci:i18n-ready", function () {
       applyFinderUiStrings();
       if (!dataLoadStarted) startFinder();

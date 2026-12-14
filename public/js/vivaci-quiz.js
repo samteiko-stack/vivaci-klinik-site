@@ -23,6 +23,8 @@
   };
 
   var rootEl = null;
+  var releaseQuizFocus = null;
+  var quizRequest = 0;
 
   function $(sel, ctx) {
     return (ctx || document).querySelector(sel);
@@ -366,7 +368,10 @@
   function updateOptionSelection(panel, q) {
     syncOptionSelectionClasses(panel);
     var nextBtn = $("[data-quiz-next]", panel);
-    if (nextBtn) nextBtn.disabled = !isStepValid(q);
+    if (nextBtn) {
+      nextBtn.disabled = !isStepValid(q);
+      nextBtn.firstChild.nodeValue = state.stepIndex === visibleQuestions().length - 1 ? ui("finish") : ui("next");
+    }
   }
 
   function buildNavIndex(navJson) {
@@ -537,6 +542,7 @@
   function openQuiz(locale) {
     ensureRoot();
     if (modalClosing) return;
+    var request = ++quizRequest;
     state.locale = locale || DEFAULT_LOCALE;
     state.lastFocus = document.activeElement;
 
@@ -544,6 +550,7 @@
     var overlay = $(".vivaci-quiz-overlay", rootEl);
     var panel = quizPanel();
     dialog.hidden = false;
+    if (window.VivaciMotion) releaseQuizFocus = window.VivaciMotion.focusDialog(dialog);
     overlay.hidden = false;
     rootEl.classList.add("is-open");
     setScrollLock(true);
@@ -552,6 +559,7 @@
 
     loadQuiz(state.locale)
       .then(function (config) {
+        if (request !== quizRequest) return;
         state.config = config;
         resetSession();
         render({ direction: 0 });
@@ -560,6 +568,7 @@
         dialog.focus();
       })
       .catch(function (err) {
+        if (request !== quizRequest) return;
         console.warn("[vivaci-quiz]", err);
         renderError();
         animatePanelContentIn(0);
@@ -568,6 +577,7 @@
 
   function closeQuiz() {
     if (!rootEl || modalClosing || state.phase === "idle") return;
+    quizRequest += 1;
     clearAutoAdvance();
     advanceLock = false;
     var dialog = $(".vivaci-quiz-dialog", rootEl);
@@ -583,6 +593,7 @@
       setScrollLock(false);
       state.phase = "idle";
       modalClosing = false;
+      if (releaseQuizFocus) { releaseQuizFocus(); releaseQuizFocus = null; }
       if (state.lastFocus && state.lastFocus.focus) {
         state.lastFocus.focus();
       }
@@ -1012,7 +1023,7 @@
       '" class="button w-inline-block">' +
       ui("consultCta") +
       "</a>" +
-      '<button type="button" class="button is-secondary" data-quiz-restart">' +
+      '<button type="button" class="button is-secondary" data-quiz-restart>' +
       ui("restart") +
       "</button></div></div>";
 

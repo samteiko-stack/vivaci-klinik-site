@@ -2,6 +2,8 @@
  * Homepage marketing copy from content/homepage-copy.json
  */
 (function () {
+  if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) { window.__vivaciHomeFaqReady = Promise.resolve(); return; }
+
   if (window.__vivaciHomepageCopyLoaded) return;
   window.__vivaciHomepageCopyLoaded = true;
 
@@ -49,7 +51,7 @@
       var heroImg = root.querySelector(
         '.header5_background-image.is-hero, [data-vivaci-field="hero-image"]'
       );
-      if (heroImg) heroImg.src = toSiteImageSrc(data.image);
+      if (heroImg) { heroImg.src = toSiteImageSrc(data.image); heroImg.removeAttribute("srcset"); heroImg.removeAttribute("sizes"); }
     }
   }
 

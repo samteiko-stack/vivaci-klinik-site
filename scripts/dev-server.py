@@ -50,7 +50,10 @@ HTML_ROUTES: dict[str, str] = {
     "/utbildning": "utbildning.html",
     "/plastikkirurgi": "index.html",
     "/problem": "index.html",
-    "/faq": "index.html",
+    "/faq": "faq.html",
+    "/betalningsalternativ": "betalningsalternativ.html",
+    "/recensioner": "recensioner.html",
+    "/fore-och-efter": "fore-och-efter.html",
     "/produkter": "webshop.html",
     "/blogg": "nyheter.html",
     "/nyheter": "nyheter.html",
@@ -300,7 +303,8 @@ def wrap_html(raw: str) -> bytes:
         raw = _strip_navbar_scroll_animation(raw)
         raw = _strip_webflow_ix_preroll_styles(raw)
         raw = _strip_invalid_lottie_images(raw)
-        raw = _inject_after_head(raw, '<base href="/">')
+        if not re.search(r"<base\b", raw, re.IGNORECASE):
+            raw = _inject_after_head(raw, '<base href="/">')
         _locale_tag = (
             '<script src="/js/vivaci-locale-routing.js" type="text/javascript"></script>'
         )

@@ -1,5 +1,6 @@
 "use client";
 
+import { CourseApplications } from "@/components/course-applications";
 import { HubCategoriesEditor } from "@/components/content-editors/hub-categories-editor";
 import {
   BLOG_POST_SECTIONS,
@@ -45,7 +46,7 @@ export function SimpleContentClient({
     (kind === "nyheter" && slug === "listing");
 
   const sections = isHub
-    ? HUB_SECTIONS
+    ? kind === "utbildning" ? [...HUB_SECTIONS, {id:"applications",label:"Anmälningar",description:"Ansökningar till alla utbildningar."}] : HUB_SECTIONS
     : kind === "utbildning"
       ? UTBILDNING_COURSE_SECTIONS
       : kind === "legal"
@@ -65,6 +66,7 @@ export function SimpleContentClient({
       emptyDescription={emptyHint}
       renderSection={(sectionId) => {
         if (!doc) return null;
+        if (kind === "utbildning" && sectionId === "applications") return <CourseApplications course={isHub ? undefined : slug ?? undefined} />;
         if (isHub && sectionId === "hub") {
           return (
             <HubCategoriesEditor

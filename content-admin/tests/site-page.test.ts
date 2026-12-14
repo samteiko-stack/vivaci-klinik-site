@@ -4,6 +4,7 @@ import test from "node:test";
 
 import {
   applyHtmlReplacements,
+  treatmentPageRequest,
   injectJsonBootstrap,
   injectSiteBootstrap,
   injectTreatmentBootstrap,
@@ -67,4 +68,12 @@ test("keeps a smooth navigation fallback for browsers without document transitio
   assert.match(script, /e\.preventDefault\(\)/);
   assert.match(script, /vivaci-page-leaving/);
   assert.match(script, /window\.location\.assign\(destination\)/);
+});
+
+
+test("treatment routes resolve original pretty URLs as well as direct API queries",()=>{
+  assert.deepEqual(treatmentPageRequest(new URL("http://localhost:4000/behandlingar/hydrafacial")),{category:"behandlingar",slug:"hydrafacial",locale:"sv"});
+  assert.deepEqual(treatmentPageRequest(new URL("http://localhost:4000/en/problem/acne?locale=sv")),{category:"problem",slug:"acne",locale:"en"});
+  assert.deepEqual(treatmentPageRequest(new URL("http://localhost:4000/api/site-page?category=plastikkirurgi&slug=liposuction&locale=en")),{category:"plastikkirurgi",slug:"liposuction",locale:"en"});
+  for(const path of ["/api/site-page?category=unknown&slug=test","/behandlingar/../private","/api/site-page?category=problem&slug=../secret"]) assert.equal(treatmentPageRequest(new URL("http://localhost:4000"+path)),null);
 });

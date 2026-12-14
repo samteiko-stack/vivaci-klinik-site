@@ -18,7 +18,11 @@
   };
 
   function slugFromPath() {
-    var path = window.location.pathname.replace(/\/$/, "") || "/";
+    var path =
+      window.VivaciLocaleRouting && window.VivaciLocaleRouting.stripLocalePrefix
+        ? window.VivaciLocaleRouting.stripLocalePrefix(window.location.pathname)
+        : window.location.pathname.replace(/^\/en(?=\/|$)/, "");
+    path = path.replace(/\/$/, "") || "/";
     if (SLUG_BY_PATH[path]) return SLUG_BY_PATH[path];
     var m = path.match(/\/legal\/([^/]+?)(?:\.html)?$/);
     return m ? m[1] : null;
@@ -34,6 +38,7 @@
   }
 
   function load() {
+    if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) return Promise.resolve();
     var slug = slugFromPath();
     if (!slug || !document.querySelector('[data-vivaci-field="legal-body"]')) return;
     var url = "/content/legal/" + slug + ".json";
@@ -49,7 +54,7 @@
         .catch(function () {});
       return;
     }
-    Promise.resolve(typeof fetcher === "function" ? fetcher(url) : fetcher.call(window.VivaciI18n, url))
+    return Promise.resolve(typeof fetcher === "function" ? fetcher(url) : fetcher.call(window.VivaciI18n, url))
       .then(apply)
       .catch(function () {});
   }

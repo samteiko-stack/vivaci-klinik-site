@@ -148,6 +148,7 @@ def hydrate_blog_html(raw: str, data: dict[str, Any]) -> str:
             div.string = data.get("category") or "Nyheter"
 
     _set_text(soup.select_one('[data-vivaci-field="title"]'), data.get("title"))
+    _set_text(soup.select_one('[data-vivaci-field="excerpt"]'), data.get("excerpt"))
     _set_text(
         soup.select_one('[data-vivaci-field="author-name"]'),
         (data.get("author") or {}).get("name"),

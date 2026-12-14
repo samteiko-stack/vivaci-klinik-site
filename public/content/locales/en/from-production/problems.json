@@ -12,22 +12,22 @@
     "recommendedTreatments": [
       {
         "slug": "hydrafacial",
-        "name": "hud HydraFacial HydraFacial är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifier",
+        "name": "HydraFacial",
         "url": "/behandlingar/hydrafacial"
       },
       {
         "slug": "dermapen-4",
-        "name": "hud Dermapen 4 Dermapen 4 är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierad",
+        "name": "Dermapen 4",
         "url": "/behandlingar/dermapen-4"
       },
       {
         "slug": "chemical-peels",
-        "name": "hud Chemical Peels Chemical Peels är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av cer",
+        "name": "Chemical Peels",
         "url": "/behandlingar/chemical-peels"
       },
       {
         "slug": "prx-t33",
-        "name": "hud PRX-T33 PRX-T33 är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade expe",
+        "name": "PRX-T33",
         "url": "/behandlingar/prx-t33"
       }
     ],
@@ -221,22 +221,22 @@
     "recommendedTreatments": [
       {
         "slug": "lpg-alliance",
-        "name": "kropp LPG Alliance LPG Alliance är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certi",
+        "name": "LPG Alliance",
         "url": "/behandlingar/lpg-alliance"
       },
       {
         "slug": "emtone",
-        "name": "kropp EMTONE EMTONE är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade expe",
+        "name": "EMTONE",
         "url": "/behandlingar/emtone"
       },
       {
         "slug": "carboxy-therapy-body",
-        "name": "kropp Carboxy Therapy Carboxy Therapy är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av",
+        "name": "Carboxy Therapy",
         "url": "/behandlingar/carboxy-therapy-body"
       },
       {
         "slug": "subcision",
-        "name": "kropp Subcision Subcision är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierad",
+        "name": "Subcision",
         "url": "/behandlingar/subcision"
       }
     ],
@@ -327,12 +327,12 @@
     "recommendedTreatments": [
       {
         "slug": "dermal-fillers",
-        "name": "injektion Dermal Fillers Dermal Fillers är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs ",
+        "name": "Dermal Fillers",
         "url": "/behandlingar/dermal-fillers"
       },
       {
         "slug": "lpg-alliance",
-        "name": "kropp LPG Alliance LPG Alliance är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certi",
+        "name": "LPG Alliance",
         "url": "/behandlingar/lpg-alliance"
       }
     ],
@@ -600,22 +600,22 @@
     "recommendedTreatments": [
       {
         "slug": "botulinum-toxin",
-        "name": "injektion Botulinum Toxin Botulinum Toxin är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utför",
+        "name": "Botulinum Toxin",
         "url": "/behandlingar/botulinum-toxin"
       },
       {
         "slug": "dermal-fillers",
-        "name": "injektion Dermal Fillers Dermal Fillers är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs ",
+        "name": "Dermal Fillers",
         "url": "/behandlingar/dermal-fillers"
       },
       {
         "slug": "sculptra",
-        "name": "injektion Sculptra Sculptra är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifier",
+        "name": "Sculptra",
         "url": "/behandlingar/sculptra"
       },
       {
         "slug": "dermapen-4",
-        "name": "hud Dermapen 4 Dermapen 4 är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierad",
+        "name": "Dermapen 4",
         "url": "/behandlingar/dermapen-4"
       }
     ],
@@ -698,12 +698,12 @@
     "recommendedTreatments": [
       {
         "slug": "prp-hair",
-        "name": "har PRP Hair PRP Hair är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade ex",
+        "name": "PRP Hair",
         "url": "/behandlingar/prp-hair"
       },
       {
         "slug": "hair-mesotherapy",
-        "name": "har Hair Mesotherapy Hair Mesotherapy är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av",
+        "name": "Hair Mesotherapy",
         "url": "/behandlingar/hair-mesotherapy"
       }
     ],
@@ -933,17 +933,17 @@
     "recommendedTreatments": [
       {
         "slug": "co-fractional-laser",
-        "name": "hud CO₂ Fractional Laser CO₂ Fractional Laser är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen u",
+        "name": "CO₂ Fractional Laser",
         "url": "/behandlingar/co-fractional-laser"
       },
       {
         "slug": "chemical-peels",
-        "name": "hud Chemical Peels Chemical Peels är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av cer",
+        "name": "Chemical Peels",
         "url": "/behandlingar/chemical-peels"
       },
       {
         "slug": "prx-t33",
-        "name": "hud PRX-T33 PRX-T33 är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade expe",
+        "name": "PRX-T33",
         "url": "/behandlingar/prx-t33"
       }
     ],
@@ -1397,7 +1397,7 @@
     "recommendedTreatments": [
       {
         "slug": "laser-hair-removal",
-        "name": "har Laserhårborttagning Permanent reduktion av oönskat hår med Clarity II på Vivaci Klinik i Solna. Behandlingen utförs ",
+        "name": "Laser hair removal",
         "url": "/behandlingar/laser-hair-removal"
       }
     ],
@@ -1479,12 +1479,12 @@
     "recommendedTreatments": [
       {
         "slug": "botulinum-toxin",
-        "name": "injektion Botulinum Toxin Botulinum Toxin är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utför",
+        "name": "Botulinum Toxin",
         "url": "/behandlingar/botulinum-toxin"
       },
       {
         "slug": "dermal-fillers",
-        "name": "injektion Dermal Fillers Dermal Fillers är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs ",
+        "name": "Dermal Fillers",
         "url": "/behandlingar/dermal-fillers"
       }
     ],

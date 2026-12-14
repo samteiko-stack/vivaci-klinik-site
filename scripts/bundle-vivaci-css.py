@@ -12,6 +12,7 @@ OUT = CSS / "vivaci.css"
 
 PARTIALS = [
     "vivaci-tokens.css",
+    "vivaci-typography.css",
     "vivaci-form-surfaces.css",
     "vivaci-webflow-overrides.css",
     "nav-fixes.css",
@@ -23,6 +24,7 @@ PARTIALS = [
     "vivaci-shop.css",
     "vivaci-blog.css",
     "vivaci-legal.css",
+    "vivaci-information.css",
 ]
 
 IMPORT_RE = re.compile(r'^\s*@import\s+url\([^)]+\)\s*;\s*$', re.M)

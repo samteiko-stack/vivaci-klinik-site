@@ -82,14 +82,14 @@ export function ImagePickerDialog({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="flex max-h-[min(32rem,90vh)] flex-col gap-0 p-0 sm:max-w-2xl">
-        <DialogHeader className="border-b px-4 py-3">
+      <DialogContent className="flex h-[min(32rem,90vh)] flex-col gap-0 p-0 sm:max-w-2xl">
+        <DialogHeader className="shrink-0 border-b px-4 py-3">
           <DialogTitle>{title}</DialogTitle>
           <DialogDescription>
             Bilder från <code className="text-xs">public/images</code> i Vivaci-repot.
           </DialogDescription>
         </DialogHeader>
-        <div className="flex items-center gap-2 border-b px-4 py-2">
+        <div className="flex shrink-0 items-center gap-2 border-b px-4 py-2">
           <div className="relative flex-1">
             <Search
               className="pointer-events-none absolute left-2.5 top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
@@ -103,7 +103,7 @@ export function ImagePickerDialog({
             />
           </div>
         </div>
-        <ScrollArea className="min-h-0 flex-1 px-4 py-3">
+        <ScrollArea className="min-h-0 flex-1 overflow-hidden px-4 py-3">
           {error ? (
             <p className="text-sm text-destructive">{error}</p>
           ) : items.length === 0 && !loading ? (
@@ -146,7 +146,7 @@ export function ImagePickerDialog({
             </div>
           ) : null}
         </ScrollArea>
-        <DialogFooter className="border-t px-4 py-3 sm:justify-between">
+        <DialogFooter className="m-0 shrink-0 border-t px-4 py-3 sm:justify-between">
           <p className="text-xs text-muted-foreground tabular-nums">
             {items.length} / {total}
           </p>

@@ -6,7 +6,7 @@
     document.dispatchEvent(new CustomEvent("vivaci:course-page-ready"));
   }
 
-  if (document.documentElement.getAttribute("data-vivaci-course-hydrated")) {
+  if (!window.__vivaciServerRendering && (document.documentElement.hasAttribute("data-vivaci-rendered") || document.documentElement.getAttribute("data-vivaci-course-hydrated"))) {
     signalCourseReady();
     return;
   }
@@ -64,7 +64,8 @@
         var btn = node.querySelector(".button-group a");
         if (btn) {
           btn.className = "is-vivaci-enroll-trigger";
-          btn.setAttribute("href", "#");
+          btn.setAttribute("href", location.pathname + "#kursanmalan");
+          btn.setAttribute("data-course-seats", d.seats || "");
           btn.setAttribute("data-vivaci-course-enroll", "");
           if (d.label) btn.setAttribute("data-course-date", d.label);
           if (d.time) btn.setAttribute("data-course-time", d.time);

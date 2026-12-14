@@ -22,6 +22,9 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 type Props = {
+  id?: string;
+  "aria-labelledby"?: string;
+  "aria-describedby"?: string;
   value: string;
   onChange: (html: string) => void;
   placeholder?: string;
@@ -86,6 +89,7 @@ function ToolbarButton({
 }
 
 export function RichTextField({
+  id, "aria-labelledby": labelledBy, "aria-describedby": describedBy,
   value,
   onChange,
   placeholder = "Skriv brödtext…",
@@ -111,6 +115,11 @@ export function RichTextField({
     },
     editorProps: {
       attributes: {
+        ...(id ? {id} : {}),
+        ...(labelledBy ? {"aria-labelledby":labelledBy} : {}),
+        ...(describedBy ? {"aria-describedby":describedBy} : {}),
+        role: "textbox",
+        "aria-multiline": "true",
         class: cn(
           "tiptap focus:outline-none px-3 py-3 text-sm leading-relaxed text-foreground",
           minHeightClassName,

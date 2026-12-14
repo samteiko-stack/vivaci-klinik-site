@@ -145,7 +145,7 @@
       ]
     },
     "related": {
-      "enabled": false,
+      "enabled": true,
       "heading": "Relaterat",
       "items": []
     },

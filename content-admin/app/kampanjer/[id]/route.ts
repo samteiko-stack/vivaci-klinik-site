@@ -16,5 +16,5 @@ export async function GET(req: Request, ctx: {params:Promise<{id:string}>}) {
     if (!translated || translated.sourceRevision !== doc.revision) return new Response("English translation is being prepared. Please try again shortly.",{status:503,headers:{"Retry-After":"30"}});
     data = translated.data as unknown as Campaign;
   }
-  return new Response(renderCampaign(data,{preview,english,localPreview:process.env.NODE_ENV === "development"}),{headers:{"Content-Type":"text/html; charset=utf-8","Cache-Control":"private, no-store"}});
+  return new Response(renderCampaign({...data,bookingServiceId:doc.data.bookingServiceId},{campaignId:doc.id,preview,english,localPreview:process.env.NODE_ENV === "development"}),{headers:{"Content-Type":"text/html; charset=utf-8","Cache-Control":"private, no-store"}});
 }

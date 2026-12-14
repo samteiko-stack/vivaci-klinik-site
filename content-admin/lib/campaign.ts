@@ -2,6 +2,7 @@ export type Campaign = {
   title: string; published: boolean; offerConfirmed: boolean; expiresAt: string;
   tagline: string; heading: string; intro: string; heroImage: string;
   offerTitle: string; price: string; offerTerms: string; included: string[];
+  bookingServiceId?: number;
   bookingUrl: string; cta: string; aboutTitle: string; about: string;
   benefits: { title: string; text: string }[];
   steps: { title: string; text: string }[];
@@ -80,6 +81,7 @@ export function validateCampaign(value: unknown, publishing = false): Campaign {
   for (const key of ["title", "expiresAt", "tagline", "heading", "intro", "heroImage", "offerTitle", "price", "offerTerms", "bookingUrl", "cta", "aboutTitle", "about", "resultsImage", "resultsText"] as const) {
     if (typeof c[key] !== "string" || c[key].length > 12000) throw new Error(`Ogiltigt fält: ${key}`);
   }
+  if (c.bookingServiceId !== undefined && (!Number.isSafeInteger(c.bookingServiceId) || c.bookingServiceId <= 0)) throw new Error("Välj en giltig Bokadirekt-tjänst");
   if (!c.title.trim() || !c.heading.trim() || !c.cta.trim()) throw new Error("Titel, rubrik och knapptext behövs");
   if (typeof c.published !== "boolean" || typeof c.offerConfirmed !== "boolean") throw new Error("Ogiltig publiceringsstatus");
   if (!validCampaignUrl(c.bookingUrl) || !validCampaignUrl(c.heroImage, true) || (c.resultsImage && !validCampaignUrl(c.resultsImage, true))) throw new Error("Använd en lokal sökväg eller en säker HTTPS-adress");

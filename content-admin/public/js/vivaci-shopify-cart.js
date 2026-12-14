@@ -24,6 +24,7 @@
   if (window.__vivaciShopifyCartLoaded) return;
   window.__vivaciShopifyCartLoaded = true;
 
+  var releaseCartFocus = null;
   var CART_KEY = "vivaci_shopify_cart_id";
   var CART_QTY_KEY = "vivaci_cart_last_qty";
   var cartHydrated = false;
@@ -440,6 +441,7 @@
     var root = document.createElement("div");
     root.id = "vivaci-cart-root";
     root.className = "vivaci-cart-root";
+    root.setAttribute("inert", "");
     root.innerHTML =
       '<div class="vivaci-cart-overlay" data-vivaci-cart-close tabindex="-1" aria-hidden="true"></div>' +
       '<aside class="vivaci-cart-drawer" role="dialog" aria-modal="true" aria-labelledby="vivaci-cart-title">' +
@@ -488,14 +490,20 @@
 
   function openDrawer() {
     mountDrawer();
-    document.getElementById("vivaci-cart-root").classList.add("is-open");
+    var root = document.getElementById("vivaci-cart-root");
+    if (root.classList.contains("is-open")) return;
+    root.removeAttribute("inert"); root.classList.add("is-open");
+    if (window.VivaciMotion) releaseCartFocus = window.VivaciMotion.focusDialog(root.querySelector('[role="dialog"]'));
     document.body.style.overflow = "hidden";
+    root.querySelector("button[data-vivaci-cart-close]").focus();
   }
 
   function closeDrawer() {
     var root = document.getElementById("vivaci-cart-root");
-    if (root) root.classList.remove("is-open");
+    if (!root || !root.classList.contains("is-open")) return;
+    root.classList.remove("is-open"); root.setAttribute("inert", "");
     document.body.style.overflow = "";
+    if (releaseCartFocus) { releaseCartFocus(); releaseCartFocus = null; }
   }
 
   window.addEventListener("vivaci:cart-open", openDrawer);
@@ -505,6 +513,8 @@
     var body = document.querySelector("[data-vivaci-cart-body]");
     var sub = document.querySelector("[data-vivaci-cart-subtotal]");
     if (!body) return;
+    var checkout = document.querySelector('[data-vivaci-cart-checkout]');
+    if (checkout) checkout.disabled = !cart || !cart.totalQuantity || !cart.checkoutUrl;
 
     if (!cart || !cart.totalQuantity) {
       body.innerHTML =

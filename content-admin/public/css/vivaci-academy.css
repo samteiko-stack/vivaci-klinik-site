@@ -40,3 +40,33 @@ a.is-vivaci-enroll-trigger:hover {
 .career21_top-wrapper .button-group {
   flex-shrink: 0;
 }
+
+.career21_item[hidden] { display: none !important; }
+
+/* Application modal shares the site's form controls and typography. */
+.vivaci-application-dialog { position: fixed; inset: 0; width: min(36rem, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: 0; border: var(--vivaci-border-light); border-radius: var(--_ui-styles---radius--medium); background: var(--vivaci-white); color: var(--vivaci-black); overflow: auto; overscroll-behavior: contain; }
+.vivaci-application-dialog::backdrop { background: rgb(23 23 23 / 50%); }
+.vivaci-application-dialog[open] { animation: vivaci-application-enter 200ms ease-out; }
+.vivaci-application-panel { padding: 1.5rem; position: relative; }
+.vivaci-application-close { position: absolute; top: 1rem; right: 1rem; display: grid; place-items: center; width: 2rem; height: 2rem; border: 0; border-radius: 50%; background: var(--vivaci-brand-3); color: inherit; cursor: pointer; }
+.vivaci-application-panel h2 { padding-right: 1.5rem; }
+.vivaci-application-panel .vivaci-modal-form { display: flex; flex-direction: column; gap: .75rem; }
+.vivaci-application-panel .form_field-wrapper { display: flex; flex-direction: column; gap: .25rem; }
+.vivaci-application-panel .form_input { margin: 0; min-height: 2.75rem; padding: .625rem .875rem; border: var(--vivaci-border-light); border-radius: var(--_ui-styles---radius--medium); background: var(--vivaci-white); color: var(--vivaci-black); }
+.vivaci-application-panel .form_input:focus-visible { outline: 2px solid var(--vivaci-black); outline-offset: 2px; }
+.vivaci-application-panel .form_input.is-text-area { min-height: 5rem; }
+.vivaci-application-panel input { accent-color: var(--vivaci-black); }
+.vivaci-application-panel .form_input[type="date"] { color-scheme: light; width: 100%; }
+.vivaci-application-panel p { margin: 0; }
+.vivaci-application-roles { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; padding: 0; border: 0; }
+.vivaci-application-roles legend { margin-bottom: .5rem; }
+.vivaci-application-roles label { display: flex; align-items: center; gap: .35rem; font-size: .875rem; }
+.vivaci-application-consent { display: flex; gap: .5rem; align-items: flex-start; }
+.vivaci-application-consent input { flex-shrink: 0; margin-top: .2rem; }
+.vivaci-application-consent a { text-decoration: underline; }
+.vivaci-application-panel [type="submit"] { width: 100%; margin-top: .25rem; }
+.vivaci-application-panel [data-enroll-error] { color: #b42318; }
+.vivaci-application-panel [data-session-times] label { display: flex; gap: .5rem; align-items: center; }
+@keyframes vivaci-application-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .vivaci-application-dialog[open] { animation: none; } }
+@media (max-width: 479px) { .vivaci-application-panel { padding: 1.25rem; } }

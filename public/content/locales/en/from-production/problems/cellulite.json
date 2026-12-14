@@ -11,22 +11,22 @@
   "recommendedTreatments": [
     {
       "slug": "lpg-alliance",
-      "name": "kropp LPG Alliance LPG Alliance är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certi",
+      "name": "LPG Alliance",
       "url": "/behandlingar/lpg-alliance"
     },
     {
       "slug": "emtone",
-      "name": "kropp EMTONE EMTONE är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade expe",
+      "name": "EMTONE",
       "url": "/behandlingar/emtone"
     },
     {
       "slug": "carboxy-therapy-body",
-      "name": "kropp Carboxy Therapy Carboxy Therapy är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av",
+      "name": "Carboxy Therapy",
       "url": "/behandlingar/carboxy-therapy-body"
     },
     {
       "slug": "subcision",
-      "name": "kropp Subcision Subcision är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierad",
+      "name": "Subcision",
       "url": "/behandlingar/subcision"
     }
   ],

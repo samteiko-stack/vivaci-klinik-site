@@ -176,7 +176,9 @@ function EditorHeader({ onOpenLibrary }: { onOpenLibrary: () => void }) {
 
 export default function ContentAdminShell({ children }: Props) {
   const [libraryOpen, setLibraryOpen] = useState(false);
-  const campaigns = usePathname().startsWith("/admin/kampanjer");
+  const pathname = usePathname();
+  const inbox = pathname.startsWith("/admin/inkorg");
+  const campaigns = pathname.startsWith("/admin/kampanjer") || inbox;
 
   return (
     <SidebarProvider
@@ -198,7 +200,7 @@ export default function ContentAdminShell({ children }: Props) {
         />
       </Suspense>}
       <SidebarInset className="min-w-0 overflow-hidden bg-background">
-        {campaigns ? <header className="flex h-14 shrink-0 items-center gap-3 border-b px-4"><SidebarTrigger /><Separator orientation="vertical" className="h-4" /><span className="text-sm">Innehåll / Kampanjer</span></header> : <EditorHeader onOpenLibrary={() => setLibraryOpen(true)} />}
+        {campaigns ? <header className="flex h-14 shrink-0 items-center gap-3 border-b px-4"><SidebarTrigger /><Separator orientation="vertical" className="h-4" /><span className="text-sm">Innehåll / {inbox ? "Inkorg" : "Kampanjer"}</span></header> : <EditorHeader onOpenLibrary={() => setLibraryOpen(true)} />}
         <main className="flex min-h-0 flex-1 flex-col overflow-hidden">{children}</main>
       </SidebarInset>
     </SidebarProvider>

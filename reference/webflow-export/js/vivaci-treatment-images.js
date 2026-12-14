@@ -55,7 +55,7 @@
     );
   }
 
-  window.__vivaciTreatmentImagesReady = fetch(CATALOG_URL)
+  window.__vivaciTreatmentImagesReady = (window.vivaciFetchJson ? window.vivaciFetchJson(CATALOG_URL).then(function(data){ return {ok:true,json:function(){return Promise.resolve(data);}}; }) : fetch(CATALOG_URL))
     .then(function (res) {
       if (!res.ok) throw new Error("treatment-images.json " + res.status);
       return res.json();

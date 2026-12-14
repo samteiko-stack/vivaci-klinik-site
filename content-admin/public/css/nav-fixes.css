@@ -1024,11 +1024,15 @@ html.vivaci-nav-search-open {
 
   .navbar2_component .navbar7_dropdown-list.w--open {
     pointer-events: auto;
+    overflow: visible;
     margin-top: var(--vivaci-mega-menu-gap);
   }
 
   .navbar2_component .navbar14_dropdown-list.w--open {
     margin-top: 0.375rem;
+    background-color: var(--vivaci-white);
+    border: var(--vivaci-border-light);
+    box-shadow: 0 12px 32px var(--vivaci-overlay-shadow-dropdown);
   }
 
   .navbar2_component .navbar7_dropdown-list.w--open::before {
@@ -1051,7 +1055,9 @@ html.vivaci-nav-search-open {
 
   .navbar2_component .navbar7_dropdown-list.w--open .navbar7_container {
     border-radius: var(--vivaci-radius-sm);
-    background-color: var(--vivaci-brand-1);
+    background-color: var(--vivaci-white);
+    border: var(--vivaci-border-light);
+    box-shadow: 0 12px 32px var(--vivaci-overlay-shadow-dropdown);
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
@@ -1320,7 +1326,7 @@ html.vivaci-nav-search-open {
     width: 100% !important;
     padding: 0 !important;
     overflow: hidden !important;
-    background-color: var(--vivaci-brand-1);
+    background-color: var(--vivaci-white);
   }
 
   .navbar2_component .navbar7_dropdown-list.w--open::before,
@@ -1346,7 +1352,7 @@ html.vivaci-nav-search-open {
     max-height: none !important;
     overflow: hidden !important;
     padding: 0.35rem var(--vivaci-nav-drawer-pad-x) 0.65rem !important;
-    background: var(--vivaci-brand-1) !important;
+    background: var(--vivaci-white) !important;
     box-sizing: border-box;
   }
 
@@ -2991,6 +2997,26 @@ nav.breadcrumb-group {
   padding-top: 0;
 }
 
+/* Standalone split images use the shared media radius; only touching image corners are square. */
+:is(.header36_image-wrapper, .header37_image-wrapper) {
+  border-radius: var(--vivaci-media-radius);
+}
+
+@media (min-width: 992px) {
+  .is-section:has(> .header37_component):not(.is-vivaci-header36--pad-bottom):has(+ .is-section:not(.is-vivaci-header36--pad-top) > .header36_component) .header37_image-wrapper {
+    border-bottom-right-radius: 0;
+  }
+  .is-section:has(> .header37_component):not(.is-vivaci-header36--pad-bottom) + .is-section:not(.is-vivaci-header36--pad-top) > .header36_component .header36_image-wrapper {
+    border-top-left-radius: 0;
+  }
+  .is-section:has(> .header36_component):not(.is-vivaci-header36--pad-bottom):has(+ .is-section:not(.is-vivaci-header36--pad-top) > .header37_component) .header36_image-wrapper {
+    border-bottom-left-radius: 0;
+  }
+  .is-section:has(> .header36_component):not(.is-vivaci-header36--pad-bottom) + .is-section:not(.is-vivaci-header36--pad-top) > .header37_component .header37_image-wrapper {
+    border-top-right-radius: 0;
+  }
+}
+
 header.is-section.is-vivaci-header36--pad-top {
   padding-top: var(--vivaci-section-pad-y);
 }
@@ -3064,4 +3090,14 @@ header.is-section.is-vivaci-header36--pad-bottom {
 
 .container-small {
   max-width: var(--vivaci-container-small);
+}
+
+/* Keep long overview copy capped from the first paint, before measurement attaches its toggle. */
+html[data-vivaci-rendered] .vivaci-read-more__content:not(.is-expanded) { max-height: 9em; overflow: hidden; }
+
+/* Keep every nav control reachable on narrow phones. */
+@media (max-width: 400px) {
+  .navbar14_container { column-gap: .5rem !important; }
+  .vivaci-nav-lang-trigger__code { display: none; }
+  .navbar14_container > .vivaci-nav-actions-slot { margin-right: 0; min-width: 0 !important; }
 }

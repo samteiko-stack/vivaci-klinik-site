@@ -23,6 +23,11 @@ function resolveRepoRoot(): string {
   }
 
   const cwd = process.cwd();
+  const parent = resolveContentPath(cwd, "..");
+  // Prefer editable repository content over the generated content-admin/content copy.
+  if (contentPathExists(joinContentPath(parent, "content-admin", "package.json")) && hasRepoContentTree(parent)) {
+    return parent;
+  }
   const candidates = [
     cwd,
     resolveContentPath(cwd, ".."),

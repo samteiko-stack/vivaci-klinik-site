@@ -5,6 +5,7 @@
   if (window.__vivaciNavActionsLoaded) return;
   window.__vivaciNavActionsLoaded = true;
 
+  var releaseSearchFocus = null;
   var NAV_URL = "/content/from-production/nav.json";
 
   function ui(key, fallback) {
@@ -193,6 +194,7 @@
       '<ul class="vivaci-nav-search__results" data-vivaci-nav-search-results></ul>' +
       "</div></div>";
     root.setAttribute("aria-hidden", "true");
+    root.setAttribute("inert", "");
     document.body.appendChild(root);
 
     root.querySelectorAll("[data-vivaci-nav-search-close]").forEach(function (el) {
@@ -221,6 +223,8 @@
     var panel = root.querySelector(".vivaci-nav-search__panel");
 
     root.setAttribute("aria-hidden", "false");
+    root.removeAttribute("inert");
+    if (window.VivaciMotion) releaseSearchFocus = window.VivaciMotion.focusDialog(panel);
     root.classList.add("is-open");
     document.documentElement.classList.add("vivaci-nav-search-open");
     document.body.style.overflow = "hidden";
@@ -250,6 +254,8 @@
       root.setAttribute("aria-hidden", "true");
       document.documentElement.classList.remove("vivaci-nav-search-open");
       document.body.style.overflow = "";
+      root.setAttribute("inert", "");
+      if (releaseSearchFocus) { releaseSearchFocus(); releaseSearchFocus = null; }
       searchClosing = false;
     });
   }
@@ -448,6 +454,14 @@
     });
   }
 
+  function bindActions(wrapper) {
+    if (wrapper.getAttribute("data-vivaci-nav-actions-bound") === "true") return;
+    wrapper.setAttribute("data-vivaci-nav-actions-bound", "true");
+    mountLangSwitcher(wrapper);
+    var search = wrapper.querySelector("[data-vivaci-nav-search-open]");
+    if (search) search.addEventListener("click", openSearch);
+  }
+
   function mountActions(wrapper) {
     if (wrapper.getAttribute("data-vivaci-nav-actions-mounted") === "true") {
       markShellNavReady();
@@ -487,8 +501,7 @@
       "</sup></span>" +
       "</button></div>";
 
-    mountLangSwitcher(wrapper);
-    wrapper.querySelector("[data-vivaci-nav-search-open]").addEventListener("click", openSearch);
+    bindActions(wrapper);
     if (window.VivaciShopifyCart && window.VivaciShopifyCart.syncNavCount) {
       window.VivaciShopifyCart.syncNavCount();
     }
@@ -571,6 +584,7 @@
     cluster = target.querySelector(".vivaci-nav-actions__cluster");
     if (cluster) {
       target.setAttribute("data-vivaci-nav-actions-mounted", "true");
+      bindActions(target);
       if (window.VivaciShopifyCart && window.VivaciShopifyCart.syncNavCount) {
         window.VivaciShopifyCart.syncNavCount();
       }
@@ -586,6 +600,7 @@
   }
 
   function fetchNavJson() {
+    if (window.vivaciFetchJson) return window.vivaciFetchJson(NAV_URL);
     if (window.VivaciI18n && window.VivaciI18n.fetchContent) {
       return window.VivaciI18n.fetchContent(NAV_URL);
     }

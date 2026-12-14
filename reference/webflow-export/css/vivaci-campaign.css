@@ -1,7 +1,5 @@
 /* Use the marketing page's header50 hero, page-shell and page-content layout. */
-html { font-size: calc(0.5rem + 0.41666666666666663vw); scroll-behavior: smooth; scroll-padding-top: 7rem; }
-@media (max-width: 1440px) { html { font-size: .875rem; } }
-@media (max-width: 479px) { html { font-size: calc(.7497384937238494rem + .41841004184100417vw); } }
+html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
 [data-vivaci-campaign] [hidden] { display: none !important; }
 .campaign-site-header { position: sticky; top: 0; z-index: 20; background: var(--vivaci-surface-page); border-bottom: var(--vivaci-border-light); }
 .campaign-nav { display: flex; align-items: center; gap: clamp(1.25rem, 3vw, 3.5rem); min-height: 5rem; }
@@ -26,12 +24,6 @@ html { font-size: calc(0.5rem + 0.41666666666666663vw); scroll-behavior: smooth;
 .campaign-hero-offer { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; margin-block: 1.35rem 2rem; }
 .campaign-hero-offer strong { border-inline-start: 1px solid currentColor; padding-inline-start: 1rem; }
 .campaign-page .campaign-form-rail { min-width: 0; }
-.campaign-form-rail .layout364_card-content { gap: 1.25rem; box-shadow: 0 4px 16px -6px var(--vivaci-overlay-shadow-soft); }
-.campaign-booking-header { display: grid; gap: .5rem; padding-bottom: 1.25rem; border-bottom: var(--vivaci-border-light); }
-.campaign-booking-header p { margin: 0; text-wrap: balance; }
-.campaign-form-rail .is-vivaci-form-tight { gap: .75rem; }
-.campaign-form-rail .vivaci-contact-form-actions { margin-top: .5rem; }
-.campaign-form-rail .form_field-label { color: var(--vivaci-text-muted); }
 .campaign-picker { position: relative; }
 .campaign-picker-trigger.form_input { display: flex; justify-content: space-between; align-items: center; gap: .75rem; width: 100%; text-align: left; cursor: pointer; }
 .campaign-picker-trigger .w-embed { transform: rotate(90deg); }
@@ -47,8 +39,6 @@ html { font-size: calc(0.5rem + 0.41666666666666663vw); scroll-behavior: smooth;
 .campaign-content-section p + p { margin-top: 1rem; }
 .campaign-eyebrow { margin-bottom: .7rem; }
 .campaign-eyebrow:empty { display: none; }
-.campaign-section-heading { margin-bottom: 1.6rem; }
-#erbjudande > h2 { margin-bottom: 1rem; }
 .campaign-page p { max-width: 65ch; }
 .campaign-page .campaign-included { list-style: none; margin-block: 1.5rem; }
 .campaign-area-guide { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; margin-block: 2rem; }
@@ -68,8 +58,9 @@ html { font-size: calc(0.5rem + 0.41666666666666663vw); scroll-behavior: smooth;
 .campaign-zone summary .w-embed { margin-left: auto; }
 .campaign-zone[open]:not(.is-collapsing) summary .w-embed { transform: rotate(90deg); }
 .campaign-zone p { margin: 0 0 .85rem 2.25rem; }
-.campaign-story > section { padding: clamp(3rem, 6vw, 6rem) max(5%, calc((100% - 80rem) / 2)); border-radius: 0; }
-.campaign-story > #konsultation, .campaign-story > #kliniken, .campaign-story > #kampanj { background: var(--vivaci-surface-raised); }
+.campaign-story > section { border-radius: 0; }
+.campaign-story > #konsultation { background: var(--vivaci-surface-raised); }
+.campaign-story > #omdomen { background: var(--vivaci-surface-muted); }
 .campaign-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: clamp(2rem, 7vw, 7rem); }
 .campaign-split h2 { margin-bottom: 1rem; }
 .campaign-split .layout1_image { aspect-ratio: 5/4; display: block; }
@@ -78,23 +69,11 @@ html { font-size: calc(0.5rem + 0.41666666666666663vw); scroll-behavior: smooth;
 .campaign-consultation-list li { display: grid; grid-template-columns: 1rem 1fr; gap: .8rem; align-items: baseline; padding: 1rem 0; border-top: var(--vivaci-border-light); }
 .campaign-consultation-list li span { color: var(--vivaci-text-muted); }
 [data-vivaci-campaign] blockquote { border: 0; margin: 0; padding: 0; font-style: normal; }
-.campaign-review-featured { margin: 0 0 2rem; }
-.campaign-review-featured figcaption { margin-top: 1.2rem; }
-.campaign-review-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2rem; margin-bottom: 1.5rem; }
-.campaign-review { margin: 0; padding-top: 1.5rem; border-top: var(--vivaci-border-light); }
-.campaign-review figcaption { margin-top: 1rem; text-align: left; }
-.campaign-cta { text-align: center; }
-.campaign-cta p { margin-inline: auto; }
-.campaign-cta h2 { margin-bottom: 1rem; }
 [data-vivaci-campaign] summary { list-style: none; cursor: pointer; }
 [data-vivaci-campaign] summary::-webkit-details-marker { display: none; }
 [data-vivaci-campaign] details[open]:not(.is-collapsing) .faq3_icon-wrapper { transform: rotate(45deg); }
 .campaign-faq-answer { padding: 0 3rem 1.5rem 0; }
 .faq3_icon-wrapper { transition: transform 200ms ease; }
-.campaign-story > #omdomen { border-block: var(--vivaci-border-light); }
-.campaign-review-featured { max-width: 52rem; margin: 0 auto 2.5rem; }
-.campaign-story > #omdomen { text-align: center; }
-.campaign-review-grid { max-width: 64rem; margin-inline: auto; text-align: left; }
 .campaign-clinic-contact { display: flex; align-items: center; gap: 1.2rem 2rem; flex-wrap: wrap; border-top: var(--vivaci-border-light); margin-top: 1.6rem; padding-top: 1.6rem; }
 .campaign-map-link { display: inline-flex; gap: 1rem; align-items: center; text-decoration: none; }
 .campaign-map-link img { width: 5rem; height: 4.5rem; object-fit: cover; border-radius: var(--_ui-styles---radius--medium); }
@@ -110,7 +89,6 @@ html { font-size: calc(0.5rem + 0.41666666666666663vw); scroll-behavior: smooth;
   .campaign-clinic .layout1_image-wrapper { order: 2; }
   .campaign-clinic > :last-child { justify-self: end; }
 }
-#faq { display: grid; grid-template-columns: minmax(0, .6fr) minmax(0, 1fr); align-items: start; gap: 2rem; }
 .campaign-skip { position: absolute; top: -100px; }
 .campaign-skip:focus { top: 0; z-index: 100000; padding: 1rem; background: var(--vivaci-surface-page); }
 @media (max-height: 760px) { .campaign-page .campaign-form-rail { position: relative; top: auto; } }
@@ -135,8 +113,7 @@ html { font-size: calc(0.5rem + 0.41666666666666663vw); scroll-behavior: smooth;
   .campaign-hero .header50_background-image { object-position: 65% center; }
   .campaign-page .page-content { gap: 3.5rem; }
   .campaign-hero .header50_component { max-width: 100%; }
-  #faq { display: block; }
-  .campaign-split, .campaign-review-grid { grid-template-columns: 1fr; gap: 1.8rem; }
+  .campaign-split { grid-template-columns: 1fr; gap: 1.8rem; }
   .campaign-split .layout1_image { aspect-ratio: 3/2; }
 
 }
@@ -164,3 +141,37 @@ html { font-size: calc(0.5rem + 0.41666666666666663vw); scroll-behavior: smooth;
 }
 
 [data-vivaci-campaign] :is(details.faq3_accordion, details.campaign-zone) { box-sizing: border-box; overflow: hidden; }
+
+/* Campaign appointment calendar */
+.campaign-booking-dialog { position: fixed; inset: 0; width: min(36rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: 1.75rem; background: var(--vivaci-surface-page); color: var(--vivaci-text); border: var(--vivaci-border-light); border-radius: var(--vivaci-radius-md); overflow-y: auto; box-shadow: 0 16px 48px var(--vivaci-overlay-shadow-soft); }
+.campaign-booking-dialog::backdrop { background: var(--vivaci-overlay-scrim); }
+.campaign-calendar-header { display: flex; align-items: start; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.campaign-calendar-header p { margin-top: .5rem; }
+.campaign-calendar-close { display: grid; place-items: center; flex: none; width: 2rem; height: 2rem; border: 0; background: transparent; cursor: pointer; }
+.campaign-calendar-navigation { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.campaign-calendar-navigation .button { padding: .6rem; }
+.campaign-calendar-days { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: .3rem; }
+.campaign-calendar-day { display: grid; gap: .3rem; place-items: center; padding: .7rem .25rem; border: var(--vivaci-border-light); border-radius: var(--vivaci-radius-md); background: var(--vivaci-surface-page); cursor: pointer; }
+.campaign-calendar-day:hover { background: var(--vivaci-surface-muted); }
+.campaign-calendar-day[aria-pressed=true] { background: var(--vivaci-black); border-color: var(--vivaci-black); color: var(--vivaci-white); }
+.campaign-booking-dialog [data-booking-status] { margin-block: 1.25rem; }
+.campaign-calendar-slots { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .6rem; }
+.campaign-booking-summary { display: grid; grid-template-columns: auto minmax(0,1fr); gap: .75rem 1rem; margin-block: 1.25rem; }
+.campaign-booking-summary dt { color: var(--vivaci-text-muted); }
+.campaign-booking-summary dd { margin: 0; overflow-wrap: anywhere; }
+.campaign-booking-dialog [data-booking-review] > p { margin-bottom: 1.25rem; }
+.campaign-booking-dialog button:disabled { cursor: not-allowed; opacity: .4; }
+.campaign-booking-dialog button:focus-visible { outline: 2px solid var(--vivaci-black); outline-offset: 3px; }
+@media (prefers-reduced-motion:no-preference) {
+  .campaign-booking-dialog[open] { animation: campaign-detail-in 200ms ease-out; }
+  .campaign-calendar-day { transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+}
+@media (max-width:479px) { .campaign-booking-dialog { padding: 1.25rem; } .campaign-calendar-day .text-size-small { font-size: .75rem; } }
+
+/* Shared card and type primitives; only the sequence and quotation layouts are campaign-specific. */
+.campaign-step { border: var(--vivaci-border-light); }
+.campaign-step-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; }
+.campaign-step-top .w-embed { color: var(--vivaci-text); }
+.campaign-review { margin: 0; border-top: var(--vivaci-border-light); padding-top: 1.5rem; }
+.campaign-review blockquote { margin: 0; border: 0; padding: 0; }
+.campaign-review figcaption { margin-top: auto; padding-top: .5rem; text-align: left; }

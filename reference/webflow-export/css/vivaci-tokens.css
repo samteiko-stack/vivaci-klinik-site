@@ -21,12 +21,13 @@
 
   /* Neutrals */
   --vivaci-white: var(--_primitives---colors--white, #fff);
-  --vivaci-black: var(--_primitives---colors--neutral-darkest, #000);
+  --vivaci-black: #171717;
+  --_primitives---colors--neutral-darkest: var(--vivaci-black);
   --vivaci-ink: var(--vivaci-brand-2);
   --vivaci-text: var(--color-scheme-1--text, var(--vivaci-ink));
   --vivaci-text-muted: var(--_primitives---colors--neutral, #666);
   --vivaci-text-subtle: #6b6b6b;
-  --vivaci-text-nav-desc: rgb(21 25 13 / 0.55);
+  --vivaci-text-nav-desc: rgb(23 23 23 / 0.55);
   --vivaci-neutral-lighter: var(--_primitives---colors--neutral-lighter, #ccc);
   --vivaci-neutral-light: var(--_primitives---colors--neutral-light, #aaa);
 
@@ -53,12 +54,12 @@
   --vivaci-status-success: #3ecf8e;
 
   /* Overlays & scrims */
-  --vivaci-overlay-media-hover: rgb(0 0 0 / 0.27);
-  --vivaci-overlay-scrim: var(--_primitives---opacity--neutral-darkest-40, rgb(21 25 13 / 0.45));
-  --vivaci-overlay-shadow-soft: var(--_primitives---opacity--neutral-darkest-15, rgb(0 0 0 / 0.12));
-  --vivaci-shadow-ink-30: rgb(21 25 13 / 0.3);
-  --vivaci-text-disabled: rgb(21 25 13 / 0.6);
-  --vivaci-overlay-shadow-dropdown: rgb(0 0 0 / 0.08);
+  --vivaci-overlay-media-hover: rgb(23 23 23 / 0.27);
+  --vivaci-overlay-scrim: var(--_primitives---opacity--neutral-darkest-40, rgb(23 23 23 / 0.45));
+  --vivaci-overlay-shadow-soft: var(--_primitives---opacity--neutral-darkest-15, rgb(23 23 23 / 0.12));
+  --vivaci-shadow-ink-30: rgb(23 23 23 / 0.3);
+  --vivaci-text-disabled: rgb(23 23 23 / 0.6);
+  --vivaci-overlay-shadow-dropdown: rgb(23 23 23 / 0.08);
   /* team8 expert portraits — warm dark beige scrim at card foot (no ink / brand-2) */
   --vivaci-overlay-team-scrim-mid: color-mix(
     in srgb,
@@ -84,7 +85,7 @@
   --vivaci-footer-control-bg-hover: rgb(255 255 255 / 0.16);
 
   /* Shop / drawer */
-  --vivaci-shop-overlay: rgb(21 25 13 / 0.45);
+  --vivaci-shop-overlay: rgb(23 23 23 / 0.45);
 
   /*
    * Treatment card component (.is-vivaci-treatment-card on layout527_card-large)
@@ -106,8 +107,8 @@
   /* Carousel nav — readable on white + beige section backgrounds */
   --vivaci-swiper-control-size: 2.5rem;
   --vivaci-swiper-control-bg: var(--vivaci-surface-field);
-  --vivaci-swiper-control-border: rgb(21 25 13 / 0.38);
-  --vivaci-swiper-control-shadow: 0 1px 3px rgb(21 25 13 / 0.1);
+  --vivaci-swiper-control-border: rgb(23 23 23 / 0.38);
+  --vivaci-swiper-control-shadow: 0 1px 3px rgb(23 23 23 / 0.1);
   --vivaci-swiper-control-hover-bg: var(--vivaci-brand-1);
   --vivaci-swiper-control-hover-border: var(--vivaci-brand-2);
   /* On dark / image heroes */
@@ -143,16 +144,15 @@
   --vivaci-text-lg: 1.125rem;
   --vivaci-text-xl: 1.25rem;
 
-  /*
-   * Corner radii — Webflow UI tokens (vivaci-dev.webflow.css) + Vivaci editorial scale.
-   * Never use --_ui-styles---radius--medium with a 0.5rem/0.75rem fallback (Webflow medium is 0.25rem).
-   */
-  --vivaci-radius-ui-small: var(--_ui-styles---radius--small, 0.15rem);
+  /* One rectangular corner radius, including legacy Webflow small/large aliases. */
+  --_ui-styles---radius--small: var(--_ui-styles---radius--medium);
+  --_ui-styles---radius--large: var(--_ui-styles---radius--medium);
   --vivaci-radius-ui-medium: var(--_ui-styles---radius--medium, 0.25rem);
-  --vivaci-radius-ui-large: var(--_ui-styles---radius--large, 0.5rem);
-  --vivaci-radius-sm: var(--vivaci-radius-ui-large);
-  --vivaci-radius-md: var(--vivaci-space-3);
-  --vivaci-radius-lg: var(--vivaci-space-4);
+  --vivaci-radius-ui-small: var(--vivaci-radius-ui-medium);
+  --vivaci-radius-ui-large: var(--vivaci-radius-ui-medium);
+  --vivaci-radius-sm: var(--vivaci-radius-ui-small);
+  --vivaci-radius-md: var(--vivaci-radius-ui-medium);
+  --vivaci-radius-lg: var(--vivaci-radius-ui-large);
   --vivaci-media-radius: var(--vivaci-radius-md);
 
   /* Step list — icon circle + vertical connector (.is-vivaci-step-list) */

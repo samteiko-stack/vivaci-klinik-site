@@ -15,7 +15,15 @@
   }
   var slug = decodeURIComponent(match[1]);
 
+  // Google Material Icons (Apache-2.0): src/content/link and src/social/share.
+  var isEnglish = /^\/en(?=\/|$)/.test(window.location.pathname);
+  var materialLink = "<svg aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" height=\"24\" viewBox=\"0 0 24 24\" width=\"24\"><path d=\"M0 0h24v24H0V0z\" fill=\"none\"/><path d=\"M17 7h-4v2h4c1.65 0 3 1.35 3 3s-1.35 3-3 3h-4v2h4c2.76 0 5-2.24 5-5s-2.24-5-5-5zm-6 8H7c-1.65 0-3-1.35-3-3s1.35-3 3-3h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-2zm-3-4h8v2H8z\"/></svg>";
+  var materialShare = "<svg aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" height=\"24\" viewBox=\"0 0 24 24\" width=\"24\"><path d=\"M0 0h24v24H0V0z\" fill=\"none\"/><path d=\"M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92c0-1.61-1.31-2.92-2.92-2.92zM18 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM6 13c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm12 7.02c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z\"/></svg>";
+
+
+  var boundShareButtons = new WeakSet();
   initShareButtons();
+  if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) return;
 
   function loadPost() {
     var embedded = document.getElementById("vivaci-blog-data");
@@ -73,6 +81,15 @@
 
     document.title = (data.title || "Nyheter") + " — Vivaci Klinik";
     setText('[data-vivaci-field="title"]', data.title);
+    var deck = document.querySelector('[data-vivaci-field="excerpt"]');
+    if (!deck) {
+      deck = document.createElement("p");
+      deck.className = "article-deck";
+      deck.setAttribute("data-vivaci-field", "excerpt");
+      document.querySelector('[data-vivaci-field="title"]').parentElement.insertAdjacentElement("afterend", deck);
+    }
+    deck.textContent = data.excerpt || "";
+    deck.hidden = !data.excerpt;
     setText('[data-vivaci-field="author-name"]', data.author && data.author.name);
     setText('[data-vivaci-field="author-name-footer"]', data.author && data.author.name);
     setText('[data-vivaci-field="date"]', data.date);
@@ -144,96 +161,76 @@
     return document.title.replace(/\s*—\s*Vivaci Klinik\s*$/, "").trim();
   }
 
-  function copyLinkFeedback(link) {
-    var prev = link.getAttribute("aria-label") || "";
-    link.setAttribute("aria-label", "Länk kopierad");
-    window.setTimeout(function () {
-      if (prev) {
-        link.setAttribute("aria-label", prev);
-      }
-    }, 2000);
+
+  function shareFeedback(button, success) {
+    var wrapper = button.closest(".blog-post3-content_share-wrapper");
+    wrapper.querySelector('[role="status"]').textContent = success
+      ? (isEnglish ? "Link copied." : "Länken har kopierats.")
+      : (isEnglish ? "Could not copy the link. Copy the address from your browser." : "Kunde inte kopiera länken. Kopiera adressen från webbläsaren.");
+    button.querySelector("span").textContent = success ? (isEnglish ? "Copied" : "Kopierad") : (isEnglish ? "Copy link" : "Kopiera länk");
+  }
+
+  function fallbackCopy(text) {
+    var active = document.activeElement;
+    var field = document.createElement("textarea");
+    field.value = text;
+    field.setAttribute("readonly", "");
+    field.style.cssText = "position:fixed;left:-9999px;top:0";
+    document.body.appendChild(field);
+    field.select();
+    try {
+      if (!document.execCommand("copy")) throw new Error("Copy unavailable");
+    } finally {
+      field.remove();
+      if (active && active.focus) active.focus({preventScroll:true});
+    }
   }
 
   function initShareButtons() {
+    var topShare = document.querySelector(".blog-post3-header_share-wrapper");
+    if (topShare) topShare.remove();
+    var grid = document.querySelector(".blog-post3-content_share");
+    if (!grid) return;
+    if (!grid.querySelector('[data-vivaci-share="copy"]')) {
+      grid.innerHTML = '<button type="button" class="button is-secondary is-small article-share-action" data-vivaci-share="copy">' + materialLink + '<span></span></button>' +
+        ["linkedin", "x", "facebook"].map(function (platform) {
+          return '<a class="button is-secondary is-small article-share-action" data-vivaci-share="' + platform + '" target="_blank" rel="noopener noreferrer">' + materialShare + '<span></span></a>';
+        }).join("");
+      var status = document.createElement("p");
+      status.className = "article-share-status";
+      status.setAttribute("role", "status");
+      status.setAttribute("aria-live", "polite");
+      grid.parentElement.appendChild(status);
+    }
     var pageUrl = sharePageUrl();
-    var title = sharePageTitle();
     var encodedUrl = encodeURIComponent(pageUrl);
-    var encodedTitle = encodeURIComponent(title);
-
-    var configs = [
-      {
-        label: "Kopiera länk till inlägget",
-        href: pageUrl,
-        action: function (e, link) {
-          e.preventDefault();
-          var text = sharePageUrl();
+    var encodedTitle = encodeURIComponent(sharePageTitle());
+    var urls = {
+      linkedin: "https://www.linkedin.com/sharing/share-offsite/?url=" + encodedUrl,
+      x: "https://twitter.com/intent/tweet?url=" + encodedUrl + "&text=" + encodedTitle,
+      facebook: "https://www.facebook.com/sharer/sharer.php?u=" + encodedUrl,
+    };
+    grid.querySelectorAll("[data-vivaci-share]").forEach(function (control) {
+      var platform = control.getAttribute("data-vivaci-share");
+      var label = platform === "copy" ? (isEnglish ? "Copy link" : "Kopiera länk") : {linkedin:"LinkedIn", x:"X", facebook:"Facebook"}[platform];
+      control.querySelector("span").textContent = label;
+      control.setAttribute("aria-label", platform === "copy" ? label : (isEnglish ? "Share on " : "Dela på ") + label);
+      if (urls[platform]) control.href = urls[platform];
+      if (platform !== "copy" || window.__vivaciServerRendering || boundShareButtons.has(control)) return;
+      boundShareButtons.add(control);
+      control.addEventListener("click", async function () {
+        try {
           if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(function () {
-              copyLinkFeedback(link);
-            });
-            return;
-          }
-          var ta = document.createElement("textarea");
-          ta.value = text;
-          ta.setAttribute("readonly", "");
-          ta.style.position = "absolute";
-          ta.style.left = "-9999px";
-          document.body.appendChild(ta);
-          ta.select();
-          try {
-            document.execCommand("copy");
-            copyLinkFeedback(link);
-          } finally {
-            document.body.removeChild(ta);
-          }
-        },
-      },
-      {
-        label: "Dela på LinkedIn",
-        href:
-          "https://www.linkedin.com/sharing/share-offsite/?url=" + encodedUrl,
-        external: true,
-      },
-      {
-        label: "Dela på X",
-        href:
-          "https://twitter.com/intent/tweet?url=" +
-          encodedUrl +
-          "&text=" +
-          encodedTitle,
-        external: true,
-      },
-      {
-        label: "Dela på Facebook",
-        href: "https://www.facebook.com/sharer/sharer.php?u=" + encodedUrl,
-        external: true,
-      },
-    ];
-
-    document
-      .querySelectorAll(".blog-post3-header_share, .blog-post3-content_share")
-      .forEach(function (grid) {
-        var links = grid.querySelectorAll("a");
-        configs.forEach(function (cfg, i) {
-          var link = links[i];
-          if (!link) {
-            return;
-          }
-          link.setAttribute("aria-label", cfg.label);
-          link.setAttribute("href", cfg.href);
-          if (cfg.external) {
-            link.setAttribute("target", "_blank");
-            link.setAttribute("rel", "noopener noreferrer");
+            try { await navigator.clipboard.writeText(sharePageUrl()); }
+            catch (_) { fallbackCopy(sharePageUrl()); }
           } else {
-            link.removeAttribute("target");
+            fallbackCopy(sharePageUrl());
           }
-          if (cfg.action && link.getAttribute("data-vivaci-share-copy") !== "1") {
-            link.setAttribute("data-vivaci-share-copy", "1");
-            link.addEventListener("click", function (e) {
-              cfg.action(e, link);
-            });
-          }
-        });
+          shareFeedback(control, true);
+        } catch (_) {
+          shareFeedback(control, false);
+        }
       });
+    });
   }
 })();

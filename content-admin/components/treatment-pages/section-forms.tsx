@@ -519,15 +519,7 @@ export function SectionForm({
               onChange={(e) => patch(mutateSection, "related", { heading: e.target.value })}
             />
           </FieldGroup>
-          <CardListEditor
-            items={(section.items ?? []) as Record<string, unknown>[]}
-            fields={[
-              { key: "title", label: "Titel" },
-              { key: "href", label: "Länk", placeholder: "/behandlingar/…" },
-            ]}
-            emptyItem={{ title: "", href: "" }}
-            onChange={(items) => patch(mutateSection, "related", { items })}
-          />
+          <p className="text-sm text-muted-foreground">Visar automatiskt andra sidor från samma kategori.</p>
         </SectionFormBody>
       );
 

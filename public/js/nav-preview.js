@@ -163,6 +163,15 @@
       var label = (a.textContent || "").trim();
       if (label === "Utbildning" || label === "Training") {
         a.setAttribute("href", localizedHref("/utbildning"));
+        a.textContent = window.VivaciI18n
+          ? window.VivaciI18n.t("nav.education", null, "Utbildning")
+          : "Utbildning";
+      }
+      if (label === "Produkter" || label === "Products") {
+        a.setAttribute("href", localizedHref("/produkter"));
+        a.textContent = window.VivaciI18n
+          ? window.VivaciI18n.t("nav.products", null, "Produkter")
+          : "Produkter";
       }
     });
   }
@@ -182,6 +191,11 @@
   function applyMoreLinks(data) {
     var links = data.moreLinks || [];
     var merDrop = document.querySelector(".navbar14_menu-dropdown.w-dropdown");
+    var moreLabel =
+      merDrop && merDrop.querySelector(".navbar14_dropdown-toggle > div:first-child");
+    if (moreLabel && /^\/en(?=\/|$)/.test(window.location.pathname)) {
+      moreLabel.textContent = "More";
+    }
     var list = merDrop && merDrop.querySelector(".navbar14_dropdown-list");
     if (!list || !links.length) return;
     var template = list.querySelector(".navbar14_dropdown-link");
@@ -225,6 +239,18 @@
     });
 
     window.__vivaciNavReady = true;
+    var englishRoute = /^\/en(?=\/|$)/.test(window.location.pathname);
+    var englishData = categories.length && categories[0].label === "Plastic surgery";
+    if (!englishRoute || englishData) {
+      document.documentElement.classList.add("vivaci-nav-content-ready");
+    }
+    document.dispatchEvent(new CustomEvent("vivaci:nav-ready"));
+  }
+
+  function failOpenNav() {
+    if (window.__vivaciNavReady) return;
+    window.__vivaciNavReady = true;
+    document.documentElement.classList.add("vivaci-nav-content-ready");
     document.dispatchEvent(new CustomEvent("vivaci:nav-ready"));
   }
 
@@ -236,24 +262,27 @@
       .then(applyNav)
       .catch(function (e) {
         console.warn("[nav-preview]", e.message);
+        failOpenNav();
       });
   }
 
+  if (document.documentElement.hasAttribute('data-vivaci-rendered') && !window.__vivaciServerRendering) {
+    window.__vivaciNavReady = true;
+    document.documentElement.classList.add('vivaci-nav-content-ready');
+    document.dispatchEvent(new CustomEvent('vivaci:nav-ready'));
+    return;
+  }
   wireTopLevelNavLinks();
 
   function boot() {
     var run = function () {
       syncAllHighlightsLabels();
-      loadNav();
+      return loadNav();
     };
-    if (window.__vivaciI18nReady) {
-      window.__vivaciI18nReady.then(run);
-    } else {
-      run();
-    }
+    return window.__vivaciI18nReady ? window.__vivaciI18nReady.then(run) : run();
   }
 
-  boot();
+  window.__vivaciNavContentReady = boot();
   document.addEventListener("vivaci:i18n-ready", function () {
     syncAllHighlightsLabels();
     loadNav();

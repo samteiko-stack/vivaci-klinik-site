@@ -11,12 +11,12 @@
   "recommendedTreatments": [
     {
       "slug": "botulinum-toxin",
-      "name": "Botulinum Toxin Injection Botulinum Toxin is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out",
+      "name": "Botulinum Toxin",
       "url": "/behandlingar/botulinum-toxin"
     },
     {
       "slug": "dermal-fillers",
-      "name": "Dermal Filler Injections Dermal fillers are one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out",
+      "name": "Dermal Fillers",
       "url": "/behandlingar/dermal-fillers"
     }
   ],

@@ -37,6 +37,7 @@ def prebuild_html_sources() -> None:
     from hydrate_legal_page import build_all as build_legal_pages
     from vivaci_legal_urls import normalize_site_legal_hrefs
 
+    subprocess.run(["node", "--experimental-strip-types", str(SCRIPTS / "build-information-pages.mjs")], check=True, cwd=ROOT)
     build_nyheter_listing()
     build_blog_posts(EXPORT / "nyheter", EXPORT / "blog-page.html")
     legal_tpl = EXPORT / "legal-page.html"
@@ -99,6 +100,11 @@ def main() -> None:
 
     for html in EXPORT.rglob("*.html"):
         rel = html.relative_to(EXPORT).as_posix()
+        if rel.startswith("partials/"):
+            out = public_dir / rel
+            out.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(html, out)
+            continue
         if rel == "index.html":
             req_path = "/"
         else:

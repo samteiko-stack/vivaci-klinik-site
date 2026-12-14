@@ -823,3 +823,6 @@
   padding-right: 0.5rem;
 }
 
+
+.product4_item a.product4_image-wrapper,
+.product4_item a.product4_title-wrapper { color: inherit; text-decoration: none; }

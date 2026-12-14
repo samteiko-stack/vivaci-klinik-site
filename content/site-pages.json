@@ -1,0 +1,90 @@
+{
+  "betalningsalternativ": {
+    "title": "Betalningsalternativ",
+    "intro": "Här hittar du information om hur du kan betala för din behandling hos Vivaci Klinik.",
+    "heroImage": "/images/campaign-vivaci-reception.webp",
+    "sectionTitle": "Betala på det sätt som passar dig",
+    "sectionIntro": "Vi accepterar kort och Swish och erbjuder möjlighet till delbetalning. Kontakta oss inför ditt besök om du vill veta vad som gäller för din behandling.",
+    "cards": [
+      {
+        "title": "Kort",
+        "text": "Betala med kort i samband med ditt besök på kliniken.",
+        "icon": "credit-card"
+      },
+      {
+        "title": "Swish",
+        "text": "Du kan betala med Swish på kliniken. Vi hjälper dig med betalningsuppgifterna vid besöket.",
+        "icon": "smartphone"
+      },
+      {
+        "title": "Delbetalning",
+        "text": "Vill du dela upp betalningen? Kontakta kliniken för information om tillgängliga alternativ, kostnader och villkor.",
+        "icon": "calendar"
+      }
+    ],
+    "detailTitle": "Priset ska vara tydligt före behandlingen",
+    "detailText": "Se våra priser och kontrollera priset för den tjänst du väljer i bokningen. Har du frågor om ett erbjudande eller en behandlingskur hjälper vi dig att reda ut vad som ingår.",
+    "detailLink": "Se prislistan",
+    "detailHref": "/prislista",
+    "secondaryLink": "Avbokning och återbetalning",
+    "secondaryHref": "/avbokning"
+  },
+  "faq": {
+    "title": "Vanliga frågor",
+    "intro": "Svar på frågor om bokning, behandlingar och ditt besök hos Vivaci Klinik.",
+    "heroImage": "/images/campaign-prp-consultation.webp",
+    "sectionTitle": "Vad vill du veta mer om?",
+    "sectionIntro": "Välj ett område eller läs igenom frågorna nedan.",
+    "groups": [
+      {
+        "id": "bokning-och-besok",
+        "title": "Bokning och besök",
+        "indexes": [
+          0,
+          2,
+          7
+        ],
+        "legacyId": "bokning"
+      },
+      {
+        "id": "behandling-och-resultat",
+        "title": "Behandling och resultat",
+        "indexes": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "legacyId": "behandling"
+      },
+      {
+        "id": "priser-och-betalning",
+        "title": "Priser och betalning",
+        "indexes": [
+          1
+        ],
+        "legacyId": "betalning"
+      }
+    ],
+    "bookingAnswer": "Boka din tid via Bokadirekt eller kontakta oss via telefon, e-post eller kontaktsidan. Pris och information om konsultationen framgår i bokningen."
+  },
+  "recensioner": {
+    "title": "Patientrecensioner",
+    "intro": "Patienternas egna ord om bemötandet, behandlingarna och upplevelsen hos Vivaci Klinik.",
+    "heroImage": "/images/campaign-vivaci-reception.webp",
+    "sectionTitle": "Det personliga mötet gör skillnad",
+    "sectionIntro": "",
+    "reviewsLink": "Läs fler recensioner på Bokadirekt"
+  },
+  "fore-och-efter": {
+    "title": "Före & efter",
+    "intro": "Före- och efterbilder från våra behandlingar.",
+    "heroImage": "/images/campaign-prp-treatment.webp",
+    "sectionTitle": "Behandlingsresultat",
+    "sectionIntro": "",
+    "galleryTitle": "Behandlingsresultat",
+    "beforeLabel": "Före",
+    "afterLabel": "Efter",
+    "disclaimer": "Varje resultat är individuellt. Bilder visar enskilda fall och är ingen garanti för ett visst resultat."
+  }
+}

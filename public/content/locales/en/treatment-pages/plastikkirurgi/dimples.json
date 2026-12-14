@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "category": "plastikkirurgi",
+  "category": "cosmetic surgery",
   "slug": "dimples",
   "path": "/plastikkirurgi/dimples",
   "sourceUrl": "https://vivaci-klinik-production.up.railway.app/plastikkirurgi/dimples",
@@ -9,7 +9,7 @@
     "hero": {
       "enabled": true,
       "title": "Dimple creation",
-      "intro": "Gropbildning är ett kirurgiskt ingrepp som skapar naturliga kindergropar för ett leende med mer karaktär och symmetri. På Vivaci Klinik i Solna planeras varje ingrepp individuellt för att passa ditt ansikte.",
+      "intro": "Dimple creation is a surgical procedure that creates natural dimples on the cheeks for a smile with more character and symmetry. At Vivaci Clinic in Solna, every procedure is planned individually to suit your face.",
       "primaryCta": {
         "label": "Free Consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -21,58 +21,58 @@
     },
     "facts": {
       "enabled": true,
-      "title": "Snabba fakta",
-      "summary": "Det första steget är att boka en kostnadsfri konsultation hos oss.",
+      "title": "Quick facts",
+      "summary": "The first step is to book a free consultation with us.",
       "items": [
         {
           "label": "Treatment time",
-          "value": "20–30 min",
+          "value": "20–30 mins",
           "icon": "timer"
         },
         {
-          "label": "Återhämtning",
+          "label": "Recovery",
           "value": "1 to 7",
           "icon": "heart-pulse"
         },
         {
-          "label": "Smärtnivå",
-          "value": "Lokal bedövning",
+          "label": "Pain level",
+          "value": "Local anaesthetic",
           "icon": "bandage"
         },
         {
-          "label": "Pris",
-          "value": "fr. 35 000 kr",
+          "label": "Price",
+          "value": "from 35,000 SEK",
           "icon": "wallet"
         }
       ]
     },
     "overview": {
       "enabled": true,
-      "tagline": "Om behandlingen",
+      "tagline": "About the treatment",
       "heading": "Dimple creation",
       "blocks": [
         {
           "id": "whatIsIt",
-          "heading": "Om behandlingen",
-          "body": "Kindergropar skapas genom att kirurgen formar en liten förbindelse mellan huden och kindmuskeln.\n\nNär du ler dras huden försiktigt inåt och en naturlig grop uppstår.\n\nIngreppet utförs vanligtvis under lokal bedövning och tar cirka 20–30 minuter.",
+          "heading": "About the treatment",
+          "body": "Cheek dimples are created by the surgeon forming a small connection between the skin and the cheek muscle.\n\nWhen you smile, the skin is gently pulled inwards, creating a natural dimple.\n\nThe procedure is usually carried out under local anaesthetic and takes around 20–30 minutes.",
           "enabled": true
         },
         {
           "id": "symptoms",
-          "heading": "Tecken & symtom",
+          "heading": "Signs and symptoms",
           "body": "",
           "enabled": false
         },
         {
           "id": "causes",
-          "heading": "Orsaker",
+          "heading": "Causes",
           "body": "1. Marking the optimal pit location in consultation with you\n\n2. Local anesthesia\n\n3. Small incision on the inside of the cheek\n\n4. Formation of pit by connection between skin and muscle\n\n5. Termination and aftercare instructions",
           "enabled": true
         },
         {
           "id": "assessment",
-          "heading": "Hur vi bedömer det",
-          "body": "Vi diskuterar önskad gropform, placering och symmetri utifrån ditt ansikte.\n\nKirurgen förklarar hur ingreppet utförs, förväntad läkning och vilka resultat som är realistiska.\n\nDu får information om risker, eftervård och kostnad innan du bestämmer dig.",
+          "heading": "Our assessment",
+          "body": "We will discuss the desired shape, placement and symmetry of the dimples based on your facial features.\n\nThe surgeon will explain how the procedure is carried out, the expected healing process and what results are realistic.\n\nYou will be given information about the risks, aftercare and cost before you make your decision.",
           "enabled": true
         }
       ]
@@ -86,28 +86,28 @@
       "enabled": true,
       "items": [
         {
-          "title": "Medicinsk expertis",
+          "title": "Medical expertise",
           "body": "The treatment is performed by licensed personnel with experience in aesthetic medicine."
         },
         {
-          "title": "Skräddarsydd plan",
-          "body": "Vi anpassar Gropbildning (kindergropar) efter dina mål och förutsättningar — med tydliga förväntningar från start."
+          "title": "A bespoke plan",
+          "body": "We tailor our dimple creation service to your goals and circumstances — with clear expectations from the outset."
         },
         {
-          "title": "Trygg klinikmiljö",
-          "body": "Du möter oss i en lugn, exklusiv miljö i Solna där vi går igenom varje steg innan behandling."
+          "title": "A safe clinical environment",
+          "body": "You’ll meet us in a peaceful, exclusive setting in Solna, where we’ll go through every step with you before your treatment."
         }
       ]
     },
     "howItWorks": {
       "enabled": true,
-      "heading": "Så fungerar det",
+      "heading": "How it works",
       "body": "1. Marking the optimal pit location in consultation with you\n\n2. Local anesthesia\n\n3. Small incision on the inside of the cheek\n\n4. Formation of pit by connection between skin and muscle\n\n5. Termination and aftercare instructions",
       "steps": []
     },
     "resultsTimeline": {
       "enabled": false,
-      "heading": "Resultat över tid",
+      "heading": "Results over time",
       "items": []
     },
     "treatmentAreas": {
@@ -116,52 +116,52 @@
     },
     "faq": {
       "enabled": true,
-      "intro": "Här hittar du svar på vanliga frågor om Gropbildning (kindergropar). Boka gärna en kostnadsfri konsultation om du vill gå igenom dina förutsättningar.",
+      "intro": "Here you’ll find answers to frequently asked questions about dimples. Please feel free to book a free consultation if you’d like to discuss your options.",
       "methodCta": {
         "label": "Book a free consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
       },
       "items": [
         {
-          "question": "Är kindergropar permanenta?",
-          "answer": "Ja, gropbildning skapar en permanent förbindelse. Gropar syns tydligast när du ler, vilket efterliknar naturliga kindergropar."
+          "question": "Are dimples permanent?",
+          "answer": "Yes, dimpling creates a permanent connection. Dimples are most visible when you smile, mimicking natural dimples on the cheeks."
         },
         {
-          "question": "Syns gropar hela tiden?",
-          "answer": "Gropar är oftast mest synliga när du ler eller rör ansiktsmusklerna. I vila kan de vara subtila eller knappt synliga, beroende på anatomi."
+          "question": "Are there potholes all the time?",
+          "answer": "Dimples are usually most visible when you smile or move your facial muscles. At rest, they may be subtle or barely visible, depending on your anatomy."
         },
         {
-          "question": "Gör ingreppet ont?",
-          "answer": "Ingreppet utförs under lokal bedövning, så du ska inte känna smärta under proceduren. Lätt ömhet efteråt är normalt."
+          "question": "Does the procedure hurt?",
+          "answer": "The procedure is carried out under local anaesthetic, so you shouldn’t feel any pain during the procedure. A slight tenderness afterwards is normal."
         },
         {
-          "question": "Kan jag välja var gropar placeras?",
-          "answer": "Ja, placering planeras tillsammans med kirurgen vid konsultation utifrån ditt ansikte och önskade utseende."
+          "question": "Can I choose where the potholes are placed?",
+          "answer": "Yes, the placement is planned in consultation with the surgeon, based on your face and your desired appearance."
         },
         {
-          "question": "Hur lång är återhämtningen?",
-          "answer": "De flesta återgår till vardagen inom 1–2 dagar. Svullnad lägger sig vanligtvis inom en vecka."
+          "question": "How long does recovery take?",
+          "answer": "Most people return to their normal routine within 1–2 days. The swelling usually subsides within a week."
         }
       ]
     },
     "related": {
-      "enabled": false,
-      "heading": "Relaterat",
+      "enabled": true,
+      "heading": "Related",
       "items": []
     },
     "beforeAfterCare": {
       "enabled": true,
-      "introBefore": "Informera oss om mediciner, allergier och tidigare ingrepp i ansiktet.",
+      "introBefore": "Please let us know about any medication you are taking, any allergies you have and any previous facial procedures.",
       "before": [
-        "Undvik blodförtunnande preparat enligt instruktion från kirurgen.",
-        "Kom utan smink på behandlingsområdet."
+        "Avoid taking blood-thinning medication as instructed by your surgeon.",
+        "Please arrive with no make-up on the treatment area."
       ],
-      "introAfter": "Håll området rent och följ munhygieninstruktioner.",
+      "introAfter": "Keep the area clean and follow the oral hygiene instructions.",
       "after": [
-        "Undvik intensiv fysisk aktivitet och tryck mot kinderna de första dagarna.",
-        "Ät mjukt kost och undvik att röra området i onödan.",
-        "Kontakta kliniken vid ovanlig smärta, rodnad eller tecken på infektion.",
-        "Omdömen"
+        "Avoid strenuous physical activity and pressure on your cheeks for the first few days.",
+        "Eat soft foods and avoid touching the area unnecessarily.",
+        "Please contact the clinic if you experience unusual pain, redness or signs of infection.",
+        "Reviews"
       ]
     },
     "method": {
@@ -175,7 +175,7 @@
     },
     "quizCta": {
       "enabled": true,
-      "heading": "Osäker på vilken behandling som passar dig?",
+      "heading": "Not sure which treatment is right for you?",
       "intro": "Book a free consultation with one of our experienced therapists. We listen to your goals, assess your prerequisites and develop a plan that is tailored to you — without any compulsion to buy.",
       "primaryCta": {
         "enabled": false
@@ -188,7 +188,7 @@
     "bottomCta": {
       "enabled": true,
       "heading": "Book your free consultation",
-      "intro": "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna.",
+      "intro": "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna.",
       "primaryCta": {
         "label": "Contact us",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -196,9 +196,9 @@
     },
     "beforeAfterGallery": {
       "enabled": false,
-      "heading": "Före & Efter",
-      "intro": "Se resultat från våra behandlingar.",
-      "disclaimer": "Varje resultat är unikt och baserat på individuella förutsättningar.",
+      "heading": "Before & After",
+      "intro": "See the results of our treatments.",
+      "disclaimer": "Every result is unique and based on individual circumstances.",
       "items": []
     }
   }

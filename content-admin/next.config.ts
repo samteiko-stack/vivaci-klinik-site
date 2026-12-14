@@ -22,6 +22,7 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   outputFileTracingRoot: repoRoot,
   outputFileTracingIncludes: {
+    "/kampanjer/*": ["./public/partials/vivaci-bottom-cta.html"],
     "/api/treatment-pages": [
       "./content/treatment-pages/**/*",
       "./content-admin/content/treatment-pages/**/*",
@@ -33,12 +34,15 @@ const nextConfig: NextConfig = {
       "./content-admin/public/content/treatment-pages/**/*",
     ],
     "/api/site-page": [
+      "./content-admin/public/js/**/*",
+      "./content-admin/public/content/**/*.json",
       "./content-admin/public/treatment-page.html",
       "./content-admin/public/content/treatment-pages/**/*",
       "./content-admin/public/content/locales/en/treatment-pages/**/*",
       "./content-admin/public/content/locales/en/replacements.json",
     ],
     "/api/site-shell/[...segments]": [
+      "./content-admin/public/js/**/*",
       "./content-admin/public/**/*.html",
       "./content-admin/public/content/**/*.json",
     ],
@@ -47,6 +51,7 @@ const nextConfig: NextConfig = {
       "./content-admin/content/treatment-pages/**/*",
       "./content-admin/public/content/treatment-pages/**/*",
     ],
+    "/api/course-applications": ["./content-admin/public/content/utbildning/**/*", "./content/utbildning/**/*"],
     "/api/utbildning": [
       "./content/utbildning/**/*",
       "./content-admin/content/utbildning/**/*",

@@ -75,5 +75,12 @@ export async function hasAdminSession() {
 }
 
 export async function deleteAdminSession() {
-  (await cookies()).delete(COOKIE_NAME);
+  // __Host- cookies must retain Secure and Path=/ even when being expired.
+  (await cookies()).set(COOKIE_NAME, "", {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === "production",
+    sameSite: "strict",
+    maxAge: 0,
+    path: "/",
+  });
 }

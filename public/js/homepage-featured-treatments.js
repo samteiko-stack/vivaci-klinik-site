@@ -111,6 +111,7 @@
   }
 
   function hydrate() {
+    if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) return Promise.resolve();
     var root = document.getElementById("vivaci-home-featured-treatments");
     if (!root) return Promise.resolve();
 

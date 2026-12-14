@@ -60,8 +60,9 @@
     var navLinks = Array.prototype.slice.call(
       root.querySelectorAll(".left-treatment-nav-link")
     );
+    var preserveInitialGrid = document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering;
     var grid = root.querySelector(".treatment-grid");
-    if (grid) grid.classList.add("is-loading-treatments");
+    if (grid && !preserveInitialGrid) grid.classList.add("is-loading-treatments");
     var searchInput = root.querySelector(".filters5_keyword-search input");
 
     var gridOnly = root.hasAttribute("data-finder-grid-only");
@@ -388,6 +389,7 @@
     }
 
     function renderGrid(animate) {
+      if (preserveInitialGrid && animate === false) { preserveInitialGrid = false; return; }
       if (!cardTemplate) return;
       if (!gridOnly && !activeCategory) return;
 
@@ -487,14 +489,14 @@
     captureTemplate();
     if (!gridOnly) {
       syncNavLabels();
-      setNavEnabled(false);
+      if (!preserveInitialGrid) setNavEnabled(false);
       wireNav();
-      wireSearch();
     }
+    wireSearch();
 
     function applyFinderUiStrings() {
       if (window.VivaciI18n && window.VivaciI18n.t) {
-        searchPlaceholder = window.VivaciI18n.t(
+        searchPlaceholder = root.getAttribute("data-search-label") || window.VivaciI18n.t(
           "finder.searchPlaceholder",
           null,
           searchPlaceholder
@@ -523,7 +525,10 @@
           gridOrphanLabel
         );
       }
-      if (searchInput) searchInput.placeholder = searchPlaceholder;
+      if (searchInput) {
+        searchInput.placeholder = searchPlaceholder;
+        searchInput.setAttribute("aria-label", searchPlaceholder);
+      }
     }
 
     function startFinder() {
@@ -537,7 +542,7 @@
             if (!r.ok) throw new Error(navUrl + " " + r.status);
             return r.json();
           });
-      req
+      return req
         .then(function (data) {
           (data.categories || []).forEach(function (cat) {
             categoriesByLabel[cat.label] = cat.items || [];
@@ -566,7 +571,7 @@
         });
     }
 
-    Promise.resolve(window.__vivaciTreatmentImagesReady).then(startFinder);
+    window.__vivaciFinderReady = Promise.resolve(window.__vivaciFinderReady).then(function () { return window.__vivaciTreatmentImagesReady; }).then(startFinder);
     document.addEventListener("vivaci:i18n-ready", function () {
       applyFinderUiStrings();
       if (!dataLoadStarted) startFinder();

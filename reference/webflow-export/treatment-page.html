@@ -1409,7 +1409,7 @@ document.addEventListener("DOMContentLoaded", () => {
                       <p class="text-size-regular text-style-muted">På Vivaci börjar varje behandlingsresa med en konsultation. Vi tar oss tid att förstå dina funderingar, bedöma dina individuella behov och hitta den mest lämpliga approachen för dig.</p>
                       <div class="margin-top margin-medium">
                         <div class="button-group">
-                          <a href="#" class="button is-secondary is-small w-inline-block">
+                          <a href="/#vivaci-home-method" class="button is-secondary is-small w-inline-block">
                             <div>Läs mer om vår metod</div>
                             <div class="icon-embed-xxsmall w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" preserveaspectratio="xMidYMid meet" aria-hidden="true" role="img"><path d="m9 18 6-6-6-6"/></svg></div>
                           </a>
@@ -1498,9 +1498,9 @@ document.addEventListener("DOMContentLoaded", () => {
                       <p class="text-size-regular text-style-muted">Erfarna specialister inom estetisk medicin</p>
                     </div>
                   </div>
-                  <div class="team8_list-wrapper">
-                    <div class="w-layout-grid team8_list">
-                      <div class="team8_item">
+                  <div class="team8_list-wrapper swiper-tuesday swiper is-vivaci-experts" data-expert-slides="3">
+                    <div class="team8_list swiper-wrapper">
+                      <div class="team8_item swiper-slide">
                         <div class="margin-bottom margin-small">
                           <div class="team8_image-wrapper"><img sizes="115px" srcset="images/Fillers_0055-p-500.webp 500w, images/Fillers_0055-p-800.webp 800w, images/Fillers_0055-p-1080.webp 1080w, images/Fillers_0055-p-1600.webp 1600w, images/Fillers_0055.webp 1920w" alt="" src="images/Fillers_0055.webp" loading="lazy" class="team8_image">
                             <div class="team8_title-wrapper">
@@ -1510,7 +1510,7 @@ document.addEventListener("DOMContentLoaded", () => {
                           </div>
                         </div>
                       </div>
-                      <div class="team8_item is-down">
+                      <div class="team8_item is-down swiper-slide">
                         <div class="margin-bottom margin-small">
                           <div class="team8_image-wrapper"><img sizes="115px" srcset="images/Morpheus8_0146-p-500.webp 500w, images/Morpheus8_0146-p-800.webp 800w, images/Morpheus8_0146-p-1080.webp 1080w, images/Morpheus8_0146-p-1600.webp 1600w, images/Morpheus8_0146-p-2000.webp 2000w, images/Morpheus8_0146-p-2600.webp 2600w, images/Morpheus8_0146-p-3200.webp 3200w, images/Morpheus8_0146.webp 3840w" alt="" src="images/Morpheus8_0146.webp" loading="lazy" class="team8_image">
                             <div class="team8_title-wrapper">
@@ -1520,7 +1520,7 @@ document.addEventListener("DOMContentLoaded", () => {
                           </div>
                         </div>
                       </div>
-                      <div class="team8_item">
+                      <div class="team8_item swiper-slide">
                         <div class="margin-bottom margin-small">
                           <div class="team8_image-wrapper">
                             <div class="team8_title-wrapper">
@@ -1530,7 +1530,7 @@ document.addEventListener("DOMContentLoaded", () => {
                           </div>
                         </div>
                       </div>
-                      <div class="team8_item is-down">
+                      <div class="team8_item is-down swiper-slide">
                         <div class="margin-bottom margin-small">
                           <div class="team8_image-wrapper">
                             <div class="team8_title-wrapper">
@@ -1703,81 +1703,6 @@ document.addEventListener("DOMContentLoaded", () => {
   will-change: transform;
 }
 </style>
-                    <script>
-document.addEventListener("DOMContentLoaded", () => {
-  document.querySelectorAll(".faq3_list").forEach(list => {
-    const items = [...list.querySelectorAll(".faq3_accordion")];
-    // Initialize all accordions
-    items.forEach((item, index) => {
-      const question = item.querySelector(".faq3_question");
-      const answer = item.querySelector(".faq3_answer");
-      const icon = item.querySelector(".faq3_icon-wrapper");
-      if (!question || !answer || !icon) return;
-      const isFirst = index === 0;
-      gsap.set(answer, {
-        height: isFirst ? "auto" : 0,
-        overflow: "hidden"
-      });
-      gsap.set(icon, {
-        rotation: isFirst ? 45 : 0
-      });
-      item.classList.toggle("is-open", isFirst);
-      question.setAttribute("role", "button");
-      question.setAttribute("tabindex", "0");
-      question.setAttribute("aria-expanded", String(isFirst));
-      function toggle() {
-        const wasOpen = item.classList.contains("is-open");
-        // Close all other accordions
-        items.forEach(other => {
-          const otherAnswer = other.querySelector(".faq3_answer");
-          const otherIcon = other.querySelector(".faq3_icon-wrapper");
-          const otherQuestion = other.querySelector(".faq3_question");
-          if (!otherAnswer || !otherIcon || !otherQuestion) return;
-          if (!other.classList.contains("is-open")) return;
-          other.classList.remove("is-open");
-          otherQuestion.setAttribute("aria-expanded", "false");
-          gsap.to(otherAnswer, {
-            height: 0,
-            duration: 0.55,
-            ease: "power3.inOut",
-            overwrite: true
-          });
-          gsap.to(otherIcon, {
-            rotation: 0,
-            duration: 0.4,
-            ease: "power2.inOut",
-            overwrite: true
-          });
-        });
-        // Open clicked accordion unless it was already open
-        if (!wasOpen) {
-          item.classList.add("is-open");
-          question.setAttribute("aria-expanded", "true");
-          gsap.to(answer, {
-            height: "auto",
-            duration: 0.65,
-            ease: "power3.inOut",
-            overwrite: true
-          });
-          gsap.to(icon, {
-            rotation: 45,
-            duration: 0.45,
-            ease: "power2.out",
-            overwrite: true
-          });
-        }
-      }
-      question.addEventListener("click", toggle);
-      question.addEventListener("keydown", e => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          toggle();
-        }
-      });
-    });
-  });
-});
-</script>
                   </div>
                 </div>
               </div>

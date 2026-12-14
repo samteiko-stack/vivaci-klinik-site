@@ -12,3 +12,5 @@ content-admin/content/
 __pycache__/
 *.pyc
 .env*
+
+.vivaci-private/

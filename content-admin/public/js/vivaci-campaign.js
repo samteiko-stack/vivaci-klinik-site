@@ -155,6 +155,7 @@
   const form = document.querySelector('[data-campaign-form]');
   if (form) {
     form.addEventListener('submit', event => {
+      if (form.dataset.bookingCalendar) return;
       event.preventDefault();
       // Contact details stay on this page until the booking API is connected.
       window.location.assign(form.dataset.bookingUrl);

@@ -75,3 +75,15 @@ export function applyHtmlReplacements(
     return protectedBlocks[Number(index)] ?? "";
   });
 }
+
+
+/** Rewritten handlers may retain the public URL rather than destination query parameters. */
+export function treatmentPageRequest(url: URL): { category: string; slug: string; locale: "sv" | "en" } | null {
+  const pretty = url.pathname.match(/^\/(en\/)?(problem|behandlingar|plastikkirurgi)\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/);
+  if (pretty) return { category: pretty[2], slug: pretty[3], locale: pretty[1] ? "en" : "sv" };
+  if (url.pathname !== "/api/site-page") return null;
+  const category = url.searchParams.get("category") || "";
+  const slug = url.searchParams.get("slug") || "";
+  if (!["problem", "behandlingar", "plastikkirurgi"].includes(category) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) return null;
+  return { category, slug, locale: url.searchParams.get("locale") === "en" ? "en" : "sv" };
+}

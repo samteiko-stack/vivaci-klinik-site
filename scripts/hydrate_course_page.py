@@ -123,10 +123,11 @@ def _fill_dates(soup: BeautifulSoup, dates: list[dict[str, str]] | None) -> None
         btn = item.select_one(".button-group a")
         if btn:
             _normalize_enroll_trigger(btn)
-            btn["href"] = "#"
+            btn["href"] = "#kursanmalan"
             btn["data-vivaci-course-enroll"] = ""
             btn["data-course-date"] = d.get("label", "")
             btn["data-course-time"] = d.get("time", "")
+            btn["data-course-seats"] = d.get("seats", "")
         list_el.append(item)
 
 

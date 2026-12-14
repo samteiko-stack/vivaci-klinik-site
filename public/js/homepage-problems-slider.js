@@ -1,8 +1,10 @@
 /**
- * Homepage Hudproblem carousel — same items/images as Railway production.
+ * Homepage concern and surgery carousels share the established card layout.
  * Exposes window.__vivaciHomeProblemsReady so Swiper init waits for slides.
  */
 (function () {
+  if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) { window.__vivaciHomeProblemsReady = Promise.resolve(); return; }
+
   if (window.__vivaciHomeProblemsSliderLoaded) return;
   window.__vivaciHomeProblemsSliderLoaded = true;
 
@@ -81,27 +83,38 @@
     });
   }
 
-  function hydrate() {
-    var root = document.getElementById("vivaci-home-problems");
+  function hydrate(root, url, surgery) {
     if (!root) return Promise.resolve();
-
     var req = window.vivaciFetchJson
-      ? window.vivaciFetchJson(DATA_URL)
-      : fetch(DATA_URL).then(function (res) {
-          if (!res.ok) throw new Error("home-problems-slider.json " + res.status);
+      ? window.vivaciFetchJson(url)
+      : fetch(url).then(function (res) {
+          if (!res.ok) throw new Error(url + " " + res.status);
           return res.json();
         });
-    return req
-      .then(function (data) {
-        apply(data, root);
-      })
-      .catch(function (err) {
-        console.warn("[vivaci] Hudproblem slider:", err);
-      });
+    return req.then(function (data) {
+      if (surgery) {
+        var category = (data.categories || []).find(function (cat) {
+          return (cat.items || []).some(function (item) { return /^\/plastikkirurgi\/[^/]+$/.test(item.href); });
+        });
+        data = { items: ((category && category.items) || []).map(function (item) {
+          return { name: item.label, href: item.href, image: item.image };
+        }) };
+        if (window.VivaciI18n && window.VivaciI18n.getLocale() === "en") {
+          setText(root.querySelector('[data-vivaci-field="problems-tagline"]'), "Surgery");
+          setText(root.querySelector('[data-vivaci-field="problems-heading"]'), "Plastic surgery");
+          setText(root.querySelector('[data-vivaci-field="problems-intro"]'), "For those seeking more lasting improvements, we offer selective surgical procedures — with a focus on safety, precision and natural-looking results.");
+          setText(root.querySelector('[data-vivaci-field="problems-cta"] > div'), "View all procedures");
+        }
+      }
+      apply(data, root);
+    }).catch(function (err) { console.warn("[vivaci] Homepage carousel:", err); });
   }
 
   function boot() {
-    return hydrate();
+    return Promise.all([
+      hydrate(document.getElementById("vivaci-home-problems"), DATA_URL, false),
+      hydrate(document.getElementById("vivaci-home-surgery"), "/content/behandlingar/listing.json", true),
+    ]);
   }
 
   window.__vivaciHomeProblemsReady = new Promise(function (resolve) {

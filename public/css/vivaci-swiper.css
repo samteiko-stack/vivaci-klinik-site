@@ -60,6 +60,12 @@
   }
 }
 
+@media screen and (min-width: 992px) {
+  [data-vivaci-section="related"] .swiper-tuesday .swiper-slide.is-50p {
+    width: calc((100% - 48px) / 3);
+  }
+}
+
 .swiper-tuesday-controls {
   width: 100%;
   margin-top: 2rem;
@@ -278,3 +284,60 @@ header.text-color-white button.swiper-arrow {
   object-fit: contain;
   object-position: center;
 }
+
+/* Expert portraits retain their alternating height in the shared slider. */
+.is-vivaci-experts.swiper-tuesday { overflow: hidden !important; clip-path: none; }
+.is-vivaci-experts .team8_list { display: flex; gap: 0; height: auto; padding-bottom: 1.5rem; }
+.is-vivaci-experts .team8_item.swiper-slide { flex-shrink: 0; height: auto; width: calc((100% - .15rem) / 1.15); margin-right: 1rem; }
+.is-vivaci-experts .team8_item.is-down { top: 1.5rem; }
+.is-vivaci-experts .team8_item > .margin-bottom { margin-bottom: 0; }
+.is-vivaci-experts + .swiper-tuesday-controls[hidden] { display: none; }
+@media (min-width: 768px) { .is-vivaci-experts .team8_item.swiper-slide { width: calc((100% - 1rem) / 2); } }
+@media (min-width: 992px) {
+  .is-vivaci-experts[data-expert-slides="4"] .team8_item.swiper-slide { width: calc((100% - 3rem) / 4); }
+  .is-vivaci-experts[data-expert-slides="3"] .team8_item.swiper-slide { width: calc((100% - 2rem) / 3); }
+}
+
+/* Adjacent homepage carousels share one section gap; surgery alternates the columns. */
+#vivaci-home-featured-treatments + #vivaci-home-surgery .padding-section-large {
+  padding-top: 0;
+}
+
+@media screen and (min-width: 768px) {
+  #vivaci-home-surgery .layout47_content {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .5fr);
+  }
+  #vivaci-home-surgery .layout47_content > .max-width-medium {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  #vivaci-home-surgery .layout47_content-right {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
+/* Mirror the carousel itself with the reversed section, retaining normal text direction. */
+#vivaci-home-surgery .swiper-tuesday {
+  clip-path: inset(-100vw 0 -100vw -100vw);
+}
+#vivaci-home-surgery .swiper-slide {
+  direction: ltr;
+}
+#vivaci-home-surgery .swiper-tuesday-controls {
+  direction: rtl;
+}
+#vivaci-home-surgery .swiper-tuesday-prev svg {
+  transform: none;
+}
+#vivaci-home-surgery .swiper-tuesday-next svg {
+  transform: rotate(180deg);
+}
+#vivaci-home-surgery .swiper-tuesday-next:hover svg {
+  transform: rotate(180deg) translateX(1px);
+}
+
+/* Horizontal dragging keeps vertical page scroll and suppresses native image/link ghosts. */
+.swiper-tuesday { touch-action: pan-y pinch-zoom; }
+.swiper-tuesday .swiper-slide { user-select: none; }
+.swiper-tuesday :is(img, a) { -webkit-user-drag: none; }

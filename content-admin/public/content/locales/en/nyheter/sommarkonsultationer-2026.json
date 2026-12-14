@@ -11,12 +11,12 @@
     "image": "/images/pexels/team-3.jpg",
     "bio": "Sofia focuses on skin health, product selection and gentle skincare routines that complement medical treatments."
   },
-  "heroImage": "/images/pexels/blog-2.jpg",
+  "heroImage": "/images/campaign-prp-consultation.webp",
   "tags": [
     "Video consultation",
     "Summer",
     "Maak een afspraak"
   ],
-  "bodyHtml": "<p>Summer often means travel, holidays and a busier schedule. At Vivaci Klinik, we therefore offer digital video consultations so that you can receive a professional assessment without having to wait until the autumn.</p><p>During the consultation, we’ll go through your goals, any previous treatments and suitable options. You’ll receive a clear recommendation and can book an appointment for treatment when you’re back in Stockholm.</p><p>The video consultation is carried out by our experienced specialists and follows the same medical guidelines as a visit to the clinic.</p><p>If we consider that a face-to-face appointment is necessary before treatment, we will make this clear to you. Book via our contact page or by telephone — please do mention that you would like a digital consultation.</p>",
+  "bodyHtml": "<p>Summer often means travel, holidays and a busier schedule. At Vivaci Klinik, we therefore offer digital video consultations so that you can receive a professional assessment without having to wait until the autumn.</p><p>During the consultation, we’ll go through your goals, any previous treatments and suitable options. You’ll receive a clear recommendation and can book an appointment for treatment when you’re back in Stockholm.</p><p>The video consultation is carried out by our experienced specialists and follows the same medical guidelines as a visit to the clinic.</p><p>If we consider that a face-to-face appointment is necessary before treatment, we will make this clear to you. Book via our <a href=\"/en/kontakt\">contact page</a> or by telephone — please do mention that you would like a digital consultation.</p>",
   "slug": "sommarkonsultationer-2026"
 }

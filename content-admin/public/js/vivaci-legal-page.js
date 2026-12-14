@@ -38,6 +38,7 @@
   }
 
   function load() {
+    if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) return Promise.resolve();
     var slug = slugFromPath();
     if (!slug || !document.querySelector('[data-vivaci-field="legal-body"]')) return;
     var url = "/content/legal/" + slug + ".json";
@@ -53,7 +54,7 @@
         .catch(function () {});
       return;
     }
-    Promise.resolve(typeof fetcher === "function" ? fetcher(url) : fetcher.call(window.VivaciI18n, url))
+    return Promise.resolve(typeof fetcher === "function" ? fetcher(url) : fetcher.call(window.VivaciI18n, url))
       .then(apply)
       .catch(function () {});
   }

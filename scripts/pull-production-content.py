@@ -230,6 +230,17 @@ def parse_facts(main: BeautifulSoup) -> tuple[list[dict[str, str]], str]:
     return items, summary
 
 
+def card_link_title(link) -> str:
+    heading = link.find(re.compile(r"^h[1-6]$"))
+    image = link.find("img", alt=True)
+    title = (
+        heading.get_text(" ", strip=True) if heading else
+        link.get("aria-label") or (image.get("alt") if image else "") or
+        " ".join(str(text).strip() for text in link.find_all(string=True, recursive=False))
+    ).strip()
+    return "" if title.casefold() in {"läs mer", "read more"} else title
+
+
 def parse_related(main: BeautifulSoup, path: str) -> list[dict[str, str]]:
     related: list[dict[str, str]] = []
     for a in main.find_all("a", href=True):
@@ -237,7 +248,7 @@ def parse_related(main: BeautifulSoup, path: str) -> list[dict[str, str]]:
         if href == path or not href.startswith("/"):
             continue
         if href.startswith(("/behandlingar/", "/problem/", "/plastikkirurgi/")):
-            title = a.get_text(" ", strip=True).split("Läs mer")[0].strip()[:120]
+            title = card_link_title(a)
             if title:
                 related.append({"title": title, "href": href})
     dedup: dict[str, dict[str, str]] = {}
@@ -333,7 +344,7 @@ def parse_problem(slug: str, html: str) -> dict:
             recommended.append(
                 {
                     "slug": href.rstrip("/").split("/")[-1],
-                    "name": a.get_text(" ", strip=True).split("Läs mer")[0].strip()[:120],
+                    "name": card_link_title(a),
                     "url": href,
                 }
             )

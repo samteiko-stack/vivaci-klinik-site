@@ -187,6 +187,7 @@
   }
 
   function load() {
+    if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) { var root=document.getElementById("vivaci-prislista"); if(root) bindNavFilters(root); announceReady(); return Promise.resolve(); }
     var req = window.vivaciFetchJson
       ? window.vivaciFetchJson(DATA_URL)
       : fetch(DATA_URL).then(function (res) {

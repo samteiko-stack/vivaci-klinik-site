@@ -23,17 +23,17 @@
   },
   "dates": [
     {
-      "label": "14 mar 2026",
+      "label": "14 mar 2027",
       "time": "09:00 – 17:00",
       "seats": "6 platser kvar"
     },
     {
-      "label": "11 apr 2026",
+      "label": "11 apr 2027",
       "time": "09:00 – 17:00",
       "seats": "Reservlista"
     },
     {
-      "label": "16 maj 2026",
+      "label": "16 maj 2027",
       "time": "09:00 – 17:00",
       "seats": "10 platser"
     }
@@ -76,7 +76,7 @@
       },
       {
         "question": "Hur anmäler jag mig?",
-        "answer": "Välj ett tillfälle och klicka Anmäl nu — ange önskat datum, titel och fakturauppgifter. Vi återkommer inom två arbetsdagar."
+        "answer": "Välj ett tillgängligt kursdatum och fyll i anmälningsformuläret. Vi kontaktar dig för att bekräfta behörighet och plats."
       },
       {
         "question": "Avbokningsregler?",

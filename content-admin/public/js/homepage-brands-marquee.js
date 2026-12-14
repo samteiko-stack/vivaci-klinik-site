@@ -1,7 +1,9 @@
 /**
- * Homepage Varumärken logo marquee — logos from Railway production.
+ * Homepage Varumärken logo grid — logos from Railway production.
  */
 (function () {
+  if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) { window.__vivaciHomeBrandsReady = Promise.resolve(); return; }
+
   if (window.__vivaciHomeBrandsLoaded) return;
   window.__vivaciHomeBrandsLoaded = true;
 
@@ -11,7 +13,7 @@
     if (el && text) el.textContent = text;
   }
 
-  var LOGO_CLASS = "logo-promo-banner";
+  var LOGO_CLASS = "home-brand-logo";
 
   function fillItem(template, item) {
     var node = template.cloneNode(true);
@@ -20,7 +22,7 @@
       img.className = LOGO_CLASS;
       img.src = item.image;
       img.alt = item.name || "";
-      img.loading = "eager";
+      img.loading = "lazy";
       img.removeAttribute("srcset");
       img.removeAttribute("sizes");
     }
@@ -33,10 +35,10 @@
     setText(root.querySelector('[data-vivaci-field="brands-heading"]'), data.heading);
     setText(root.querySelector('[data-vivaci-field="brands-subtitle"]'), data.subtitle);
 
-    var track = root.querySelector(".logo-marquee_track");
+    var track = root.querySelector(".home-brands-grid");
     if (!track) return;
 
-    var template = track.querySelector(".logo-marquee_item");
+    var template = track.querySelector(".home-brand");
     if (!template) return;
 
     track.innerHTML = "";
@@ -44,9 +46,6 @@
       track.appendChild(fillItem(template, item));
     });
 
-    if (typeof window.initLogoMarquees === "function") {
-      window.initLogoMarquees();
-    }
   }
 
   function hydrate() {

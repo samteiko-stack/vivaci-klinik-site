@@ -1,0 +1,177 @@
+/* Use the marketing page's header50 hero, page-shell and page-content layout. */
+html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
+[data-vivaci-campaign] [hidden] { display: none !important; }
+.campaign-site-header { position: sticky; top: 0; z-index: 20; background: var(--vivaci-surface-page); border-bottom: var(--vivaci-border-light); }
+.campaign-nav { display: flex; align-items: center; gap: clamp(1.25rem, 3vw, 3.5rem); min-height: 5rem; }
+.campaign-nav .navbar14_logo { width: 7rem; height: auto; }
+.campaign-nav-links { display: flex; align-items: stretch; gap: 1.6rem; padding-left: 2rem; border-inline-start: var(--vivaci-border-light); }
+.campaign-nav-links a, .campaign-menu nav a { color: var(--vivaci-text-muted); text-decoration: none; }
+.campaign-nav-links a { position: relative; padding-block: .4rem; }
+.campaign-nav-links a::after { content: ''; position: absolute; inset: auto 0 0; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform 200ms ease; }
+.campaign-nav-links a:is(:hover,[aria-current]), .campaign-menu nav a[aria-current] { color: var(--vivaci-text); }
+.campaign-nav-links a:is(:hover,[aria-current])::after { transform: scaleX(1); }
+.campaign-nav-actions { display: flex; align-items: center; gap: 1.4rem; margin-left: auto; }
+.campaign-phone { display: inline-flex; gap: .55rem; align-items: center; white-space: nowrap; text-decoration: none; }
+.campaign-phone:hover { text-decoration: underline; text-underline-offset: .25em; }
+.campaign-menu { display: none; }
+.campaign-hero { overflow: hidden; background: var(--vivaci-surface-inverse); }
+.campaign-hero .padding-section-large.is-offset.is-50vh { display: grid; grid-template-columns: minmax(0, 1fr); align-items: end; min-height: clamp(26rem, 32vw, 37rem); padding-block: clamp(3rem, 4vw, 5rem); }
+.campaign-hero .header50_component { max-width: 48%; }
+.campaign-hero h1 { text-wrap: balance; overflow-wrap: anywhere; }
+
+.campaign-hero .header50_background-image { filter: grayscale(1); object-position: center 42%; }
+.campaign-hero .campaign-eyebrow { color: inherit; opacity: .85; margin-bottom: 1.4rem; }
+.campaign-hero-offer { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; margin-block: 1.35rem 2rem; }
+.campaign-hero-offer strong { border-inline-start: 1px solid currentColor; padding-inline-start: 1rem; }
+.campaign-page .campaign-form-rail { min-width: 0; }
+.campaign-picker { position: relative; }
+.campaign-picker-trigger.form_input { display: flex; justify-content: space-between; align-items: center; gap: .75rem; width: 100%; text-align: left; cursor: pointer; }
+.campaign-picker-trigger .w-embed { transform: rotate(90deg); }
+.campaign-picker-trigger[aria-expanded=true] .w-embed { transform: rotate(-90deg); }
+.campaign-picker-menu { inset-inline: 0; min-width: 0; max-height: min(18rem, 35vh); overflow-y: auto; border: var(--vivaci-border-light); }
+.campaign-picker-menu.opens-above { top: auto; bottom: calc(100% - 1rem); }
+.campaign-picker-menu .vivaci-nav-lang-option { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .7rem .85rem; }
+.campaign-picker-menu [role=option] .w-embed { visibility: hidden; }
+.campaign-picker-menu [aria-selected=true] .w-embed { visibility: visible; }
+.campaign-picker-menu [role=option]:focus { background: var(--vivaci-brand-3); }
+.campaign-page .page-content { gap: 5rem; min-width: 0; }
+.campaign-content-section { scroll-margin-top: 1rem; }
+.campaign-content-section p + p { margin-top: 1rem; }
+.campaign-eyebrow { margin-bottom: .7rem; }
+.campaign-eyebrow:empty { display: none; }
+.campaign-page p { max-width: 65ch; }
+.campaign-page .campaign-included { list-style: none; margin-block: 1.5rem; }
+.campaign-area-guide { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; margin-block: 2rem; }
+.campaign-plate { display: grid; place-items: center; padding-block: .4rem; }
+.campaign-scalp { position: relative; width: min(100%, 24rem); }
+.campaign-guide-body { width: 100%; }
+.campaign-scalp img { display: block; width: 100%; height: auto; }
+.campaign-pin { position: absolute; transform: translate(-50%,-50%); display: grid; place-items: center; width: 2.5rem; height: 2.5rem; background: transparent; padding: 0; border: 0; cursor: pointer; }
+.campaign-pin span, .campaign-zone-index { width: 1.5rem; height: 1.5rem; display: inline-grid; place-items: center; flex: none; border: 1px solid currentColor; border-radius: 50%; font-size: var(--vivaci-text-xs); line-height: 1; background: var(--vivaci-white); color: var(--vivaci-text); }
+.campaign-pin[aria-pressed=true] span, .campaign-zone[open] .campaign-zone-index { background: var(--vivaci-text); color: var(--vivaci-white); }
+.campaign-pin.is-hairline { left: 39%; top: 21%; }
+.campaign-pin.is-crown { left: 53%; top: 7%; }
+.campaign-pin.is-diffuse { left: 67%; top: 16%; }
+.campaign-area-guide > h3 { margin: 0; }
+.campaign-zone { border-top: var(--vivaci-border-light); }
+.campaign-zone summary { display: flex; align-items: center; gap: .75rem; min-height: 3rem; padding-block: .45rem; }
+.campaign-zone summary .w-embed { margin-left: auto; }
+.campaign-zone[open]:not(.is-collapsing) summary .w-embed { transform: rotate(90deg); }
+.campaign-zone p { margin: 0 0 .85rem 2.25rem; }
+.campaign-story > section { border-radius: 0; }
+.campaign-story > #konsultation { background: var(--vivaci-surface-raised); }
+.campaign-story > #omdomen { background: var(--vivaci-surface-muted); }
+.campaign-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: clamp(2rem, 7vw, 7rem); }
+.campaign-split h2 { margin-bottom: 1rem; }
+.campaign-split .layout1_image { aspect-ratio: 5/4; display: block; }
+.campaign-split .layout1_image-wrapper { min-width: 0; }
+.campaign-consultation-list { list-style: none; padding: 0; margin-top: 1.5rem; }
+.campaign-consultation-list li { display: grid; grid-template-columns: 1rem 1fr; gap: .8rem; align-items: baseline; padding: 1rem 0; border-top: var(--vivaci-border-light); }
+.campaign-consultation-list li span { color: var(--vivaci-text-muted); }
+[data-vivaci-campaign] blockquote { border: 0; margin: 0; padding: 0; font-style: normal; }
+[data-vivaci-campaign] summary { list-style: none; cursor: pointer; }
+[data-vivaci-campaign] summary::-webkit-details-marker { display: none; }
+[data-vivaci-campaign] details[open]:not(.is-collapsing) .faq3_icon-wrapper { transform: rotate(45deg); }
+.campaign-faq-answer { padding: 0 3rem 1.5rem 0; }
+.faq3_icon-wrapper { transition: transform 200ms ease; }
+.campaign-clinic-contact { display: flex; align-items: center; gap: 1.2rem 2rem; flex-wrap: wrap; border-top: var(--vivaci-border-light); margin-top: 1.6rem; padding-top: 1.6rem; }
+.campaign-map-link { display: inline-flex; gap: 1rem; align-items: center; text-decoration: none; }
+.campaign-map-link img { width: 5rem; height: 4.5rem; object-fit: cover; border-radius: var(--_ui-styles---radius--medium); }
+.campaign-map-link .text-style-link { display: inline-flex; align-items: center; gap: .25rem; }
+.campaign-clinic-contact address { display: grid; gap: .3rem; font-style: normal; }
+@media (min-width: 768px) {
+  .campaign-story > #konsultation, .campaign-story > #kliniken { padding: 0; }
+  .campaign-split { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; min-height: 32rem; }
+  .campaign-split > :last-child { padding: clamp(2.5rem, 5vw, 6rem); max-width: 50rem; }
+  .campaign-split .layout1_image-wrapper { align-self: stretch; position: relative; }
+  .campaign-split .layout1_image { position: absolute; inset: 0; height: 100%; }
+  .campaign-split :is(.layout1_image-wrapper, .layout1_image) { border-radius: 0; }
+  .campaign-clinic .layout1_image-wrapper { order: 2; }
+  .campaign-clinic > :last-child { justify-self: end; }
+}
+.campaign-skip { position: absolute; top: -100px; }
+.campaign-skip:focus { top: 0; z-index: 100000; padding: 1rem; background: var(--vivaci-surface-page); }
+@media (max-height: 760px) { .campaign-page .campaign-form-rail { position: relative; top: auto; } }
+@media (max-width: 991px) {
+  .campaign-nav-links { display: none; }
+  .campaign-menu { display: block; }
+  .campaign-menu summary { list-style: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; cursor: pointer; }
+  .campaign-menu summary::-webkit-details-marker { display: none; }
+  .campaign-menu nav { position: absolute; inset: 100% 0 auto; display: grid; background: var(--vivaci-surface-page); padding: .5rem 5% 1rem; border-block: var(--vivaci-border-light); }
+  .campaign-menu nav a { padding-block: .75rem; }
+  .campaign-page .page-shell { display: flex; }
+  .campaign-page .campaign-form-rail { position: relative; top: auto; }
+  .campaign-page .campaign-form-rail { width: 100%; }
+}
+@media (max-width: 767px) {
+  .campaign-nav { min-height: 5rem; gap: 1rem; }
+  .campaign-nav-actions { gap: .5rem; }
+  .campaign-phone { width: 2.5rem; height: 2.75rem; justify-content: center; }
+  .campaign-phone > span:last-child { display: none; }
+  .campaign-nav .navbar14_logo { width: 6rem; }
+  .campaign-hero .padding-section-large.is-offset.is-50vh { min-height: 22rem; padding-block: 3rem; }
+  .campaign-hero .header50_background-image { object-position: 65% center; }
+  .campaign-page .page-content { gap: 3.5rem; }
+  .campaign-hero .header50_component { max-width: 100%; }
+  .campaign-split { grid-template-columns: 1fr; gap: 1.8rem; }
+  .campaign-split .layout1_image { aspect-ratio: 3/2; }
+
+}
+@media (max-width: 479px) {
+  .campaign-scalp { width: min(100%, 21rem); }
+  .campaign-zone p { margin-left: 0; }
+  .campaign-nav { gap: .4rem; }
+  .campaign-nav-actions > .button { white-space: nowrap; padding-inline: .85rem; }
+  .campaign-nav-actions > .button .w-embed { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .campaign-nav-links a::after { transition: none; }
+  html { scroll-behavior: auto; }
+  .faq3_icon-wrapper { transition: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes campaign-portrait-in { from { opacity: .7; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes campaign-detail-in { from { opacity: .4; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+  .campaign-plate.in-view .campaign-scalp { animation: campaign-portrait-in 200ms ease-out; }
+  .campaign-pin span, .campaign-zone-index { transition: background-color 200ms ease, color 200ms ease, box-shadow 200ms ease; }
+  .campaign-pin[aria-pressed=true] span { box-shadow: 0 0 0 3px var(--vivaci-white), 0 0 0 4px var(--vivaci-text); }
+  .campaign-zone summary .w-embed, .campaign-picker-trigger .w-embed { transition: transform 200ms ease; }
+  .campaign-zone[open] p, .campaign-picker-menu:not([hidden]) { animation: campaign-detail-in 200ms ease-out; }
+}
+
+[data-vivaci-campaign] :is(details.faq3_accordion, details.campaign-zone) { box-sizing: border-box; overflow: hidden; }
+
+/* Campaign appointment calendar */
+.campaign-booking-dialog { position: fixed; inset: 0; width: min(36rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: 1.75rem; background: var(--vivaci-surface-page); color: var(--vivaci-text); border: var(--vivaci-border-light); border-radius: var(--vivaci-radius-md); overflow-y: auto; box-shadow: 0 16px 48px var(--vivaci-overlay-shadow-soft); }
+.campaign-booking-dialog::backdrop { background: var(--vivaci-overlay-scrim); }
+.campaign-calendar-header { display: flex; align-items: start; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.campaign-calendar-header p { margin-top: .5rem; }
+.campaign-calendar-close { display: grid; place-items: center; flex: none; width: 2rem; height: 2rem; border: 0; background: transparent; cursor: pointer; }
+.campaign-calendar-navigation { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.campaign-calendar-navigation .button { padding: .6rem; }
+.campaign-calendar-days { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: .3rem; }
+.campaign-calendar-day { display: grid; gap: .3rem; place-items: center; padding: .7rem .25rem; border: var(--vivaci-border-light); border-radius: var(--vivaci-radius-md); background: var(--vivaci-surface-page); cursor: pointer; }
+.campaign-calendar-day:hover { background: var(--vivaci-surface-muted); }
+.campaign-calendar-day[aria-pressed=true] { background: var(--vivaci-black); border-color: var(--vivaci-black); color: var(--vivaci-white); }
+.campaign-booking-dialog [data-booking-status] { margin-block: 1.25rem; }
+.campaign-calendar-slots { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .6rem; }
+.campaign-booking-summary { display: grid; grid-template-columns: auto minmax(0,1fr); gap: .75rem 1rem; margin-block: 1.25rem; }
+.campaign-booking-summary dt { color: var(--vivaci-text-muted); }
+.campaign-booking-summary dd { margin: 0; overflow-wrap: anywhere; }
+.campaign-booking-dialog [data-booking-review] > p { margin-bottom: 1.25rem; }
+.campaign-booking-dialog button:disabled { cursor: not-allowed; opacity: .4; }
+.campaign-booking-dialog button:focus-visible { outline: 2px solid var(--vivaci-black); outline-offset: 3px; }
+@media (prefers-reduced-motion:no-preference) {
+  .campaign-booking-dialog[open] { animation: campaign-detail-in 200ms ease-out; }
+  .campaign-calendar-day { transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+}
+@media (max-width:479px) { .campaign-booking-dialog { padding: 1.25rem; } .campaign-calendar-day .text-size-small { font-size: .75rem; } }
+
+/* Shared card and type primitives; only the sequence and quotation layouts are campaign-specific. */
+.campaign-step { border: var(--vivaci-border-light); }
+.campaign-step-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; }
+.campaign-step-top .w-embed { color: var(--vivaci-text); }
+.campaign-review { margin: 0; border-top: var(--vivaci-border-light); padding-top: 1.5rem; }
+.campaign-review blockquote { margin: 0; border: 0; padding: 0; }
+.campaign-review figcaption { margin-top: auto; padding-top: .5rem; text-align: left; }

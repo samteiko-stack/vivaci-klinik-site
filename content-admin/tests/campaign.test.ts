@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
 import { runInNewContext } from "node:vm";
+import { parseHTML } from "linkedom";
 import { prpCampaign, validateCampaign } from "../lib/campaign.ts";
 import { renderCampaign } from "../lib/campaign-html.ts";
 
@@ -82,4 +83,40 @@ test("the booking handoff preserves the destination and never reads contact fiel
   submit({preventDefault() { prevented = true; }});
   assert.equal(prevented,true);
   assert.equal(navigated,destination);
+});
+
+
+test("campaigns reuse the canonical CTA and the existing form panel with aligned section containers", () => {
+  const canonical = parseHTML('<html><body>'+readFileSync(new URL('../../reference/webflow-export/partials/vivaci-bottom-cta.html',import.meta.url),'utf8')+'</body></html>').document.querySelector('header')!;
+  for (const english of [false,true]) {
+    const {document} = parseHTML(renderCampaign(prpCampaign,{preview:true,localPreview:true,english}));
+    const cta = document.getElementById('kampanj')!;
+    assert.ok(cta.querySelector('.header6_content'));
+    assert.equal(cta.querySelector('img')?.getAttribute('src'),canonical.querySelector('img')?.getAttribute('src'));
+    assert.equal(cta.querySelector('a')?.className,canonical.querySelector('a')?.className);
+    assert.equal(cta.querySelector('a')?.getAttribute('href'),'#bokning');
+    assert.equal(cta.querySelector('h2')?.textContent,english?'Book your free consultation':'Boka din kostnadsfria konsultation');
+    assert.equal(document.querySelectorAll('.campaign-cta').length,0);
+    assert.ok(document.querySelector('#bokning .layout364_card-content.vivaci-contact-form-panel'));
+    assert.ok(document.querySelector('#bokning form.contact6_form.is-vivaci-form-tight'));
+    assert.equal(document.querySelectorAll('.campaign-booking-header').length,0);
+    for (const id of ['sa-fungerar-det','omdomen','faq']) {
+      const section = document.getElementById(id)!;
+      assert.ok(section.querySelector('.padding-global > .container-large > .padding-section-medium'),id);
+    }
+    assert.ok(document.querySelector('#faq .faq3_content'));
+    assert.equal(document.querySelectorAll('#omdomen .campaign-review').length,prpCampaign.reviews.length);
+  }
+});
+
+
+test("campaign headings use the main site's hero, overview, card and FAQ type variants", () => {
+  const {document} = parseHTML(renderCampaign(prpCampaign));
+  assert.ok(document.querySelector('.campaign-hero h1.heading-style-h2'));
+  assert.ok(document.querySelector('#erbjudande h2.heading-style-h4'));
+  assert.ok(document.querySelector('#behandlingen h2.heading-style-h5'));
+  assert.equal(document.querySelectorAll('#sa-fungerar-det .layout59_item h3.heading-style-h5').length,prpCampaign.steps.length);
+  assert.ok(document.querySelector('#faq h2.heading-style-h2'));
+  assert.ok(document.querySelector('#faq summary .heading-style-h5'));
+  assert.equal(document.querySelectorAll('#omdomen .layout59_item').length,0);
 });

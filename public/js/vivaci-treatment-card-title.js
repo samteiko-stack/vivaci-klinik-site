@@ -20,6 +20,10 @@
       .join(" ");
   }
 
+  function cleanImportedTitle(raw) {
+    return String(raw || "").split(/\s+(?:Här\s+förklarar\s+vi|Here,?\s+we\s+explain)\b/i)[0].replace(/&amp;/g, "&").trim();
+  }
+
   function looksLikeScrapedBlob(raw) {
     var s = String(raw || "").trim();
     return !s || s.length > 56 || BOILERPLATE_RE.test(s);
@@ -54,11 +58,22 @@
    */
   window.vivaciResolveTreatmentCardLabel = function (item) {
     if (!item) return "";
-    var label = String(item.label || "").trim();
+    var label = cleanImportedTitle(item.label);
     if (label && !looksLikeScrapedBlob(label)) return label;
 
-    var raw = String(item.name || item.title || "").trim();
+    var raw = cleanImportedTitle(item.name || item.title);
     if (raw && !looksLikeScrapedBlob(raw)) return raw;
+
+    var target = String(item.href || "").split(/[?#]/)[0].replace(/^\/en(?=\/)/, "").replace(/^\/(injektion|hud|kropp|har)\//, "/behandlingar/").replace(/\/$/, "");
+    var categories = window.__vivaciNavCategories || [];
+    for (var i = 0; i < categories.length; i++) {
+      var entries = categories[i].items || [];
+      for (var j = 0; j < entries.length; j++) {
+        var href = String(entries[j].href || "").split(/[?#]/)[0].replace(/^\/en(?=\/)/, "").replace(/^\/(injektion|hud|kropp|har)\//, "/behandlingar/").replace(/\/$/, "");
+        var canonical = cleanImportedTitle(entries[j].label);
+        if (target && href === target && canonical && !looksLikeScrapedBlob(canonical)) return canonical;
+      }
+    }
 
     if (looksLikeScrapedBlob(raw)) {
       var fromBlob = extractTreatmentNameFromBlob(raw);

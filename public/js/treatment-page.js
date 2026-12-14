@@ -2,7 +2,12 @@
  * Hydrates treatment-page.html from /content/treatment-pages/{category}/{slug}.json
  */
 (function () {
-  var match = window.location.pathname.match(
+  var isEnglish = /^\/en(?=\/|$)/.test(window.location.pathname);
+  var routePath =
+    window.VivaciLocaleRouting && window.VivaciLocaleRouting.stripLocalePrefix
+      ? window.VivaciLocaleRouting.stripLocalePrefix(window.location.pathname)
+      : window.location.pathname.replace(/^\/en(?=\/|$)/, "") || "/";
+  var match = routePath.match(
     /^\/(problem|behandlingar|plastikkirurgi)\/([^/]+)\/?$/
   );
   if (!match) return;
@@ -531,7 +536,6 @@
     var template = container.querySelector(itemSelector);
     if (!template) return;
     var parent = template.parentElement;
-    var templateHtml = template.outerHTML;
     if (!items || !items.length) {
       parent.innerHTML = "";
       scheduleStepListItemAlignment(container);
@@ -539,9 +543,7 @@
     }
     parent.innerHTML = "";
     items.forEach(function (text) {
-      var wrap = document.createElement("div");
-      wrap.innerHTML = templateHtml;
-      var node = wrap.firstElementChild;
+      var node = cloneRepeatable(template);
       if (!node) return;
       var p = node.querySelector("p") || node;
       setText(p, text);
@@ -583,7 +585,7 @@
       case "faq":
         return section.enabled !== false;
       case "related":
-        return !!(section.items && section.items.length);
+        return section.enabled !== false;
       case "overview": {
         var blocks = section.blocks || [];
         return blocks.some(function (b) {
@@ -607,6 +609,15 @@
     }
   }
 
+  function cloneRepeatable(template) {
+    var node = template.cloneNode(true);
+    // These Webflow grid IDs only set align-self; repeated content needs unique DOM identities.
+    [node].concat(Array.from(node.querySelectorAll('[id^="w-node-"]'))).forEach(function (element) {
+      if (element.id && element.id.indexOf("w-node-") === 0) { element.style.alignSelf = "start"; element.removeAttribute("id"); }
+    });
+    return node;
+  }
+
   function fillCards(grid, items, cardSelector) {
     if (!grid || !items || !items.length) return;
     var template = grid.querySelector(cardSelector);
@@ -614,7 +625,7 @@
     var parent = template.parentElement;
     parent.innerHTML = "";
     items.forEach(function (item) {
-      var node = template.cloneNode(true);
+      var node = cloneRepeatable(template);
       var h = node.querySelector("h3, h6, .heading-style-h6");
       var p = node.querySelector("p");
       if (h) setText(h, item.title || item.name || "");
@@ -631,7 +642,7 @@
     var parent = template.parentElement;
     parent.innerHTML = "";
     items.forEach(function (item, index) {
-      var node = template.cloneNode(true);
+      var node = cloneRepeatable(template);
       var titleEl = node.querySelector(".text-weight-bold, .text-size-medium");
       var bodyEl = node.querySelector(".text-style-muted");
       if (titleEl) setText(titleEl, item.title || "");
@@ -655,13 +666,10 @@
     if (!listEl || !faqs || !faqs.length) return;
     var template = listEl.querySelector(".faq3_accordion");
     if (!template) return;
-    var templateHtml = template.outerHTML;
     var parent = template.parentElement;
     parent.innerHTML = "";
     faqs.forEach(function (faq, i) {
-      var wrap = document.createElement("div");
-      wrap.innerHTML = templateHtml;
-      var node = wrap.firstElementChild;
+      var node = cloneRepeatable(template);
       if (!node) return;
       var q = node.querySelector(
         ".faq3_question .heading-style-h6, .faq3_question .heading-style-h5, .faq3_question-text, .text-size-medium"
@@ -694,6 +702,11 @@
   }
 
   function applyBeforeAfterGallery(cfg) {
+    cfg = Object.assign({}, cfg, {items: (cfg.items || []).filter(function (item) {
+      return item && [item.beforeImage, item.afterImage].every(function (image) {
+        return typeof image === "string" && image && !/\/images\/photoshoot\/frame-|\/assets\/seed\//.test(image);
+      }) && item.beforeImage !== item.afterImage;
+    })});
     var show = shouldShowSection("beforeAfterGallery", cfg || {});
     setSectionVisible("beforeAfterGallery", show);
     if (!show) return;
@@ -710,7 +723,7 @@
     destroySwiperTuesdayEl(swiperEl);
     wrapper.innerHTML = "";
     cfg.items.forEach(function (item) {
-      var slide = template.cloneNode(true);
+      var slide = cloneRepeatable(template);
       slide.removeAttribute("hidden");
       slide.removeAttribute("data-vivaci-ba-slide-template");
       var titleEl = slide.querySelector(".vivaci-ba-slide-title");
@@ -771,41 +784,35 @@
   }
 
   var NAV_JSON_URL = "/content/from-production/nav.json";
-  var RELATED_MIN_ITEMS = 4;
   var RELATED_MAX_ITEMS = 8;
 
   function normalizeTreatmentHref(href) {
     return (href || "").split("?")[0].replace(/\/$/, "") || "";
   }
 
-  function isTreatmentCatalogHref(href) {
-    var h = normalizeTreatmentHref(href);
-    return (
-      /^\/(behandlingar|plastikkirurgi|injektion|hud|kropp|har|problem)\//.test(
-        h
-      ) && h.split("/").length >= 3
-    );
-  }
-
-  function loadNavCategories() {
-    if (window.__vivaciNavCategories) {
-      return Promise.resolve(window.__vivaciNavCategories);
+  function loadRelatedCategories() {
+    if (window.__vivaciRelatedCategories) {
+      return Promise.resolve(window.__vivaciRelatedCategories);
     }
-    var load = window.vivaciFetchJson
-      ? window.vivaciFetchJson(NAV_JSON_URL)
-      : fetch(NAV_JSON_URL).then(function (r) {
-          if (!r.ok) throw new Error("nav.json " + r.status);
-          return r.json();
-        });
-    return load
-      .then(function (data) {
-        window.__vivaciNavCategories = (data && data.categories) || [];
-        return window.__vivaciNavCategories;
-      })
-      .catch(function () {
-        window.__vivaciNavCategories = [];
-        return [];
-      });
+    function loadCategories(url) {
+      var load = window.vivaciFetchJson
+        ? window.vivaciFetchJson(url)
+        : fetch(url).then(function (r) {
+            if (!r.ok) throw new Error(url + " " + r.status);
+            return r.json();
+          });
+      return load.then(function (data) {
+        return (data && data.categories) || [];
+      }).catch(function () { return []; });
+    }
+    // The full treatment listing includes pages that are absent from the main navigation.
+    return Promise.all([
+      loadCategories("/content/behandlingar/listing.json"),
+      loadCategories(NAV_JSON_URL),
+    ]).then(function (groups) {
+      window.__vivaciRelatedCategories = groups[0].concat(groups[1]);
+      return window.__vivaciRelatedCategories;
+    });
   }
 
   function navSiblingsForPath(categories, currentPath) {
@@ -836,7 +843,7 @@
       });
   }
 
-  function buildRelatedItems(cmsItems, navItems, currentPath) {
+  function buildRelatedItems(navItems, currentPath) {
     var current = normalizeTreatmentHref(currentPath);
     var seen = {};
     var out = [];
@@ -863,14 +870,7 @@
       });
     }
 
-    (cmsItems || []).forEach(function (item) {
-      if (isTreatmentCatalogHref(item.href)) push(item);
-    });
     (navItems || []).forEach(push);
-    (cmsItems || []).forEach(push);
-    if (out.length < RELATED_MIN_ITEMS) {
-      (navItems || []).forEach(push);
-    }
     return out;
   }
 
@@ -928,13 +928,10 @@
     if (!wrapper || !swiperEl) return;
     var template = wrapper.querySelector("[data-vivaci-related-slide-template]");
     if (!template) return;
-    var templateHtml = template.outerHTML;
     destroySwiperTuesdayEl(swiperEl);
     wrapper.innerHTML = "";
     items.forEach(function (item) {
-      var mount = document.createElement("div");
-      mount.innerHTML = templateHtml;
-      var slide = mount.firstElementChild;
+      var slide = cloneRepeatable(template);
       if (!slide) return;
       slide.removeAttribute("hidden");
       slide.removeAttribute("data-vivaci-related-slide-template");
@@ -987,6 +984,9 @@
   function applyBenefits(benefits) {
     setSectionVisible("benefits", shouldShowSection("benefits", benefits || {}));
     if (!shouldShowSection("benefits", benefits || {})) return;
+    if (isEnglish) {
+      setText($('[data-vivaci-field="benefits-heading"]'), "Benefits");
+    }
     fillCards($('[data-vivaci-field="benefits-grid"]'), benefits.items, ".layout401_card-content");
   }
 
@@ -1055,6 +1055,31 @@
     "experts",
     "trust",
   ];
+  var TRUST_EN = [
+    ["IVO-registered clinic", "The highest standards in patient safety and quality."],
+    ["Qualified specialists", "Experienced doctors and practitioners in aesthetic medicine."],
+    ["Personalised treatment plans", "Each plan is tailored to your unique needs."],
+    ["Advanced medical technology", "State-of-the-art equipment and evidence-based methods."],
+    ["Premium products", "We work exclusively with trusted medical brands."],
+    ["Natural results", "Subtle enhancements that bring out your natural beauty."],
+  ];
+
+  function applyTrustLocale() {
+    if (!isEnglish) return;
+    var root = $('[data-vivaci-section="trust"]');
+    if (!root) return;
+    setText($('[data-vivaci-field="trust-heading"]', root), "Why patients choose Vivaci");
+    setText(
+      $('[data-vivaci-field="trust-intro"]', root),
+      "We combine medical expertise, advanced technology and personalised care."
+    );
+    $all(".vivaci-trust__card", root).forEach(function (card, index) {
+      var copy = TRUST_EN[index];
+      if (!copy) return;
+      setText($("h3", card), copy[0]);
+      setText($("p", card), copy[1]);
+    });
+  }
 
   function applyShellSections(sections) {
     SHELL_SECTIONS.forEach(function (key) {
@@ -1065,6 +1090,7 @@
       }
       setSectionVisible(key, true);
     });
+    applyTrustLocale();
   }
 
   function apply(data) {
@@ -1107,7 +1133,7 @@
           var template = row.cloneNode(true);
           factsWrap.innerHTML = "";
           facts.items.forEach(function (item, idx) {
-            var node = template.cloneNode(true);
+            var node = cloneRepeatable(template);
             var labels = node.querySelectorAll("p");
             var factLabel = displayFactLabel(item.label);
             if (labels[0]) setText(labels[0], factLabel || "");
@@ -1195,6 +1221,7 @@
       }
     }
 
+    var relatedReady = Promise.resolve();
     var related = sections.related || {};
     setSectionVisible("related", shouldShowSection("related", related));
     if (shouldShowSection("related", related)) {
@@ -1205,12 +1232,12 @@
         related.heading || "Relaterade behandlingar"
       );
       var currentPath = data.path || window.location.pathname;
-      Promise.all([
+      relatedReady = Promise.all([
         Promise.resolve(window.__vivaciTreatmentImagesReady),
-        loadNavCategories(),
+        loadRelatedCategories(),
       ]).then(function (results) {
         var navItems = navSiblingsForPath(results[1] || [], currentPath);
-        var merged = buildRelatedItems(related.items, navItems, currentPath);
+        var merged = buildRelatedItems(navItems, currentPath);
         if (merged.length < 2) {
           setSectionVisible("related", false);
           return;
@@ -1252,15 +1279,28 @@
     applyBeforeAfterGallery(sections.beforeAfterGallery || {});
 
     applyShellSections(sections);
-    return heroImagePromise;
+    return Promise.all([heroImagePromise, relatedReady]);
+  }
+
+  function scrollToTreatmentHash() {
+    if (window.location.hash !== "#results") return;
+    var el = document.getElementById("results");
+    if (!el || el.hidden) return;
+    requestAnimationFrame(function () {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   }
 
   function signalTreatmentPageReady() {
     document.documentElement.classList.remove("vivaci-content-pending");
+    scrollToTreatmentHash();
     document.dispatchEvent(new CustomEvent("vivaci:treatment-page-ready"));
   }
 
   function fetchTreatmentJson() {
+    if (window.__vivaciTreatmentBootstrap) {
+      return Promise.resolve(window.__vivaciTreatmentBootstrap);
+    }
     var localized = window.vivaciFetchJson
       ? window.vivaciFetchJson(url)
       : fetch(url).then(function (r) {
@@ -1299,8 +1339,18 @@
   }
 
   function loadPage() {
+    if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) {
+      var about = $('[data-vivaci-section="about"]');
+      if (about) initOverviewReadMore(about);
+      document.querySelectorAll('.is-vivaci-step-list').forEach(scheduleStepListItemAlignment);
+      signalTreatmentPageReady();
+      return Promise.resolve();
+    }
     document.documentElement.classList.add("vivaci-content-pending");
-    Promise.resolve(window.__vivaciTreatmentImagesReady)
+    var imagesReady = window.__vivaciTreatmentBootstrap
+      ? Promise.resolve()
+      : Promise.resolve(window.__vivaciTreatmentImagesReady);
+    return imagesReady
       .then(function () {
         return fetchTreatmentJson();
       })
@@ -1314,7 +1364,9 @@
       });
   }
 
-  if (window.vivaciOnLocaleContentReady) {
+  if (window.__vivaciTreatmentBootstrap) {
+    window.__vivaciTreatmentPageReady = loadPage();
+  } else if (window.vivaciOnLocaleContentReady) {
     window.vivaciOnLocaleContentReady(loadPage);
   } else {
     loadPage();

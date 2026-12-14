@@ -2,6 +2,8 @@
  * Nyheter listing hero copy from content/nyheter/page.json
  */
 (function () {
+  if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) { window.__vivaciNewsReady = Promise.resolve(); return; }
+
   "use strict";
 
   var PAGE_URL = "/content/nyheter/page.json";

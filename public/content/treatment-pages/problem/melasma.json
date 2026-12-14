@@ -131,7 +131,7 @@
       ]
     },
     "related": {
-      "enabled": false,
+      "enabled": true,
       "heading": "Relaterade behandlingar",
       "items": []
     },

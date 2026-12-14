@@ -9,7 +9,7 @@
     "hero": {
       "enabled": true,
       "title": "Excessive sweating",
-      "intro": "Här förklarar vi vad överdriven svettning är, varför det uppstår och hur vi på Vivaci Klinik kan hjälpa dig. Du får också veta mer om bedömning, behandlingsalternativ och vilken approach som passar just dina behov.",
+      "intro": "Here, we explain what excessive sweating is, why it occurs and how we at Vivaci Klinik can help you. You’ll also find out more about assessment, treatment options and which approach is best suited to your specific needs.",
       "primaryCta": {
         "label": "Free Consultation",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -21,27 +21,27 @@
     },
     "facts": {
       "enabled": true,
-      "title": "Snabba fakta",
-      "summary": "Det första steget är att boka en kostnadsfri konsultation hos oss.",
+      "title": "Quick facts",
+      "summary": "The first step is to book a free consultation with us.",
       "items": [
         {
-          "label": "Typ",
+          "label": "Type",
           "value": "Skin concerns",
           "icon": "layout-grid"
         },
         {
-          "label": "Konsultation",
-          "value": "Kostnadsfri",
+          "label": "Consultation",
+          "value": "Free of charge",
           "icon": "calendar-check"
         },
         {
           "label": "Treatment time",
-          "value": "Varierar",
+          "value": "Varies",
           "icon": "timer"
         },
         {
-          "label": "Pris",
-          "value": "Vid konsultation",
+          "label": "Price",
+          "value": "During a consultation",
           "icon": "wallet"
         }
       ]
@@ -49,30 +49,30 @@
     "overview": {
       "enabled": true,
       "tagline": "Skin concerns",
-      "heading": "Fakta om Överdriven svettning",
+      "heading": "Facts about excessive sweating",
       "blocks": [
         {
           "id": "whatIsIt",
-          "heading": "Vad är det?",
-          "body": "Överdriven svettning är ett vanligt estetiskt bekymmer som många söker hjälp för. Det kan påverka både hudens utseende och känslan av välbefinnande.\n\nTillståndet är helt normalt och drabbar personer i alla åldrar och med olika hudtyper. På Vivaci Klinik erbjuder vi medicinskt grundade behandlingar anpassade efter dina individuella behov.",
+          "heading": "What’s that?",
+          "body": "Excessive sweating is a common cosmetic concern for which many people seek help. It can affect both the appearance of the skin and one’s sense of well-being.\n\nThe condition is entirely normal and affects people of all ages and with different skin types. At Vivaci Klinik, we offer medically-based treatments tailored to your individual needs.",
           "enabled": true
         },
         {
           "id": "symptoms",
-          "heading": "Tecken & symtom",
-          "body": "Vanliga tecken inkluderar förändringar i hudens struktur, färg eller kvalitet i det berörda området.\n\nSymtomen varierar från person till person. Under en kostnadsfri konsultation bedömer våra experter ditt specifika tillstånd.",
+          "heading": "Signs and symptoms",
+          "body": "Common signs include changes in the texture, colour or appearance of the skin in the affected area.\n\nSymptoms vary from person to person. During a free consultation, our experts will assess your specific condition.",
           "enabled": true
         },
         {
           "id": "causes",
-          "heading": "Orsaker",
-          "body": "Orsakerna är ofta multifaktoriella och kan innefatta genetik, hormoner, livsstil och naturlig åldrande.\n\nVi går igenom de faktorer som kan bidra till överdriven svettning och skapar en behandlingsplan baserad på din unika situation.",
+          "heading": "Causes",
+          "body": "The causes are often multifactorial and may include genetics, hormones, lifestyle and natural ageing.\n\nWe’ll go through the factors that may contribute to excessive sweating and draw up a treatment plan based on your unique situation.",
           "enabled": true
         },
         {
           "id": "assessment",
-          "heading": "Hur vi bedömer det",
-          "body": "Varje behandlingsresa börjar med en professionell konsultation på Vivaci Klinik i Solna.\n\nVi bedömer hudkvalitet, område, tidigare behandlingar och dina mål. Vid behov rekommenderar vi kompletterande analys för att skräddarsy din plan.",
+          "heading": "Our assessment",
+          "body": "Every treatment programme begins with a professional consultation at Vivaci Clinic in Solna.\n\nWe assess your skin condition, the treatment area, any previous treatments and your goals. If necessary, we recommend additional tests to tailor your treatment plan.",
           "enabled": true
         }
       ]
@@ -102,37 +102,37 @@
     },
     "faq": {
       "enabled": true,
-      "intro": "Här hittar du svar på vanliga frågor om Överdriven svettning. Boka gärna en kostnadsfri konsultation om du vill gå igenom dina förutsättningar.",
+      "intro": "Here you’ll find answers to frequently asked questions about excessive sweating. Please feel free to book a free consultation if you’d like to discuss your situation.",
       "methodCta": {
         "label": "Learn about our method",
         "href": "#vivaci-method"
       },
       "items": [
         {
-          "question": "Kan överdriven svettning behandlas helt?",
-          "answer": "Resultat varierar beroende på individuella förutsättningar. Målet är att uppnå en tydlig förbättring med naturliga, harmoniska resultat."
+          "question": "Can excessive sweating be completely cured?",
+          "answer": "Results vary depending on individual circumstances. The aim is to achieve a noticeable improvement with natural, harmonious results."
         },
         {
-          "question": "Hur många behandlingar behövs?",
+          "question": "How many sessions are needed?",
           "answer": "The number of sessions is determined at the consultation based on your condition and the chosen treatment method."
         },
         {
-          "question": "Finns det någon återhämtningstid?",
-          "answer": "De flesta behandlingar har minimal eller ingen downtime. Du får tydliga instruktioner före och efter."
+          "question": "Is there a recovery period?",
+          "answer": "Most treatments involve minimal or no downtime. You will be given clear instructions before and after the treatment."
         },
         {
-          "question": "Vad är Överdriven svettning?",
-          "answer": "Överdriven svettning är ett tillstånd som många söker hjälp för. Vid en kostnadsfri konsultation på Vivaci Klinik går vi igenom dina symtom, hud/historik och vilka behandlingsvägar som är realistiska."
+          "question": "What is excessive sweating?",
+          "answer": "Excessive sweating is a condition for which many people seek help. During a free consultation at Vivaci Clinic, we will discuss your symptoms, skin condition and medical history, and explore which treatment options are realistic."
         },
         {
-          "question": "Hur bedömer ni överdriven svettning?",
-          "answer": "Vi gör en medicinsk och estetisk bedömning utifrån ditt utgångsläge och dina mål. Du får tydlig information om vad som kan förbättras och vilket upplägg som passar."
+          "question": "How do you assess excessive sweating?",
+          "answer": "We carry out a medical and aesthetic assessment based on your current situation and your goals. You will receive clear information about what can be improved and which treatment plan is best suited to you."
         }
       ]
     },
     "related": {
-      "enabled": false,
-      "heading": "Relaterade behandlingar",
+      "enabled": true,
+      "heading": "Related treatments",
       "items": []
     },
     "method": {
@@ -146,7 +146,7 @@
     },
     "quizCta": {
       "enabled": true,
-      "heading": "Osäker på vilken behandling som passar dig?",
+      "heading": "Not sure which treatment is right for you?",
       "intro": "Book a free consultation with one of our experienced therapists. We listen to your goals, assess your prerequisites and develop a plan that is tailored to you — without any compulsion to buy.",
       "primaryCta": {
         "enabled": false
@@ -159,7 +159,7 @@
     "bottomCta": {
       "enabled": true,
       "heading": "Book your free consultation",
-      "intro": "Vi hjälper dig att hitta rätt behandling för just dina behov. Välkommen till Vivaci Klinik i Solna.",
+      "intro": "We’ll help you find the right treatment for your specific needs. Welcome to Vivaci Clinic in Solna.",
       "primaryCta": {
         "label": "Contact us",
         "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
@@ -167,9 +167,9 @@
     },
     "beforeAfterGallery": {
       "enabled": false,
-      "heading": "Före & Efter",
-      "intro": "Se resultat från våra behandlingar.",
-      "disclaimer": "Varje resultat är unikt och baserat på individuella förutsättningar.",
+      "heading": "Before & After",
+      "intro": "See the results of our treatments.",
+      "disclaimer": "Every result is unique and based on individual circumstances.",
       "items": []
     },
     "beforeAfterCare": {

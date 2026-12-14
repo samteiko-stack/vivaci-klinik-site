@@ -37,11 +37,11 @@
       "links": [
         {
           "label": "Före & Efter",
-          "href": "/behandlingar/hydrafacial#results"
+          "href": "/fore-och-efter"
         },
         {
           "label": "Patientrecensioner",
-          "href": "https://www.bokadirekt.se/places/vivaci-klinik-51774"
+          "href": "/recensioner"
         },
         {
           "label": "Varumärken",
@@ -49,7 +49,7 @@
         },
         {
           "label": "Vanliga frågor",
-          "href": "/#vivaci-home-faq"
+          "href": "/faq"
         },
         {
           "label": "Nyheter & tips",
@@ -57,7 +57,7 @@
         },
         {
           "label": "Betalningsalternativ",
-          "href": "/#vivaci-faq-betalning"
+          "href": "/betalningsalternativ"
         }
       ]
     },

@@ -11,22 +11,22 @@
   "recommendedTreatments": [
     {
       "slug": "hydrafacial",
-      "name": "hud HydraFacial HydraFacial är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifier",
+      "name": "HydraFacial",
       "url": "/behandlingar/hydrafacial"
     },
     {
       "slug": "dermapen-4",
-      "name": "hud Dermapen 4 Dermapen 4 är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierad",
+      "name": "Dermapen 4",
       "url": "/behandlingar/dermapen-4"
     },
     {
       "slug": "chemical-peels",
-      "name": "hud Chemical Peels Chemical Peels är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av cer",
+      "name": "Chemical Peels",
       "url": "/behandlingar/chemical-peels"
     },
     {
       "slug": "prx-t33",
-      "name": "hud PRX-T33 PRX-T33 är en av våra premiumbehandlingar på Vivaci Klinik i Solna. Behandlingen utförs av certifierade expe",
+      "name": "PRX-T33",
       "url": "/behandlingar/prx-t33"
     }
   ],

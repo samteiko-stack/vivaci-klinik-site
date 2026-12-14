@@ -14,6 +14,8 @@
   var gridRenderToken = 0;
   var shopHydrated = false;
 
+  function uiLabel(sv, en) { return document.documentElement.lang === "en" ? en : sv; }
+
   function money(p) {
     if (!p) return "";
     return window.VivaciShopifyCart
@@ -56,13 +58,18 @@
     return pick && pick.id;
   }
 
-  function fillCard(template, product, index) {
-    var card = template.content.firstElementChild.cloneNode(true);
-    var link = card.querySelector(".product4_item-link") || card;
-    link.classList.add("is-clickable");
-    link.addEventListener("click", function (e) {
-      if (e.target.closest("button, .button")) return;
-      window.location.href = product.href;
+  function fillCard(template, product, index, existing) {
+    var card = existing || template.content.firstElementChild.cloneNode(true);
+    card.setAttribute("data-product-handle", product.handle);
+    card.querySelectorAll(".product4_image-wrapper, .product4_title-wrapper").forEach(function (element) {
+      var link = element;
+      if (element.tagName !== "A") {
+        link = document.createElement("a");
+        link.className = element.className;
+        while (element.firstChild) link.appendChild(element.firstChild);
+        element.replaceWith(link);
+      }
+      link.href = window.VivaciLocaleRouting ? window.VivaciLocaleRouting.localizeHref(product.href) : product.href;
     });
 
     var img = card.querySelector(".product4_image");
@@ -89,11 +96,12 @@
 
     var btn = card.querySelector(".product4_content-bottom .button");
     if (btn) {
-      btn.textContent = "Lägg i varukorg";
+      btn.textContent = uiLabel("Lägg i varukorg", "Add to basket");
       btn.setAttribute(
         "aria-label",
-        "Lägg " + (product.title || "produkten") + " i varukorgen"
+        uiLabel("Lägg " + (product.title || "produkten") + " i varukorgen", "Add " + (product.title || "product") + " to basket")
       );
+      btn.href = window.VivaciLocaleRouting ? window.VivaciLocaleRouting.localizeHref(product.href) : product.href;
       btn.addEventListener("click", function (e) {
         e.preventDefault();
         e.stopPropagation();
@@ -137,24 +145,24 @@
     if (!container) return;
     container.innerHTML = "";
     categories.forEach(function (cat) {
-      var a = document.createElement("a");
-      a.href = "#";
+      var a = document.createElement("button");
+      a.type = "button";
       a.className = "filters2_category-link is-vivaci-filter-chip";
       a.dataset.category = cat;
-      a.setAttribute("role", "listitem");
-      a.textContent = cat;
+
+      a.textContent = cat === "Alla" ? uiLabel("Alla", "All") : cat.replace(/&amp;/g, "&");
       a.addEventListener("click", function (e) {
         e.preventDefault();
         onSelect(cat);
       });
-      container.appendChild(a);
+      var item = document.createElement("div"); item.setAttribute("role", "listitem"); item.appendChild(a); container.appendChild(item);
     });
     setActiveFilterLink(container, activeCategory);
   }
 
   function renderGridAnimated(products, grid, template, root, onDone) {
     var token = ++gridRenderToken;
-    var reduced =
+    var reduced = window.__vivaciServerRendering ||
       window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var existing = Array.prototype.slice.call(grid.querySelectorAll(".product4_item"));
 
@@ -268,7 +276,15 @@
           });
         }
 
-        paint();
+        if (window.__vivaciServerRendering) {
+          return new Promise(function (resolve) { renderGridAnimated(allProducts, grid, cardTemplate, root, resolve); });
+        }
+        if (document.documentElement.hasAttribute("data-vivaci-rendered")) {
+          allProducts.forEach(function (product, index) {
+            var card = Array.from(grid.querySelectorAll("[data-product-handle]")).find(function (node) { return node.getAttribute("data-product-handle") === product.handle; });
+            if (card) fillCard(cardTemplate, product, index, card);
+          });
+        } else paint();
       })
       .catch(function (err) {
         console.warn("[vivaci] Webshop:", err);

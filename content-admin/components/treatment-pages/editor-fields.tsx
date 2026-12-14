@@ -1,6 +1,6 @@
 "use client";
 
-import { useId } from "react";
+import { Children, cloneElement, isValidElement, useId, type ReactElement } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -88,13 +88,19 @@ export function FieldGroup({
   children: React.ReactNode;
   className?: string;
 }) {
+  const id = useId();
   return (
-    <div className={cn("grid gap-2", className)}>
-      <Label className="text-xs font-medium leading-none text-muted-foreground">
+    <div role="group" aria-labelledby={id + "-label"} className={cn("grid gap-2", className)}>
+      <Label id={id + "-label"} htmlFor={id} className="text-xs font-medium leading-none text-muted-foreground">
         {label}
       </Label>
-      {children}
-      {hint ? <p className="text-xs text-muted-foreground">{hint}</p> : null}
+      {Children.map(children, child => {
+        if (!isValidElement(child) || ![Input, Textarea, RichTextField].includes(child.type as typeof Input)) return child;
+        return cloneElement(child as ReactElement<{id?:string; "aria-labelledby"?:string; "aria-describedby"?:string}>, {
+          id, "aria-labelledby": id + "-label", "aria-describedby": hint ? id + "-hint" : undefined,
+        });
+      })}
+      {hint ? <p id={id + "-hint"} className="text-xs text-muted-foreground">{hint}</p> : null}
     </div>
   );
 }
@@ -199,6 +205,7 @@ type FieldDef = {
   kind?: "textarea" | "image" | "richtext";
   rows?: number;
   placeholder?: string;
+  type?: "text" | "date" | "time";
 };
 
 export function CardListEditor({
@@ -263,6 +270,7 @@ export function CardListEditor({
                   />
                 ) : (
                   <Input
+                    type={f.type ?? "text"}
                     value={String(item[f.key] ?? "")}
                     placeholder={f.placeholder}
                     onChange={(e) => {

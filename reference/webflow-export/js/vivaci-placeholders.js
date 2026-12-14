@@ -4,6 +4,8 @@
  * Skips #vivaci-home-problems (Railway hudproblem images).
  */
 (function () {
+  if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) { window.__vivaciPlaceholdersReady = Promise.resolve(); return; }
+
   if (window.__vivaciPlaceholdersLoaded) return;
   window.__vivaciPlaceholdersLoaded = true;
 
@@ -96,11 +98,7 @@
 
     applyTeamCards(catalog);
 
-    applyPool(
-      Array.prototype.slice.call(document.querySelectorAll(".blog34_image")),
-      catalog.pools.blogCarousel || [],
-      catalog
-    );
+    // Blog cards own their images through the article index.
 
     var navBlogImgs = Array.prototype.slice.call(
       document.querySelectorAll(".navbar10_blog-item-image")

@@ -2,6 +2,8 @@
  * Site footer from content/from-production/footer.json (Railway production).
  */
 (function () {
+  if (document.documentElement.hasAttribute("data-vivaci-rendered") && !window.__vivaciServerRendering) { window.__vivaciFooterReady = Promise.resolve(); return; }
+
   if (window.__vivaciFooterLoaded) return;
   window.__vivaciFooterLoaded = true;
 

@@ -11,22 +11,22 @@
   "recommendedTreatments": [
     {
       "slug": "lpg-alliance",
-      "name": "Body LPG Alliance LPG Alliance is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified",
+      "name": "LPG Alliance",
       "url": "/behandlingar/lpg-alliance"
     },
     {
       "slug": "emtone",
-      "name": "Body EMTONE EMTONE is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by certified experts",
+      "name": "EMTONE",
       "url": "/behandlingar/emtone"
     },
     {
       "slug": "carboxy-therapy-body",
-      "name": "Body Carboxy Therapy Carboxy Therapy is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by",
+      "name": "Carboxy Therapy",
       "url": "/behandlingar/carboxy-therapy-body"
     },
     {
       "slug": "subcision",
-      "name": "Body Subcision Subcision is one of our premium treatments at Vivaci Clinic in Solna. The treatment is carried out by a certified",
+      "name": "Subcision",
       "url": "/behandlingar/subcision"
     }
   ],

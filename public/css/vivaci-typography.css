@@ -1,0 +1,5 @@
+/* Shared fluid scale from the main site. Heading sizes/weights stay in Webflow's heading-style classes. */
+html:root { font-size: calc(0.5rem + 0.41666666666666663vw); }
+@media (max-width: 1920px) { html:root { font-size: calc(0.49999999999999994rem + 0.41666666666666674vw); } }
+@media (max-width: 1440px) { html:root { font-size: .875rem; } }
+@media (max-width: 479px) { html:root { font-size: calc(.7497384937238494rem + .41841004184100417vw); } }

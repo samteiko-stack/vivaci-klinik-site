@@ -1,5 +1,6 @@
 "use client";
 
+import { courseDateIso, courseDateLabel } from "@/lib/course-dates";
 import type { EditorSectionDef } from "@/components/sectioned-page-editor";
 import {
   CardListEditor,
@@ -43,6 +44,7 @@ export const UTBILDNING_COURSE_SECTIONS: EditorSectionDef[] = [
   { id: "about", label: "Om kursen", description: "Längre HTML-innehåll och agenda." },
   { id: "instructors", label: "Instruktörer", description: "Team som visas på kurssidan." },
   { id: "faq", label: "FAQ", description: "Vanliga frågor och svar." },
+  { id: "applications", label: "Anmälningar", description: "Mottagna ansökningar till utbildningen." },
 ];
 
 export function renderUtbildningCourseSection(
@@ -205,14 +207,14 @@ export function renderUtbildningCourseSection(
       return (
         <SectionFormBody>
           <CardListEditor
-            items={dates as Record<string, unknown>[]}
+            items={(dates as Record<string, unknown>[]).map(row => ({ ...row, label: courseDateIso(row.label) }))}
             fields={[
-              { key: "label", label: "Datum" },
+              { key: "label", label: "Datum", type: "date" },
               { key: "time", label: "Tid" },
               { key: "seats", label: "Platser / status" },
             ]}
             emptyItem={{ label: "", time: "", seats: "" }}
-            onChange={(items) => onChange(patchObject(doc, "dates", items))}
+            onChange={(items) => onChange(patchObject(doc, "dates", items.map(row => ({ ...row, label: courseDateLabel(String(row.label ?? "")) }))))}
           />
         </SectionFormBody>
       );

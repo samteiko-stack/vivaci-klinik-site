@@ -1,11 +1,12 @@
+import { renderSiteHtml } from "@/lib/site-render";
+import { siteContentSnapshot } from "@/lib/site-render-content";
+import { injectSiteBootstrap } from "@/lib/site-page";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
 import { getContentDocument, type ContentLocale } from "@/lib/content-db";
-import { applyHtmlReplacements, injectTreatmentBootstrap } from "@/lib/site-page";
+import { applyHtmlReplacements, injectTreatmentBootstrap, treatmentPageRequest } from "@/lib/site-page";
 
-const CATEGORIES = new Set(["problem", "behandlingar", "plastikkirurgi"]);
-const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const ENGLISH_NAV: Array<[string, string]> = [
   ["Plastkirurgi", "Plastic surgery"],
   ["Plastikkirurgi", "Plastic surgery"],
@@ -34,16 +35,14 @@ async function localContent(category: string, slug: string, locale: ContentLocal
 }
 
 export async function GET(request: Request) {
-  const url = new URL(request.url);
-  const category = url.searchParams.get("category") ?? "";
-  const slug = url.searchParams.get("slug") ?? "";
-  const locale: ContentLocale = url.searchParams.get("locale") === "en" ? "en" : "sv";
-  if (!CATEGORIES.has(category) || !SLUG.test(slug)) {
-    return new Response("Not found", { status: 404 });
-  }
+  const parsed = treatmentPageRequest(new URL(request.url));
+  if (!parsed) return new Response("Not found", { status: 404 });
+  const { category, slug, locale } = parsed;
 
   const document = await getContentDocument("treatment-pages", category, slug, locale);
-  const data = document?.data ?? (await localContent(category, slug, locale));
+  let data: Record<string, unknown>;
+  try { data = document?.data ?? (await localContent(category, slug, locale)); }
+  catch (error) { if ((error as NodeJS.ErrnoException).code === "ENOENT") return new Response("Not found", { status: 404 }); throw error; }
   let template = await readFile(path.join(process.cwd(), "public", "treatment-page.html"), "utf8");
   if (locale === "en") {
     const replacements = JSON.parse(
@@ -57,7 +56,11 @@ export async function GET(request: Request) {
       ...ENGLISH_NAV,
     ]);
   }
-  return new Response(injectTreatmentBootstrap(template, data), {
+  const loadContent = siteContentSnapshot(locale);
+  const catalog = await loadContent(`/content/i18n/${locale}.json`);
+  template = injectSiteBootstrap(injectTreatmentBootstrap(template, data), {locale,catalog,replacements:[],content:{}});
+  const html = await renderSiteHtml(template, {publicRoot:path.join(process.cwd(),"public"),pathname:`${locale === "en" ? "/en" : ""}/${category}/${slug}`,locale,catalog,treatment:data,readContent:loadContent});
+  return new Response(html, {
     headers: {
       "Content-Type": "text/html; charset=utf-8",
       "Cache-Control": "public, max-age=0, s-maxage=60, stale-while-revalidate=300",

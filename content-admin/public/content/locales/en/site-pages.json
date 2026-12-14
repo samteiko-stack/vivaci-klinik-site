@@ -1,0 +1,90 @@
+{
+  "betalningsalternativ": {
+    "title": "Payment options",
+    "intro": "Find out how you can pay for your treatment at Vivaci Clinic.",
+    "heroImage": "/images/campaign-vivaci-reception.webp",
+    "sectionTitle": "Choose a payment option that suits you",
+    "sectionIntro": "We accept cards and Swish and offer instalment options. Contact us before your visit to find out what applies to your treatment.",
+    "cards": [
+      {
+        "title": "Card",
+        "text": "Pay by card when you visit the clinic.",
+        "icon": "credit-card"
+      },
+      {
+        "title": "Swish",
+        "text": "You can pay using Swish at the clinic. We will provide the payment details during your visit.",
+        "icon": "smartphone"
+      },
+      {
+        "title": "Instalments",
+        "text": "Would you like to spread the cost? Contact the clinic for information about available options, charges and terms.",
+        "icon": "calendar"
+      }
+    ],
+    "detailTitle": "Know the price before your treatment",
+    "detailText": "See our price list and check the price of your selected service when booking. If you have questions about an offer or a course of treatments, we can explain what is included.",
+    "detailLink": "View the price list",
+    "detailHref": "/prislista",
+    "secondaryLink": "Cancellations and refunds",
+    "secondaryHref": "/avbokning"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "intro": "Answers to questions about bookings, treatments and your visit to Vivaci Clinic.",
+    "heroImage": "/images/campaign-prp-consultation.webp",
+    "sectionTitle": "What would you like to know?",
+    "sectionIntro": "Choose a topic or browse the questions below.",
+    "groups": [
+      {
+        "id": "booking-and-visits",
+        "title": "Bookings and visits",
+        "indexes": [
+          0,
+          2,
+          7
+        ],
+        "legacyId": "bokning"
+      },
+      {
+        "id": "treatments-and-results",
+        "title": "Treatments and results",
+        "indexes": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "legacyId": "behandling"
+      },
+      {
+        "id": "prices-and-payment",
+        "title": "Prices and payment",
+        "indexes": [
+          1
+        ],
+        "legacyId": "betalning"
+      }
+    ],
+    "bookingAnswer": "Book your appointment through Bokadirekt or contact us by phone, email or our contact page. Consultation prices and details are shown when booking."
+  },
+  "recensioner": {
+    "title": "Patient reviews",
+    "intro": "Patients share their experiences of the care, treatments and personal attention at Vivaci Clinic.",
+    "heroImage": "/images/campaign-vivaci-reception.webp",
+    "sectionTitle": "Personal care makes a difference",
+    "sectionIntro": "",
+    "reviewsLink": "Read more reviews on Bokadirekt"
+  },
+  "fore-och-efter": {
+    "title": "Before & after",
+    "intro": "Before-and-after images from our treatments.",
+    "heroImage": "/images/campaign-prp-treatment.webp",
+    "sectionTitle": "Treatment results",
+    "sectionIntro": "",
+    "galleryTitle": "Treatment results",
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "disclaimer": "Results vary between individuals. Images show individual cases and do not guarantee a particular outcome."
+  }
+}
